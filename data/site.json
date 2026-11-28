@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T11:30:00+09:00",
+ "updated": "2026-11-28T23:30:00+09:00",
  "profile": {
   "name": "YUKI CAPITAL",
   "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -348,64 +348,70 @@
   }
  ],
  "posts": {
-  "date": "2026-11-27",
-  "count": 27,
+  "date": "2026-11-28",
+  "count": 18,
   "items": [
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "11.27",
-    "kind": "判断枠",
-    "kind_en": "Judgment",
-    "kind_zh": "判断",
-    "title": "公開価格83ドル割れでも、アンソロピック1,500株を待つ",
-    "title_en": "Below its $83 IPO price, I still wait for 1,500 Anthropic shares",
-    "title_zh": "跌破83美元发行价，我仍在等1,500股Anthropic"
+    "time": "11.28",
+    "kind": "シリーズ",
+    "kind_en": "Series",
+    "kind_zh": "系列",
+    "title": "1997年、価格.comから始まったカカクコム",
+    "title_en": "Kakaku.com, which began in 1997 as a price comparison site",
+    "title_zh": "1997年，从价格比较网站起步的Kakaku.com"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "11.27",
+    "time": "11.28",
     "kind": "日記",
     "kind_en": "Diary",
     "kind_zh": "日记",
-    "title": "鍼と幼なじみと、ビブグルマンの夜",
-    "title_en": "Acupuncture, a childhood friend, and a Bib Gourmand night",
-    "title_zh": "针灸、青梅竹马，和必比登推介的夜晚"
+    "title": "六本木で指圧、渋谷の店、家族で食べたお土産",
+    "title_en": "Shiatsu in Roppongi, my restaurant in Shibuya, and a takeaway dinner with family",
+    "title_zh": "六本木的指压、涩谷的店，和家人一起吃的伴手礼"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "11.27",
+    "time": "11.28",
     "kind": "長文",
     "kind_en": "Essay",
     "kind_zh": "长文",
-    "title": "みんなが悲観した週、僕は「アウトレット」と見た",
-    "title_en": "The week everyone turned pessimistic, I saw an \"outlet sale\"",
-    "title_zh": "大家都悲观的一周，我把它看作“奥特莱斯”"
+    "title": "毎日3〜4件のネット予約、紙の伝票を年明けにやめる",
+    "title_en": "3 to 4 online bookings a day, ending paper slips after the New Year",
+    "title_zh": "每天3到4笔网络预订，新年后停用纸质预订单"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "11.27",
-    "kind": "ニュース",
-    "kind_en": "News",
-    "kind_zh": "新闻",
-    "title": "アンソロピック、2日続けて公開価格83ドルを下回る",
-    "title_en": "Anthropic closes below its $83 IPO price for a second day",
-    "title_zh": "Anthropic连续两天收盘低于83美元的发行价"
+    "time": "11.28",
+    "kind": "資本枠",
+    "kind_en": "Capital",
+    "kind_zh": "资本",
+    "title": "今週の売買0件、アンソロピック1,500株は約定待ち",
+    "title_en": "Zero trades this week, 1,500 Anthropic shares waiting to fill",
+    "title_zh": "本周交易0笔，1,500股Anthropic等待成交"
    }
   ]
  },
  "note": [
+  {
+   "date": "2026-11-28",
+   "title": "GMOペパボは11万8,100件のパスワードを平文で持っていた。「持たない」で守る僕にも残っていた穴",
+   "url": "https://note.com/capitallogs/n/n3b0d86606b72",
+   "image": "https://assets.st-note.com/production/uploads/images/342024477/rectangle_large_type_2_3479cc69cf77ae7938ac0570e0aabe78.png"
+  },
   {
    "date": "2026-11-27",
    "title": "アクティビストも上場廃止も過去最多。家業は上場させない僕が、シェアオフィスだけ出口を持つ理由",
@@ -630,25 +636,25 @@
   }
  ],
  "diary": {
-  "date": "2026-11-27（金）",
-  "place": "会社・ジム・ホテル",
-  "title": "鍼と幼なじみと、ビブグルマンの夜",
-  "text": "朝食前にジムとプール、昼は幼なじみを連れて鍼へ。夜はホテルで4人で食事をし、妻と麺屋サインへ。薬なしで7時間半眠れた。",
+  "date": "2026-11-28（土）",
+  "place": "六本木・渋谷の店・会社",
+  "title": "六本木で指圧、渋谷の店、家族で食べたお土産",
+  "text": "昼に六本木で指圧と顔のカッサ。渋谷の店でランチを食べ、従業員とネット予約の話をした。夜は店のお土産を妻と子どもたちと食べた。",
   "image": "",
   "url": "https://x.com/capitallogs",
   "url_en": "https://x.com/YUKICAPITALen",
   "url_zh": "https://x.com/YUKICAPITALchin",
-  "date_en": "Fri, Nov 27, 2026",
-  "date_zh": "2026.11.27（周五）",
-  "place_en": "Office, gym, hotel",
-  "place_zh": "公司、健身房、酒店",
-  "title_en": "Acupuncture, a childhood friend, and a Bib Gourmand night",
-  "title_zh": "针灸、青梅竹马，和必比登推介的夜晚",
-  "text_en": "Gym and pool before breakfast, then acupuncture at noon with a childhood friend. Dinner for four at a hotel, then Menya Sign with my wife. 7.5 hours of sleep without medication.",
-  "text_zh": "早餐前去健身房和泳池，中午带青梅竹马的朋友去针灸。晚上4人在酒店吃饭，再和妻子去面屋Sign。不吃药睡了7个半小时。"
+  "date_en": "Sat, Nov 28, 2026",
+  "date_zh": "2026.11.28（周六）",
+  "place_en": "Roppongi, my restaurant in Shibuya, office",
+  "place_zh": "六本木、涩谷的店、公司",
+  "title_en": "Shiatsu in Roppongi, my restaurant in Shibuya, and a takeaway dinner with family",
+  "title_zh": "六本木的指压、涩谷的店，和家人一起吃的伴手礼",
+  "text_en": "Shiatsu and facial gua sha in Roppongi at noon. Lunch at my restaurant in Shibuya and a talk with staff about online bookings. Dinner at home with my wife and children, with food from the restaurant.",
+  "text_zh": "中午在六本木做了指压和面部刮痧。在涩谷的店吃午饭，和员工聊了网络预订。晚上和妻子、孩子们一起吃了店里的伴手礼。"
  },
  "media": {
-  "updated": "2026-11-27 10:49",
+  "updated": "2026-11-28 23:29",
   "impressions_month": null,
   "impressions_daily": [],
   "followers": [
@@ -656,7 +662,7 @@
     "name": "X 日本語",
     "handle": "@capitallogs",
     "url": "https://x.com/capitallogs",
-    "count": 181,
+    "count": 183,
     "name_en": "X Japanese",
     "name_zh": "X 日文"
    },
@@ -664,7 +670,7 @@
     "name": "X English",
     "handle": "@YUKICAPITALen",
     "url": "https://x.com/YUKICAPITALen",
-    "count": 114,
+    "count": 115,
     "name_en": "X English",
     "name_zh": "X 英文"
    },
@@ -672,7 +678,7 @@
     "name": "X 中文",
     "handle": "@YUKICAPITALchin",
     "url": "https://x.com/YUKICAPITALchin",
-    "count": 74,
+    "count": 77,
     "name_en": "X Chinese",
     "name_zh": "X 中文"
    },
@@ -691,29 +697,29 @@
      "name": "X 日本語",
      "name_en": "X Japanese",
      "name_zh": "X 日文",
-     "d7": 37394,
-     "d28": 185209
+     "d7": 36082,
+     "d28": 187063
     },
     {
      "name": "X English",
      "name_en": "X English",
      "name_zh": "X 英文",
-     "d7": 7210,
-     "d28": 32134
+     "d7": 7315,
+     "d28": 32615
     },
     {
      "name": "X 中文",
      "name_en": "X Chinese",
      "name_zh": "X 中文",
-     "d7": 7039,
-     "d28": 33085
+     "d7": 6812,
+     "d28": 32495
     },
     {
      "name": "note",
      "name_en": "note",
      "name_zh": "note",
-     "d7": 1326,
-     "d28": 4655
+     "d7": 1099,
+     "d28": 4770
     },
     {
      "name": "サイト",
@@ -723,8 +729,8 @@
      "d28": 640
     }
    ],
-   "total_d7": 53110,
-   "total_d28": 255723
+   "total_d7": 51449,
+   "total_d28": 257583
   },
   "site": {
    "visits_24h": 6,
@@ -733,7 +739,6 @@
   },
   "daily": {
    "dates": [
-    "2026-10-31",
     "2026-11-01",
     "2026-11-02",
     "2026-11-03",
@@ -760,10 +765,10 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-28"
    ],
    "x_ja": [
-    3155,
     5038,
     6958,
     1801,
@@ -790,10 +795,10 @@
     7512,
     5262,
     5921,
-    114
+    4211,
+    912
    ],
    "x_en": [
-    742,
     853,
     1483,
     593,
@@ -820,10 +825,10 @@
     1270,
     1104,
     1476,
-    43
+    1089,
+    177
    ],
    "x_zh": [
-    1533,
     1645,
     1708,
     558,
@@ -850,10 +855,10 @@
     1419,
     1200,
     863,
-    30
+    816,
+    157
    ],
    "note": [
-    91,
     110,
     167,
     99,
@@ -877,32 +882,44 @@
     133,
     205,
     192,
-    null,
-    null,
-    null,
-    null
+    160,
+    159,
+    159,
+    185,
+    39
    ]
   },
   "today": {
-   "date": "2026-11-27",
-   "x_ja": 114,
-   "x_en": 43,
-   "x_zh": 30,
-   "note": null,
+   "date": "2026-11-28",
+   "x_ja": 912,
+   "x_en": 177,
+   "x_zh": 157,
+   "note": 39,
    "site_visits_24h": 6,
    "site_pv_24h": 12,
-   "at": "2026-11-27 10:49"
+   "at": "2026-11-28 23:29"
   },
   "intraday": [
    {
-    "at": "2026-11-27 10:49",
-    "x": 187,
+    "at": "2026-11-28 23:29",
+    "x": 1246,
     "site_pv_24h": 12,
     "site_visits_24h": 6
    }
   ]
  },
  "archive": [
+  {
+   "date": "2026-11-28",
+   "label": "11.28（土）",
+   "total": null,
+   "diff_pct": null,
+   "memo": "休場 ｜ 18本×3言語 ｜ 売買なし ｜ note 1本 ｜ 記事 1本",
+   "memo_en": "Market closed ｜ 18 posts x 3 languages ｜ No trades ｜ 1 note ｜ 1 article",
+   "memo_zh": "休市 ｜ 18条×3种语言 ｜ 无交易 ｜ note 1篇 ｜ 文章 1篇",
+   "label_en": "Nov 28 Sat",
+   "label_zh": "11.28 周六"
+  },
   {
    "date": "2026-11-27",
    "label": "11.27（金）",
@@ -1378,6 +1395,25 @@
   }
  ],
  "articles": [
+  {
+   "slug": "kabuand-transfer-fee",
+   "date": "2026-11-28",
+   "image": "images/articles/kabuand-transfer-fee/hero.jpg",
+   "category": "相場・株",
+   "category_en": "Markets",
+   "category_zh": "市场·股票",
+   "tags": [
+    "markets",
+    "company",
+    "economy"
+   ],
+   "title": "カブアンドの株主101万人、平均800株に移管手数料3,300円は何%か――カブ&ピースの開示・EDINETの届出書・JPXの株式分布状況調査で検証",
+   "lead": "前澤友作氏が率いるカブ&amp;ピースの「カブアンド」は、電気やWi-Fiなどの契約に応じて株を配り、株主数を101万人まで増やした。上場に向けて、同社は株主に大和コネクト証券での口座開設を求め、普段使う証券会社へ移すときは移管手数料3,300円がかかると説明している。株主の多くは少ない株数しか持っていない。手数料は株数に関係なく1回3,300円だ。本稿の問いは、平均的な株主の持ち分に対して、移管手数料3,300円は何%にあたるのか、である。",
+   "title_en": "KABU&'s 1.01 million shareholders hold 800 shares on average. How large is a ¥3,300 transfer fee against that? Testing KABU&PEACE disclosures, EDINET filings and the JPX shareholder survey",
+   "lead_en": "KABU&amp;, run by Yusaku Maezawa's KABU&amp;PEACE, hands out shares to people who sign up for services such as electricity and Wi-Fi, and has grown to 1.01 million shareholders. Ahead of a listing, the company has asked shareholders to open accounts at Daiwa Connect Securities, and says that moving the shares to another broker will cost a ¥3,300 transfer fee.Most shareholders hold only a small number of shares. The fee is a flat ¥3,300 regardless of how many shares are moved.The question here: for an average shareholder, what percentage of the holding does a ¥3,300 transfer fee represent?",
+   "title_zh": "KABU&的101万名股东平均持有800股，3,300日元的转托管费占多少？——用KABU&PEACE的公告、EDINET申报文件与JPX股权分布调查检验",
+   "lead_zh": "前泽友作经营的KABU&amp;PEACE旗下“KABU&amp;”，按用户签约电力、Wi-Fi等服务的情况发放股票，股东人数已增至101万人。为准备上市，公司要求股东在大和Connect证券开设账户，并说明转到平时使用的证券公司时需支付3,300日元转托管费。大多数股东只持有很少的股数。而手续费不论股数多少，每次固定为3,300日元。本文的问题是：对平均水平的股东来说，3,300日元转托管费相当于其持仓的百分之几？"
+  },
   {
    "slug": "tob-premium-activists",
    "date": "2026-11-27",
