@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T10:28:49+09:00",
+  "updated": "2026-12-02T10:16:40+09:00",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -16,38 +16,38 @@
     "note": "https://note.com/capitallogs"
   },
   "capital": {
-    "date": "2026-12-01",
-    "label": "12.1（火）",
-    "total": 377721998,
-    "diff": 6620489,
-    "diff_pct": 1.78,
-    "unreal": 43101373,
-    "unreal_pct": 12.98,
+    "date": "2026-12-02",
+    "label": "12.2（水）",
+    "total": 385493506,
+    "diff": 7771508,
+    "diff_pct": 2.06,
+    "unreal": 50872881,
+    "unreal_pct": 15.32,
     "cash": 2501371,
-    "cash_pct": 0.66,
-    "trade": "売買なし",
+    "cash_pct": 0.65,
+    "trade": "売買なし（三井住友トラスト・三井住友FGの配当1,623,835円が入金）",
     "alloc": [
       {
         "name": "国内株",
-        "pct": 46.99,
+        "pct": 47.11,
         "name_en": "JP stocks",
         "name_zh": "日本股票"
       },
       {
         "name": "投信",
-        "pct": 27.39,
+        "pct": 26.86,
         "name_en": "Funds",
         "name_zh": "基金"
       },
       {
         "name": "外国株",
-        "pct": 24.95,
+        "pct": 25.38,
         "name_en": "Foreign stocks",
         "name_zh": "海外股票"
       },
       {
         "name": "現金",
-        "pct": 0.66,
+        "pct": 0.65,
         "name_en": "Cash",
         "name_zh": "现金"
       }
@@ -172,12 +172,16 @@
       {
         "date": "2026-12-01",
         "total": 377721998
+      },
+      {
+        "date": "2026-12-02",
+        "total": 385493506
       }
     ],
     "label_en": "Dec 1 (Tue)",
     "label_zh": "12.1（周二）",
-    "trade_en": "No trades",
-    "trade_zh": "无交易",
+    "trade_en": "No trades (¥1,623,835 of dividends from Sumitomo Mitsui Trust and SMFG received)",
+    "trade_zh": "无交易（收到三井住友信托与三井住友FG股息1,623,835日元）",
     "week": {
       "from": "2026-11-24",
       "to": "2026-12-01",
@@ -189,7 +193,7 @@
     {
       "title": "SpaceX を +500株",
       "rule": "終値が 100ドルを割ったら",
-      "now": "127.44 ドル（11/25）",
+      "now": "137.92 ドル（11/30）",
       "status": "未達",
       "title_en": "Add 500 SpaceX",
       "rule_en": "if the close falls below $100",
@@ -197,13 +201,13 @@
       "title_zh": "SpaceX 加仓500股",
       "rule_zh": "收盘价跌破100美元时",
       "status_zh": "未达",
-      "now_en": "$127.44 (Nov 25)",
-      "now_zh": "127.44 美元（11/25）"
+      "now_en": "$137.92 (Nov 30)",
+      "now_zh": "137.92 美元（11/30）"
     },
     {
       "title": "IonQ を +500株",
       "rule": "20ドルを割ったら",
-      "now": "23.54ドル（11/25）・3,000株",
+      "now": "26.26ドル（11/30）・3,000株",
       "status": "未達",
       "title_en": "Add 500 IonQ",
       "rule_en": "if it falls below $20",
@@ -211,13 +215,13 @@
       "title_zh": "IonQ 加仓500股",
       "rule_zh": "跌破20美元时",
       "status_zh": "未达",
-      "now_en": "$23.54 (Nov 25); 3,000 shares",
-      "now_zh": "23.54美元（11/25）；共3,000股"
+      "now_en": "$26.26 (Nov 30); 3,000 shares",
+      "now_zh": "26.26美元（11/30）；共3,000股"
     },
     {
       "title": "三井住友FG を買い増し",
       "rule": "3,000円をしっかり割ったら",
-      "now": "3,095 円",
+      "now": "3,176円（12/2）",
       "status": "未達",
       "title_en": "Add SMFG (8316)",
       "rule_en": "if it clearly breaks below ¥3,000",
@@ -225,13 +229,13 @@
       "title_zh": "加仓三井住友FG",
       "rule_zh": "明确跌破3,000日元时",
       "status_zh": "未达",
-      "now_en": "¥3,095",
-      "now_zh": "3,095 日元"
+      "now_en": "¥3,176 (Dec 2)",
+      "now_zh": "3,176日元（12/2）"
     },
     {
       "title": "SpaceX の積み立て",
       "rule": "外壁補修の見積もりが出るまで",
-      "now": "127.44 ドル",
+      "now": "137.92 ドル（11/30）",
       "status": "外壁補修の見積もり待ち（12月中）",
       "title_en": "Monthly SpaceX purchases",
       "rule_en": "until the exterior-wall repair estimate is in",
@@ -239,8 +243,8 @@
       "title_zh": "SpaceX 定投",
       "rule_zh": "等外墙维修报价出来",
       "status_zh": "等待外墙维修报价（12月内）",
-      "now_en": "$127.44",
-      "now_zh": "127.44 美元"
+      "now_en": "$137.92 (Nov 30)",
+      "now_zh": "137.92 美元（11/30）"
     },
     {
       "title": "Anthropic を +500株（法人の口座）",
@@ -356,7 +360,7 @@
     }
   ],
   "posts": {
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "count": 27,
     "items": [
       {
@@ -364,56 +368,68 @@
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "11.30",
+        "time": "12.2",
         "kind": "判断枠",
         "kind_en": "Judgment",
         "kind_zh": "判断",
-        "title": "Anthropic、会社の口座ではまだ1株も買わない",
-        "title_en": "Anthropic: not a single share yet in my company account",
-        "title_zh": "Anthropic：公司账户里还一股都不买"
+        "title": "160円でもドルはドルで持つ",
+        "title_en": "At 160 yen, dollars stay in dollars",
+        "title_zh": "160日元也让美元保持美元"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "11.30",
+        "time": "12.2",
         "kind": "日記",
         "kind_en": "Diary",
         "kind_zh": "日记",
-        "title": "教会学校からコストコ、大師公園、麻辣先生へ",
-        "title_en": "From Sunday school to Costco, Daishi Park and a Sichuan restaurant",
-        "title_zh": "从主日学校到好市多、大师公园和麻辣先生"
+        "title": "自転車で共同創業者に会い、1000m泳ぎ、家でジンギスカン",
+        "title_en": "Cycling to my co-founder, a 1,000m swim and lamb barbecue at home",
+        "title_zh": "骑车见联合创始人，游泳1000米，在家吃成吉思汗烤肉"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "11.30",
+        "time": "12.2",
         "kind": "長文",
-        "kind_en": "Essay",
+        "kind_en": "Long read",
         "kind_zh": "长文",
-        "title": "コストコのホットドッグ180円と、高くなった店内",
-        "title_en": "Costco's $1.13 hot dog and the pricier aisles",
-        "title_zh": "好市多7.58元人民币的热狗，与变贵的店内"
+        "title": "再開発の真ん中の20年持ったビル、倍なら手放す",
+        "title_en": "A building I have owned 20 years sits mid-redevelopment; I would sell at about double",
+        "title_zh": "持有20年的楼位于再开发中心，价格翻倍才出售"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "11.30",
+        "time": "12.2",
         "kind": "ニュース",
         "kind_en": "News",
         "kind_zh": "新闻",
-        "title": "韓国株から25兆円近くが流出",
-        "title_en": "Nearly $156.9 billion flows out of Korean stocks",
-        "title_zh": "近1.05万亿元人民币资金流出韩国股市"
+        "title": "SpaceXとテスラ、交換比率4倍が僕の線",
+        "title_en": "SpaceX and Tesla: a 4x exchange ratio is my line",
+        "title_zh": "SpaceX与特斯拉：换股比例4倍是我的界线"
       }
     ]
   },
   "note": [
+    {
+      "date": "2026-12-02",
+      "title": "バフェットの「会社と結婚する気合」。18歳で読んだ伝記の絵本『スノーボール』から、僕が今も守る買い方の物差し",
+      "url": "https://note.com/capitallogs/n/ne225b009b12f",
+      "image": "https://assets.st-note.com/production/uploads/images/343582532/rectangle_large_type_2_41aff85a56903bac917005d0bab9ad94.png"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "日本車8社は5.2%減、それでもトヨタは過去最高。平均を見ない僕が、指数の日に出遅れる銀行株を持ち続ける理由",
+      "url": "https://note.com/capitallogs/n/n239ee95a72c6",
+      "image": "https://assets.st-note.com/production/uploads/images/343093490/rectangle_large_type_2_4b451599de10e9f39685d891c31571c7.png"
+    },
     {
       "date": "2026-12-01",
       "title": "ココイチは1,688億円でKKRへ。40年続く僕の店は売らない――「借金ゼロ・毎月黒字・株100%」で次の代へ渡す",
@@ -662,25 +678,25 @@
     }
   ],
   "diary": {
-    "date": "2026-11-30（月）",
-    "place": "教会学校・コストコ川崎倉庫店・大師公園・麻辣先生 高輪ゲートウェイ店・ジム",
-    "title": "教会学校からコストコ、大師公園、麻辣先生へ",
-    "text": "教会学校の途中で電気ケトルを確かめに家へ戻り、幼なじみの家族とコストコ川崎倉庫店へ。大師公園で90分遊び、夜は妻と麻辣先生とプールへ。",
+    "date": "2026-12-01（火）",
+    "place": "共同創業者の事務所・ジム・自宅・サウナ",
+    "title": "自転車で共同創業者に会い、1000m泳ぎ、家でジンギスカン",
+    "text": "自転車で共同創業者の事務所へ行き、ジムで約1000m泳いだ。夜は家族とジンギスカン鍋で焼肉をし、幼なじみの友達から結婚の知らせを聞いた。",
     "image": "",
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
-    "date_en": "Mon, Nov 30, 2026",
-    "date_zh": "2026.11.30（周一）",
-    "place_en": "Sunday school, Costco Kawasaki, Daishi Park, Mala Sensei Takanawa Gateway, the gym",
-    "place_zh": "主日学校、好市多川崎店、大师公园、麻辣先生高轮Gateway店、健身房",
-    "title_en": "From Sunday school to Costco, Daishi Park and a Sichuan restaurant",
-    "title_zh": "从主日学校到好市多、大师公园和麻辣先生",
-    "text_en": "Went home from Sunday school to check the electric kettle, then to Costco Kawasaki with my childhood friend's family. Ninety minutes at Daishi Park, then a Sichuan dinner and the pool with my wife.",
-    "text_zh": "主日学校途中回家确认电热水壶，之后和发小一家去了好市多川崎店。在大师公园玩了90分钟，晚上和妻子去了麻辣先生和泳池。"
+    "date_en": "Tue, Dec 1, 2026",
+    "date_zh": "2026.12.1（周二）",
+    "place_en": "My co-founder's office, the gym, home, a sauna",
+    "place_zh": "联合创始人的办公室、健身房、家、桑拿",
+    "title_en": "Cycling to my co-founder, a 1,000m swim and lamb barbecue at home",
+    "title_zh": "骑车见联合创始人，游泳1000米，在家吃成吉思汗烤肉",
+    "text_en": "I cycled to my co-founder's office and swam about 1,000m at the gym. In the evening we grilled meat on a Genghis Khan pan at home, and a childhood friend told me he is getting married.",
+    "text_zh": "我骑车去联合创始人的办公室，在健身房游了约1000米。晚上和家人用成吉思汗锅烤肉，还听到发小要结婚的消息。"
   },
   "media": {
-    "updated": "2026-12-01 10:30",
+    "updated": "2026-12-02 10:16",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -688,7 +704,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 179,
+        "count": 181,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -696,7 +712,7 @@
         "name": "X English",
         "handle": "@YUKICAPITALen",
         "url": "https://x.com/YUKICAPITALen",
-        "count": 120,
+        "count": 122,
         "name_en": "X English",
         "name_zh": "X 英文"
       },
@@ -935,6 +951,17 @@
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-02",
+      "label": "12.2（水）",
+      "total": 385493506,
+      "diff_pct": 2.06,
+      "memo": "前日比 +7,771,508円 ｜ 売買なし ｜ note 2本 ｜ 記事 2本",
+      "memo_en": "Day change +¥7,771,508 ｜ No trades ｜ 2 notes ｜ 2 articles",
+      "memo_zh": "较上一交易日 +7,771,508日元 ｜ 无交易 ｜ note 2篇 ｜ 文章 2篇",
+      "label_en": "Dec 2 Wed",
+      "label_zh": "12.2 周三"
+    },
     {
       "date": "2026-12-01",
       "label": "12.1（火）",
@@ -1454,6 +1481,44 @@
     }
   ],
   "articles": [
+    {
+      "slug": "berkshire-japan-trading-houses-multiple",
+      "date": "2026-12-02",
+      "image": "images/articles/berkshire-japan-trading-houses-multiple/hero.jpg",
+      "category": "企業分析",
+      "category_en": "Company analysis",
+      "category_zh": "企业分析",
+      "tags": [
+        "company",
+        "markets",
+        "finance"
+      ],
+      "title": "バフェットの商社株は何倍になったか。バークシャーの5大商社への投資、取得額154億ドルが354億ドルに――株主への手紙と大量保有報告書で2019〜2025年を検証",
+      "lead": "ウォーレン・バフェット氏は2026年12月1日に亡くなった。氏が残した投資の中で、日本の投資家に最もなじみがあるのは、5大商社への投資だろう。 バークシャーは2019年7月に伊藤忠商事・丸紅・三菱商事・三井物産・住友商事の株を買い始め、2020年8月に保有を公表した。2026年に入っても、後継のアベル氏は買い増しを続けている。 本稿の問いは、バフェットの商社株は何倍になったのか、である。株主への手紙と大量保有報告書の数字で、2019年から2025年末までを確かめる。",
+      "title_en": "How many times did Buffett's Japanese trading-house bet multiply? Berkshire's stakes in five sogo shosha grew from $15.4 billion cost to $35.4 billion, tested with shareholder letters and Japan's large-shareholding filings, 2019–2025",
+      "lead_en": "Warren Buffett died on December 1, 2026. Of everything he left behind, the investment most familiar to Japanese investors is his bet on the five big trading houses. Berkshire began buying Itochu, Marubeni, Mitsubishi, Mitsui and Sumitomo in July 2019 and disclosed the stakes in August 2020. His successor Greg Abel has kept adding in 2026. The question here: how many times did Buffett's Japanese trading-house stocks multiply? I check 2019 through end-2025 with shareholder-letter figures and large-shareholding reports.",
+      "title_zh": "巴菲特的日本商社股翻了几倍？伯克希尔对五大商社的投资，成本154亿美元变为354亿美元——用致股东信和大量持股报告检验2019—2025年",
+      "lead_zh": "沃伦·巴菲特于2026年12月1日去世。在他留下的投资中，日本投资者最熟悉的是对五大商社的投资。伯克希尔自2019年7月开始买入伊藤忠商事、丸红、三菱商事、三井物产和住友商事，并于2020年8月公开持股。接班人阿贝尔在2026年仍在继续增持。本文的问题是：巴菲特的商社股翻了几倍？用致股东信和大量持股报告的数据，检验2019年至2025年底。"
+    },
+    {
+      "slug": "buffett-ceo-exit-stock-reaction",
+      "date": "2026-12-02",
+      "image": "images/articles/buffett-ceo-exit-stock-reaction/hero.jpg",
+      "category": "相場・株",
+      "category_en": "Markets",
+      "category_zh": "市场·股票",
+      "tags": [
+        "markets",
+        "company",
+        "finance"
+      ],
+      "title": "名経営者が去った後、株価はどう動くか。ジョブズ氏のアップル（2011年）とバフェット氏のバークシャー（2025〜2026年）を、退任発表の翌日・1か月・1年で検証",
+      "lead": "バークシャー・ハサウェイは2026年12月1日、名誉会長のウォーレン・バフェット氏が96歳で亡くなったと発表した。訃報の後、同社の株は時間外で0.8%下げた。 バフェット氏は2025年5月にCEOの退任を表明し、2026年1月からはグレッグ・アベル氏がCEOを務めている。名経営者が去るとき、株価はその人の価値の分だけ下がるのか。 本稿の問いは、名経営者の退任や死去の前後で、株価は翌日・1か月・1年でどう動いたのか、である。アップルとバークシャーの2社で確かめる。",
+      "title_en": "What happens to a stock when a legendary CEO leaves? Apple after Steve Jobs (2011) and Berkshire Hathaway after Warren Buffett (2025–2026), tested at one day, one month and one year",
+      "lead_en": "Berkshire Hathaway announced on December 1, 2026 that its chairman emeritus Warren Buffett had died at 96. Its shares slipped 0.8% in after-hours trading. Buffett announced his retirement as CEO in May 2025, and Greg Abel has run the company since January 2026. When a legendary manager leaves, does the stock lose exactly what that person was worth? The question here: around the departure or death of a celebrated CEO, how did the share price move after one day, one month and one year? I test it with Apple and Berkshire.",
+      "title_zh": "传奇CEO离开后股价会怎样？以乔布斯离任后的苹果（2011年）与巴菲特离任后的伯克希尔（2025—2026年），检验1天、1个月、1年的股价变化",
+      "lead_zh": "伯克希尔·哈撒韦于2026年12月1日宣布，名誉董事长沃伦·巴菲特去世，享年96岁。消息公布后，其股价在盘后下跌0.8%。巴菲特于2025年5月宣布卸任CEO，2026年1月起由格雷格·阿贝尔担任CEO。传奇经营者离开时，股价会按其个人价值下跌吗？本文的问题是：传奇CEO卸任或去世前后，股价在1天、1个月、1年内如何变化？以苹果和伯克希尔两家公司检验。"
+    },
     {
       "slug": "housing-starts-construction-cost",
       "date": "2026-12-01",
