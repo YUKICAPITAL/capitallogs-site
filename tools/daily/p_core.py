@@ -46,6 +46,10 @@ def add(n,kind,title,paras,close,url=None,tags=None,take=None,mine=None,allow=()
     if not (title.startswith('【') and title.endswith('】')): err.append('タイトル')
     if not tags or len(tags)<6: err.append('タグ')
     if k=='ニュース' and not url: err.append('URL')
+    # 対策277（24 #475）：URL を付けてよいのはニュースと告知（S・N）だけ。note の URL は告知 N だけ。告知以外の本文で note を宣伝しない
+    if url and k not in ('ニュース','告知'): err.append('URL不可（ニュース・告知以外｜対策277）')
+    if url and 'note.com' in url and not str(n).startswith('N'): err.append('note のURLは告知Nだけ（対策277）')
+    if k!='告知' and re.search(r'note(に|で|を|の記事)',body) and 'note' not in allow: err.append('本文で note を告知している（告知Nに分ける｜対策277）')
     if k not in ('資本移動','資本枠','告知'):
         if not take: err.append('持ち帰りの一文なし')
         else:

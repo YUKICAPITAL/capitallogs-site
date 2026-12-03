@@ -20,6 +20,7 @@ for n,s in posts.items():
     if ntag<6: ng.append(f'タグ{ntag}')
     ng+=['料理名:'+w for w in ('shumai','spring roll','sweet and sour','rice noodle','zha cai','century egg','dim sum','烧卖','春卷','咕咾肉','米粉','榨菜','皮蛋','点心','char siu','叉烧') if w in s.lower()]
     ng+=['円の言い換え:'+m.group(0) for m in re.finditer(YW,s)]
+    if not n.startswith('N') and re.search(r'note\.com|ift\.tt',s): ng.append('告知N以外に note のリンク（対策277）')
     if ng: extra+=1; print('#'+n,ng)
     head=''.join(re.split(r'(?<=[.?!。？！])\s*',s.split('\n\n',1)[1])[:2])
     if n!='1' and re.search(r'(I live in|here in|from inside|from|watching from|in) (Japan|Tokyo)|我住在日本|我在日本|在日本|从日本|身在东京|在东京',head,re.I): pos+=1
