@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T10:16:40+09:00",
+  "updated": "2026-12-03T11:00:00+09:00",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -16,38 +16,38 @@
     "note": "https://note.com/capitallogs"
   },
   "capital": {
-    "date": "2026-12-02",
-    "label": "12.2（水）",
-    "total": 385493506,
-    "diff": 7771508,
-    "diff_pct": 2.06,
-    "unreal": 50872881,
-    "unreal_pct": 15.32,
+    "date": "2026-12-03",
+    "label": "12.3（木）",
+    "total": 390655479,
+    "diff": 5161973,
+    "diff_pct": 1.34,
+    "unreal": 56034854,
+    "unreal_pct": 16.87,
     "cash": 2501371,
-    "cash_pct": 0.65,
-    "trade": "売買なし（三井住友トラスト・三井住友FGの配当1,623,835円が入金）",
+    "cash_pct": 0.64,
+    "trade": "売買なし",
     "alloc": [
       {
         "name": "国内株",
-        "pct": 47.11,
+        "pct": 46.7,
         "name_en": "JP stocks",
         "name_zh": "日本股票"
       },
       {
         "name": "投信",
-        "pct": 26.86,
+        "pct": 26.7,
         "name_en": "Funds",
         "name_zh": "基金"
       },
       {
         "name": "外国株",
-        "pct": 25.38,
+        "pct": 25.96,
         "name_en": "Foreign stocks",
         "name_zh": "海外股票"
       },
       {
         "name": "現金",
-        "pct": 0.65,
+        "pct": 0.64,
         "name_en": "Cash",
         "name_zh": "现金"
       }
@@ -176,24 +176,28 @@
       {
         "date": "2026-12-02",
         "total": 385493506
+      },
+      {
+        "date": "2026-12-03",
+        "total": 390655479
       }
     ],
-    "label_en": "Dec 1 (Tue)",
-    "label_zh": "12.1（周二）",
-    "trade_en": "No trades (¥1,623,835 of dividends from Sumitomo Mitsui Trust and SMFG received)",
-    "trade_zh": "无交易（收到三井住友信托与三井住友FG股息1,623,835日元）",
+    "label_en": "Dec 3 (Thu)",
+    "label_zh": "12.3（周四）",
+    "trade_en": "No trades",
+    "trade_zh": "无交易",
     "week": {
-      "from": "2026-11-24",
-      "to": "2026-12-01",
-      "diff": 10029507,
-      "diff_pct": 2.73
+      "from": "2026-11-26",
+      "to": "2026-12-03",
+      "diff": 25514644,
+      "diff_pct": 6.99
     }
   },
   "conditions": [
     {
       "title": "SpaceX を +500株",
       "rule": "終値が 100ドルを割ったら",
-      "now": "137.92 ドル（11/30）",
+      "now": "137.50 ドル（12/1）",
       "status": "未達",
       "title_en": "Add 500 SpaceX",
       "rule_en": "if the close falls below $100",
@@ -201,13 +205,13 @@
       "title_zh": "SpaceX 加仓500股",
       "rule_zh": "收盘价跌破100美元时",
       "status_zh": "未达",
-      "now_en": "$137.92 (Nov 30)",
-      "now_zh": "137.92 美元（11/30）"
+      "now_en": "$137.50 (Dec 1)",
+      "now_zh": "137.50 美元（12/1）"
     },
     {
       "title": "IonQ を +500株",
       "rule": "20ドルを割ったら",
-      "now": "26.26ドル（11/30）・3,000株",
+      "now": "27.89ドル（12/1）・3,000株",
       "status": "未達",
       "title_en": "Add 500 IonQ",
       "rule_en": "if it falls below $20",
@@ -215,13 +219,13 @@
       "title_zh": "IonQ 加仓500股",
       "rule_zh": "跌破20美元时",
       "status_zh": "未达",
-      "now_en": "$26.26 (Nov 30); 3,000 shares",
-      "now_zh": "26.26美元（11/30）；共3,000股"
+      "now_en": "$27.89 (Dec 1); 3,000 shares",
+      "now_zh": "27.89美元（12/1）；共3,000股"
     },
     {
       "title": "三井住友FG を買い増し",
       "rule": "3,000円をしっかり割ったら",
-      "now": "3,176円（12/2）",
+      "now": "3,193円（12/3）",
       "status": "未達",
       "title_en": "Add SMFG (8316)",
       "rule_en": "if it clearly breaks below ¥3,000",
@@ -229,13 +233,13 @@
       "title_zh": "加仓三井住友FG",
       "rule_zh": "明确跌破3,000日元时",
       "status_zh": "未达",
-      "now_en": "¥3,176 (Dec 2)",
-      "now_zh": "3,176日元（12/2）"
+      "now_en": "¥3,193 (Dec 3)",
+      "now_zh": "3,193日元（12/3）"
     },
     {
       "title": "SpaceX の積み立て",
       "rule": "外壁補修の見積もりが出るまで",
-      "now": "137.92 ドル（11/30）",
+      "now": "137.50 ドル（12/1）",
       "status": "外壁補修の見積もり待ち（12月中）",
       "title_en": "Monthly SpaceX purchases",
       "rule_en": "until the exterior-wall repair estimate is in",
@@ -243,21 +247,21 @@
       "title_zh": "SpaceX 定投",
       "rule_zh": "等外墙维修报价出来",
       "status_zh": "等待外墙维修报价（12月内）",
-      "now_en": "$137.92 (Nov 30)",
-      "now_zh": "137.92 美元（11/30）"
+      "now_en": "$137.50 (Dec 1)",
+      "now_zh": "137.50 美元（12/1）"
     },
     {
       "title": "Anthropic を +500株（法人の口座）",
       "rule": "公開価格83ドルを割ったら",
-      "now": "91.88ドル（11/27）",
+      "now": "109.92ドル（12/2）",
       "status": "未達（個人の口座で1,500株は約定済み）",
       "title_en": "Add 500 Anthropic (company account)",
       "rule_en": "if it falls below the $83 offer price",
-      "now_en": "$91.88 (Nov 27)",
+      "now_en": "$109.92 (Dec 2)",
       "status_en": "Not yet (1,500 shares filled in my personal account)",
       "title_zh": "Anthropic 加仓500股（公司账户）",
       "rule_zh": "跌破83美元发行价时",
-      "now_zh": "91.88美元（11/27）",
+      "now_zh": "109.92美元（12/2）",
       "status_zh": "未达（个人账户的1,500股已成交）"
     }
   ],
@@ -360,7 +364,7 @@
     }
   ],
   "posts": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "count": 27,
     "items": [
       {
@@ -368,56 +372,62 @@
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.2",
-        "kind": "判断枠",
-        "kind_en": "Judgment",
-        "kind_zh": "判断",
-        "title": "160円でもドルはドルで持つ",
-        "title_en": "At 160 yen, dollars stay in dollars",
-        "title_zh": "160日元也让美元保持美元"
-      },
-      {
-        "url": "https://x.com/capitallogs",
-        "url_en": "https://x.com/YUKICAPITALen",
-        "url_zh": "https://x.com/YUKICAPITALchin",
-        "impressions": null,
-        "time": "12.2",
-        "kind": "日記",
-        "kind_en": "Diary",
-        "kind_zh": "日记",
-        "title": "自転車で共同創業者に会い、1000m泳ぎ、家でジンギスカン",
-        "title_en": "Cycling to my co-founder, a 1,000m swim and lamb barbecue at home",
-        "title_zh": "骑车见联合创始人，游泳1000米，在家吃成吉思汗烤肉"
-      },
-      {
-        "url": "https://x.com/capitallogs",
-        "url_en": "https://x.com/YUKICAPITALen",
-        "url_zh": "https://x.com/YUKICAPITALchin",
-        "impressions": null,
-        "time": "12.2",
+        "time": "12.3",
         "kind": "長文",
         "kind_en": "Long read",
         "kind_zh": "长文",
-        "title": "再開発の真ん中の20年持ったビル、倍なら手放す",
-        "title_en": "A building I have owned 20 years sits mid-redevelopment; I would sell at about double",
-        "title_zh": "持有20年的楼位于再开发中心，价格翻倍才出售"
+        "title": "駐車場の賃料が30万円から66万円へ、相場は別の会社の申込みが教えてくれた",
+        "title_en": "My parking lot's rent rises from $1,865 to $4,102. Another company's application showed me the market price",
+        "title_zh": "停车场租金从12,516元人民币（1,865美元）涨到27,535元人民币（4,102美元），市场价是另一家公司的申请告诉我的"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.2",
+        "time": "12.3",
+        "kind": "判断枠",
+        "kind_en": "Judgment",
+        "kind_zh": "判断",
+        "title": "M&Aで売り時と言われても、「売りませんか」の誘いを僕は全部断る",
+        "title_en": "Even when people say it is time to sell through M&A, I turn down every \"would you sell?\" offer",
+        "title_zh": "即使人们说靠并购卖出正当时，“要不要卖”的邀约我全部谢绝"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.3",
         "kind": "ニュース",
         "kind_en": "News",
         "kind_zh": "新闻",
-        "title": "SpaceXとテスラ、交換比率4倍が僕の線",
-        "title_en": "SpaceX and Tesla: a 4x exchange ratio is my line",
-        "title_zh": "SpaceX与特斯拉：换股比例4倍是我的界线"
+        "title": "日銀が1.5%へ利上げの公算、借入ゼロの僕は銀行株の値動きだけを見る",
+        "title_en": "The Bank of Japan looks set to raise rates to 1.5%. With zero debt, I only watch my bank stocks",
+        "title_zh": "日本央行大概率加息至1.5%，零负债的我只看银行股的走势"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.3",
+        "kind": "日記",
+        "kind_en": "Diary",
+        "kind_zh": "日记",
+        "title": "実家の犬が久しぶりで喜んだ夜、信濃屋の水炊きと細麺の沖縄そばを家族で食べた",
+        "title_en": "My parents' dog was happy to see us after a while. That night, my family had Shinanoya chicken hot pot and thin Okinawa soba",
+        "title_zh": "老家的狗隔了一阵子见到我们很开心的那晚，家里吃了信浓屋的鸡肉水炊锅和细面冲绳面"
       }
     ]
   },
   "note": [
+    {
+      "date": "2026-12-02",
+      "title": "バフェットはアベル氏に後継を決めて去った。40年続く店と資産管理会社を、僕は「感覚の言語化」で次の代へ渡す",
+      "url": "https://note.com/capitallogs/n/nc8c3b6b0acea",
+      "image": "https://assets.st-note.com/production/uploads/images/343583765/rectangle_large_type_2_3eb3633c06067e288b1d8213be49fee5.png"
+    },
     {
       "date": "2026-12-02",
       "title": "バフェットの「会社と結婚する気合」。18歳で読んだ伝記の絵本『スノーボール』から、僕が今も守る買い方の物差し",
@@ -678,25 +688,25 @@
     }
   ],
   "diary": {
-    "date": "2026-12-01（火）",
-    "place": "共同創業者の事務所・ジム・自宅・サウナ",
-    "title": "自転車で共同創業者に会い、1000m泳ぎ、家でジンギスカン",
-    "text": "自転車で共同創業者の事務所へ行き、ジムで約1000m泳いだ。夜は家族とジンギスカン鍋で焼肉をし、幼なじみの友達から結婚の知らせを聞いた。",
+    "date": "2026-12-02（水）",
+    "place": "実家・自宅",
+    "title": "実家の犬と遊び、信濃屋の水炊きと細麺の沖縄そば",
+    "text": "家族で実家に寄り、犬とボールで遊んだ。夜は信濃屋の鶏の水炊きに細麺の沖縄そばを合わせ、島とうがらし酢をかけた。食後は家族4人でハーゲンダッツを食べた。",
     "image": "",
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
-    "date_en": "Tue, Dec 1, 2026",
-    "date_zh": "2026.12.1（周二）",
-    "place_en": "My co-founder's office, the gym, home, a sauna",
-    "place_zh": "联合创始人的办公室、健身房、家、桑拿",
-    "title_en": "Cycling to my co-founder, a 1,000m swim and lamb barbecue at home",
-    "title_zh": "骑车见联合创始人，游泳1000米，在家吃成吉思汗烤肉",
-    "text_en": "I cycled to my co-founder's office and swam about 1,000m at the gym. In the evening we grilled meat on a Genghis Khan pan at home, and a childhood friend told me he is getting married.",
-    "text_zh": "我骑车去联合创始人的办公室，在健身房游了约1000米。晚上和家人用成吉思汗锅烤肉，还听到发小要结婚的消息。"
+    "date_en": "Wed, Dec 2, 2026",
+    "date_zh": "2026.12.2（周三）",
+    "place_en": "My parents' home, home",
+    "place_zh": "父母家、家",
+    "title_en": "Playing with my parents' dog, then Shinanoya chicken hot pot and thin Okinawa soba",
+    "title_zh": "和父母家的狗玩，吃信浓屋鸡肉水炊锅和细面冲绳面",
+    "text_en": "We stopped by my parents' home and I played ball with the dog. In the evening we had Shinanoya chicken hot pot finished with thin Okinawa soba and island chili vinegar. After dinner the four of us had Häagen-Dazs.",
+    "text_zh": "一家人回父母家，我和狗玩球。晚上吃了信浓屋鸡肉水炊锅，用细面冲绳面收尾，并加了岛辣椒醋。饭后一家四口吃了哈根达斯。"
   },
   "media": {
-    "updated": "2026-12-02 10:16",
+    "updated": "2026-12-03 09:51",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -704,7 +714,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 181,
+        "count": 180,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -712,7 +722,7 @@
         "name": "X English",
         "handle": "@YUKICAPITALen",
         "url": "https://x.com/YUKICAPITALen",
-        "count": 122,
+        "count": 124,
         "name_en": "X English",
         "name_zh": "X 英文"
       },
@@ -739,29 +749,29 @@
           "name": "X 日本語",
           "name_en": "X Japanese",
           "name_zh": "X 日文",
-          "d7": 31872,
-          "d28": 183121
+          "d7": 26626,
+          "d28": 177156
         },
         {
           "name": "X English",
           "name_en": "X English",
           "name_zh": "X 英文",
-          "d7": 7546,
-          "d28": 32709
+          "d7": 7655,
+          "d28": 33030
         },
         {
           "name": "X 中文",
           "name_en": "X Chinese",
           "name_zh": "X 中文",
-          "d7": 5928,
-          "d28": 30615
+          "d7": 4929,
+          "d28": 29440
         },
         {
           "name": "note",
           "name_en": "note",
           "name_zh": "note",
-          "d7": 881,
-          "d28": 4672
+          "d7": 1095,
+          "d28": 4830
         },
         {
           "name": "サイト",
@@ -771,8 +781,8 @@
           "d28": 640
         }
       ],
-      "total_d7": 46368,
-      "total_d28": 251757
+      "total_d7": 40446,
+      "total_d28": 245096
     },
     "site": {
       "visits_24h": 6,
@@ -781,9 +791,6 @@
     },
     "daily": {
       "dates": [
-        "2026-11-03",
-        "2026-11-04",
-        "2026-11-05",
         "2026-11-06",
         "2026-11-07",
         "2026-11-08",
@@ -808,12 +815,12 @@
         "2026-11-27",
         "2026-11-28",
         "2026-11-29",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
       ],
       "x_ja": [
-        1801,
-        9500,
-        8113,
         11069,
         7522,
         6245,
@@ -838,12 +845,12 @@
         4211,
         3853,
         4926,
-        187
+        5136,
+        3796,
+        4644,
+        60
       ],
       "x_en": [
-        593,
-        1427,
-        1618,
         1610,
         1052,
         1033,
@@ -868,12 +875,12 @@
         1089,
         1395,
         1140,
-        72
+        1691,
+        1137,
+        1196,
+        7
       ],
       "x_zh": [
-        558,
-        1491,
-        1609,
         1383,
         1453,
         1703,
@@ -898,12 +905,12 @@
         816,
         826,
         770,
-        34
+        926,
+        962,
+        621,
+        8
       ],
       "note": [
-        99,
-        256,
-        179,
         226,
         106,
         167,
@@ -928,29 +935,43 @@
         185,
         85,
         117,
-        16
+        119,
+        255,
+        307,
+        27
       ]
     },
     "today": {
-      "date": "2026-11-30",
-      "x_ja": 187,
-      "x_en": 72,
-      "x_zh": 34,
-      "note": 16,
+      "date": "2026-12-03",
+      "x_ja": 60,
+      "x_en": 7,
+      "x_zh": 8,
+      "note": 27,
       "site_visits_24h": 6,
       "site_pv_24h": 12,
-      "at": "2026-12-01 10:30"
+      "at": "2026-12-03 09:51"
     },
     "intraday": [
       {
-        "at": "2026-12-01 10:30",
-        "x": 293,
+        "at": "2026-12-03 09:51",
+        "x": 75,
         "site_pv_24h": 12,
         "site_visits_24h": 6
       }
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-03",
+      "label": "12.3（木）",
+      "total": 390655479,
+      "diff_pct": 1.34,
+      "memo": "前日比 +5,161,973円 ｜ 売買なし ｜ note 2本 ｜ 記事 2本",
+      "memo_en": "Day change +¥5,161,973 ｜ No trades ｜ 2 notes ｜ 2 articles",
+      "memo_zh": "较上一交易日 +5,161,973日元 ｜ 无交易 ｜ note 2篇 ｜ 文章 2篇",
+      "label_en": "Dec 3 Thu",
+      "label_zh": "12.3 周四"
+    },
     {
       "date": "2026-12-02",
       "label": "12.2（水）",
@@ -1481,6 +1502,44 @@
     }
   ],
   "articles": [
+    {
+      "slug": "skylark-half-price-coupon",
+      "date": "2026-12-03",
+      "image": "images/articles/skylark-half-price-coupon/hero.jpg",
+      "category": "企業分析",
+      "category_en": "Company analysis",
+      "category_zh": "企业分析",
+      "tags": [
+        "company",
+        "business",
+        "economy"
+      ],
+      "title": "すかいらーくは半額クーポンで何を取り戻したいのか。2026年の既存店の客数と客単価を月次で並べ、値引きの損益分岐を試算",
+      "lead": "すかいらーくホールディングスは12月3日から21日まで、ガストやバーミヤンなど14ブランドで「半額クーポン祭り」を開く。対象は97品で、全国約2,550店が参加する。 2026年の外食は、値上げで売上を伸ばしてきた。すかいらーくも既存店の売上は前年を上回っているが、その中身は客単価の上昇が中心だった。 本稿の問いは、半額クーポンで何を取り戻そうとしているのか、である。2026年の月次の数字から客数と客単価を分け、値引きで売上を保つのに何人の来店が要るかを試算する。",
+      "title_en": "What is Skylark trying to win back with half-price coupons? Lining up 2026 monthly customer counts and average spend at its same stores, and estimating the break-even of the discount",
+      "lead_en": "From December 3 to 21, Skylark Holdings, Japan's largest family-restaurant operator, is running a half-price coupon festival across 14 brands including Gusto and Bamiyan. It covers 97 menu items at about 2,550 restaurants nationwide. Japan's restaurant industry grew sales in 2026 mainly by raising prices. Skylark's same-store sales also beat last year, but the gain came mostly from higher spending per customer. The question here: what is Skylark trying to win back with half-price coupons? I split 2026 monthly data into customer count and average spend, and estimate how many extra visits a discount needs to keep sales flat.",
+      "title_zh": "云雀想用半价优惠券夺回什么？按月排列2026年既有店的客数与客单价，估算折扣的盈亏平衡",
+      "lead_zh": "日本最大的家庭餐厅运营商云雀控股（Skylark）于12月3日至21日，在Gusto、Bamiyan等14个品牌举办“半价优惠券节”。对象为97道菜品，全国约2,550家门店参加。2026年日本餐饮业主要靠涨价拉动销售额。云雀的既有店销售额也高于上年，但增长主要来自客单价的上升。本文的问题是：云雀想用半价优惠券夺回什么？我用2026年的月度数据把客数和客单价分开，估算要靠折扣维持销售额需要多少来店。"
+    },
+    {
+      "slug": "lawson-cooking-robot",
+      "date": "2026-12-03",
+      "image": "images/articles/lawson-cooking-robot/hero.jpg",
+      "category": "実業",
+      "category_en": "Business",
+      "category_zh": "实业",
+      "tags": [
+        "business",
+        "tech",
+        "company"
+      ],
+      "title": "コンビニの調理ロボは日販をどこまで押し上げるのか。ローソンの北大塚と海老名の実績を、「日販30%増」の目標と並べて試算",
+      "lead": "ローソンは12月3日から、調理ロボットで作るラーメンを東京と神奈川の3店で売り始める。5品で、値段は399円から699円、注文から5〜10分で出てくる。 ローソンは2030年度に向けて、1店1日あたりの売上（日販）を30%上げる目標を掲げている。調理ロボは、その手段の1つとして2025年から試されてきた。 本稿の問いは、コンビニの調理ロボは日販をどこまで押し上げるのか、である。先行した店の実績を並べ、店内調理品の割合ごとに日販への効き方を試算する。",
+      "title_en": "How far can cooking robots lift a convenience store's daily sales? Lawson's results at Kita-Otsuka and Ebina, set against its goal of raising daily sales 30%",
+      "lead_en": "From December 3, Lawson, one of Japan's three big convenience-store chains, will sell ramen made by a cooking robot at three stores in Tokyo and Kanagawa. There are five dishes priced from ¥399 ($2.48) to ¥699 ($4.34), ready 5 to 10 minutes after ordering. Lawson aims to raise sales per store per day (daily sales) by 30% by fiscal 2030. Cooking robots have been tested since 2025 as one way to get there. The question here: how far can cooking robots lift a convenience store's daily sales? I line up results from the early stores and estimate the effect on daily sales for different shares of in-store dishes.",
+      "title_zh": "便利店的烹饪机器人能把日均销售额推高多少？把罗森北大塚和海老名的实绩与“日均销售额增长30%”的目标放在一起估算",
+      "lead_zh": "日本三大便利店之一的罗森从12月3日起，在东京和神奈川的3家门店销售用烹饪机器人制作的拉面。共5款，价格为399日元至699日元，约合16.65元人民币（2.48美元）至29.16元人民币（4.34美元），下单后5至10分钟出餐。罗森提出到2030财年把每店每日销售额（日均销售额）提高30%的目标。烹饪机器人从2025年起作为手段之一接受测试。本文的问题是：便利店的烹饪机器人能把日均销售额推高多少？我把先行门店的实绩排在一起，按店内烹饪商品的占比估算对日均销售额的影响。"
+    },
     {
       "slug": "berkshire-japan-trading-houses-multiple",
       "date": "2026-12-02",
