@@ -1,7 +1,7 @@
 # 対策280：工程表は項目ごとに証拠を書いて1つずつ済にする。一括で済にしない（24 #481〜#483）
 # usage: ro.py init | ro.py done KEY "証拠（URL・件数・時刻など8字以上）" | ro.py check
 import json,sys,os,datetime
-TODAY=(datetime.datetime.utcnow()+datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
+TODAY=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
 F='/home/claude/work/ro.json'
 ITEMS=[
 ('note1','note 1本目 下書き保存・見出し画像・予約'),
@@ -27,6 +27,10 @@ elif c=='done':
     k,ev=sys.argv[2],' '.join(sys.argv[3:])
     if k not in dict(ITEMS): sys.exit('STOP: 無い項目 '+k)
     if len(ev)<8: sys.exit('STOP: 証拠が短い（URL・件数・時刻を書く）')
+    if k=='img1' and not ev.startswith('対象外（') and not os.path.exists('/home/claude/work/img_1.txt'): sys.exit('STOP: img_1.txt が無い。graph.py を先に（土日祝・お休みの日は「対象外（土日祝の資本枠）」）')
+    if k=='x':
+        r='/home/claude/work/runs_all.txt'; nr=sum(1 for l in open(r) if l.strip()) if os.path.exists(r) else 0
+        if str(nr) not in ev: sys.exit(f'STOP: runs_all.txt は {nr} 行。証拠にその数を書く')
     d[k]=ev; json.dump(d,open(F,'w'),ensure_ascii=False); print('済',k,ev)
 else:
     r=[f'[ ] {k} {t}' for k,t in ITEMS if not d.get(k)]

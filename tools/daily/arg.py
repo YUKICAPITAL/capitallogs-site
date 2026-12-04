@@ -6,11 +6,12 @@ if l=='ja' and n in ('N1','N2'):
     if n=='N1' and not os.path.exists(f):
         sys.exit('STOP: N1 は note 1本目の公開を Chrome で確かめ、'+f+' に「HH:MM 題」を書いてから（対策276）')
 # 対策279：#1 資本移動は推移グラフ画像つきでしか出さない（24 #479・継続事項309）
-if n=='1':
+_k=[p.get('kind','') for p in json.load(open('/home/claude/work/ja.json')) if str(p['n'])=='1'] if os.path.exists('/home/claude/work/ja.json') else []
+if n=='1' and _k and _k[0]=='資本移動':   # 平日の資本移動だけ。土日祝の資本枠・お休みの資本枠は金額を出さないので画像を付けない
     f='/home/claude/work/img_1.txt'
     u=open(f).read().strip() if os.path.exists(f) else ''
     png='/home/claude/work/site/images/capital/'+u.rsplit('/',1)[-1]
-    if not u.startswith('https://') or not os.path.exists(png) or os.system('cd /home/claude/work/site && git ls-files --error-unmatch images/capital/'+u.rsplit('/',1)[-1]+' >/dev/null 2>&1'):
+    if not u.startswith('https://') or not os.path.exists(png) or os.system('cd /home/claude/work/site && git ls-files --error-unmatch images/capital/'+u.rsplit('/',1)[-1]+' >/dev/null 2>&1') or os.popen('cd /home/claude/work/site && git rev-list --count @{u}..HEAD 2>/dev/null').read().strip()!='0':
         sys.exit('STOP: #1 は総金融資産の推移グラフ画像つき。python3 tools/graph.py で画像を作り、サイトの commit に入れて push してから。IFTTT は post_new_tweet_with_image（対策279）')
     sys.stderr.write('★ #1 は post_new_tweet_with_image／photo_url='+u+'\n')
 if l=='ja': t=[p['text'] for p in json.load(open('/home/claude/work/ja.json')) if str(p['n'])==n][0]
