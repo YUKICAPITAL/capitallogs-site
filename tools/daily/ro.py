@@ -4,6 +4,7 @@ import json,sys,os,datetime
 TODAY=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
 F='/home/claude/work/ro.json'
 ITEMS=[
+('pre','朝の前提の確認（note のマガジン3つが実在・Cloudflare にログイン済み・X の安全確認なし｜便1の直後に Chrome で。欠けは便1の直後に本人へ1行｜対策289）'),
 ('note1','note 1本目 下書き保存・見出し画像・予約'),
 ('note2','note 2本目 下書き保存・見出し画像・20:00予約'),
 ('mag1','note 1本目を該当マガジンに追加（26 PRODUCT 0章(c)）'),
