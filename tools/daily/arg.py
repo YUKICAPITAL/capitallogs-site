@@ -9,9 +9,10 @@ if l=='ja' and n in ('N1','N2'):
 if n=='1':
     f='/home/claude/work/img_1.txt'
     u=open(f).read().strip() if os.path.exists(f) else ''
-    if not u.startswith('https://'):
-        sys.exit('STOP: #1 は総金融資産の推移グラフ画像つき。画像を site に置き、その https URL を '+f+' に書いてから。IFTTT は post_new_tweet_with_image（対策279）')
-    sys.stderr.write('★ #1 は post_new_tweet_with_image／image_url='+u+'\n')
+    png='/home/claude/work/site/images/capital/'+u.rsplit('/',1)[-1]
+    if not u.startswith('https://') or not os.path.exists(png) or os.system('cd /home/claude/work/site && git ls-files --error-unmatch images/capital/'+u.rsplit('/',1)[-1]+' >/dev/null 2>&1'):
+        sys.exit('STOP: #1 は総金融資産の推移グラフ画像つき。python3 tools/graph.py で画像を作り、サイトの commit に入れて push してから。IFTTT は post_new_tweet_with_image（対策279）')
+    sys.stderr.write('★ #1 は post_new_tweet_with_image／photo_url='+u+'\n')
 if l=='ja': t=[p['text'] for p in json.load(open('/home/claude/work/ja.json')) if str(p['n'])==n][0]
 else: t=json.load(open('/home/claude/work/'+('en.json' if l=='en' else 'cn.json')))[n]
 # 対策259：中国語の「约」の重なりを止める（24 #474）
