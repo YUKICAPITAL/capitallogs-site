@@ -1,8 +1,13 @@
 import re,json,sys
 sys.path.insert(0,'/home/claude/work/tools'); from conv import ja_yen
 lang=sys.argv[1]; path='/home/claude/work/'+('en.json' if lang=='en' else 'cn.json')
-src=open('/home/claude/work/proj/19 LOCALIZATION AGENT.md',encoding='utf-8').read()
-code=re.search(r"```python\n(import re, json.*?)```",src,re.S).group(1); g={}; exec(code,g)
+import os
+_P19='/home/claude/work/proj/19 LOCALIZATION AGENT.md'
+if os.path.exists(_P19):
+    src=open(_P19,encoding='utf-8').read(); code=re.search(r"```python\n(import re, json.*?)```",src,re.S).group(1)
+else:
+    code=open('/home/claude/work/tools/scan_rules.py',encoding='utf-8').read(); print('★proj/19 が無いので tools/scan_rules.py（写し）で走査（対策288）')
+g={}; exec(code,g)
 ja=json.load(open('/home/claude/work/ja.json'))
 REVJ=[r'ではなく',r'ではない。[^。]*だ。',r'じゃなくて']
 ja_inv={str(p['n']):sum(len(re.findall(r,p['text'])) for r in REVJ) for p in ja}
