@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NSAは12月3日に何を求めたのか。CNSA 2.0の移行期限とNISTの2035年案を並べ、「今盗んで後で解く」攻撃に間に合うかをMoscaの式で試算</title>
+<meta name="description" content="NSAは2022年のCNSA 2.0で、国の安全に関わるシステムの耐量子暗号への移行を2033年までに終える期限を置いていた。Moscaの式で試算すると、秘密を10年守る情報は、量子計算機が12年後に来るなら今から2年以内に移行を終えないと…">
+<meta property="og:title" content="NSAは12月3日に何を求めたのか。CNSA 2.0の移行期限とNISTの2035年案を並べ、「今盗んで後で解く」攻撃に間に合うかをMoscaの式で試算">
+<meta property="og:description" content="NSAは2022年のCNSA 2.0で、国の安全に関わるシステムの耐量子暗号への移行を2033年までに終える期限を置いていた。Moscaの式で試算すると、秘密を10年守る情報は、量子計算機が12年後に来るなら今から2年以内に移行を終えないと間に合わない。">
+<meta property="og:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/nsa-post-quantum-migration/hero.jpg">
+<meta property="og:url" content="https://yuki-capital.com/articles/nsa-post-quantum-migration/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@capitallogs">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/nsa-post-quantum-migration/hero.jpg">
+<meta property="og:type" content="article">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.art{max-width:760px;margin:0 auto;padding:24px 0 48px}
+.art .meta{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--muted)}
+.art h1{font-size:26px;line-height:1.45;margin:12px 0 16px}
+.art .lead{font-size:15px;line-height:1.9;color:var(--ink2);border-left:3px solid var(--accent);padding-left:14px;margin:0 0 20px}
+.art .lead p{margin:0}
+.art .card{padding:24px}
+.art h2{font-size:19px;margin:32px 0 12px;padding-top:4px}
+.art h2:first-child{margin-top:0}
+.art p{font-size:15.5px;line-height:2;margin:0 0 14px}
+.art figure{margin:20px 0;}
+.art figure img{width:100%;border-radius:12px;background:#fff}
+.art figcaption{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.6}
+.art .hero img{border-radius:18px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.art .tbl{overflow-x:auto;margin:12px 0 16px}
+.art table{border-collapse:collapse;font-size:13px;min-width:640px;width:100%}
+.art th,.art td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.art th{background:var(--accent-soft);font-weight:700}
+.art ol.src{font-size:12.5px;line-height:1.8;padding-left:18px;word-break:break-all}
+.art ol.src a{color:var(--accent)}
+.art .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.langsw{display:flex;gap:8px;font-size:12px}.langsw a{padding:4px 10px;border-radius:999px;background:var(--card)}.langsw a.on{background:var(--dark);color:#fff}
+@media(max-width:600px){.art h1{font-size:21px}.art .card{padding:18px}}
+</style>
+
+<!--seo-->
+<link rel="canonical" href="https://yuki-capital.com/articles/nsa-post-quantum-migration/">
+<link rel="alternate" hreflang="ja" href="https://yuki-capital.com/articles/nsa-post-quantum-migration/">
+<link rel="alternate" hreflang="en" href="https://yuki-capital.com/en/articles/nsa-post-quantum-migration/">
+<link rel="alternate" hreflang="zh-Hans" href="https://yuki-capital.com/zh/articles/nsa-post-quantum-migration/">
+<link rel="alternate" hreflang="x-default" href="https://yuki-capital.com/articles/nsa-post-quantum-migration/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="YUKI CAPITAL">
+<meta property="article:published_time" content="2026-12-04">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "NSAは12月3日に何を求めたのか。CNSA 2.0の移行期限とNISTの2035年案を並べ、「今盗んで後で解く」攻撃に間に合うかをMoscaの式で試算", "description": "12月3日、米国家安全保障局（NSA）は、国の安全に関わるシステムの運用者に、耐量子暗号への移行を直ちに進めるよう求めた。アマゾン、アップル、グーグル、マイクロソフト、OpenAIなどは、移行を支持する共同声明を出した。 NSAはもともと、2022年に「CNSA 2.0」という指針で移行の期限を示していた。今回の勧告は、その期限とどう違うのか。 本稿の問いは、NSAの勧告は移行の期限をどれだけ前に", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "inLanguage": "ja", "image": ["https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/nsa-post-quantum-migration/hero.jpg"], "author": {"@type": "Person", "name": "YUKI CAPITAL", "url": "https://yuki-capital.com/"}, "publisher": {"@type": "Organization", "name": "YUKI CAPITAL", "logo": {"@type": "ImageObject", "url": "https://yuki-capital.com/images/icon.png"}}, "mainEntityOfPage": "https://yuki-capital.com/articles/nsa-post-quantum-migration/", "keywords": ["サイバーセキュリティ", "量子", "テクノロジー"]}</script>
+<!--/seo-->
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a href="../../" class="brand"><img class="avatar" src="../../images/icon.png" alt=""><span>YUKI CAPITAL</span></a>
+<nav class="nav"><a href="../../articles/" class="primary">記事</a><a href="../../#capital">今日の資本</a><a href="../../archive/">毎日の記録</a><a href="../../#diary">日記</a><a href="../../about/">プロフィール</a></nav>
+<div class="hdr-actions"><a class="x" href="https://x.com/capitallogs" aria-label="X"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3l-7.3 8.3L21.8 21h-6.6l-4.6-6-5.3 6H2.3l7.8-8.9L2 3h6.7l4.2 5.5L17.5 3zm-1.1 16.2h1.8L7.7 4.7H5.8l10.6 14.5z"/></svg></a><a class="note" href="https://note.com/capitallogs">note</a></div>
+</div></header>
+<main class="wrap"><article class="art">
+<div class="meta"><span class="chip">サイバーセキュリティ</span><span class="chip">量子</span><span class="chip">テクノロジー</span><span class="num">2026年12月4日</span><span class="langsw" style="margin-left:auto"><a href="../../articles/nsa-post-quantum-migration/" data-setlang="ja" class="on">日本語</a><a href="../../en/articles/nsa-post-quantum-migration/" data-setlang="en">EN</a><a href="../../zh/articles/nsa-post-quantum-migration/" data-setlang="zh">中文</a></span></div>
+<h1>NSAは12月3日に何を求めたのか。CNSA 2.0の移行期限とNISTの2035年案を並べ、「今盗んで後で解く」攻撃に間に合うかをMoscaの式で試算</h1>
+<div class="lead"><p>12月3日、米国家安全保障局（NSA）は、国の安全に関わるシステムの運用者に、耐量子暗号への移行を直ちに進めるよう求めた。アマゾン、アップル、グーグル、マイクロソフト、OpenAIなどは、移行を支持する共同声明を出した。</p><p>NSAはもともと、2022年に「CNSA 2.0」という指針で移行の期限を示していた。今回の勧告は、その期限とどう違うのか。</p><p>本稿の問いは、NSAの勧告は移行の期限をどれだけ前に寄せる意味を持つのか、である。CNSA 2.0とNISTの資料から期限を並べ、Moscaの式で「今盗んで後で解く」攻撃に間に合うかを試算する。</p></div>
+<div class="tldr"><b>結論</b><ol><li>NSAは2022年のCNSA 2.0で、ソフトウェアの署名やネットワーク機器などの分野ごとに期限を置き、2033年までに移行を終える計画を示していた。NISTは今の公開鍵暗号を2035年までに使えなくする案を出している。</li><li>Moscaの式では、秘密を守る年数と移行にかかる年数の和が、量子計算機が来るまでの年数を超えると危ない。秘密を10年守る情報で、量子計算機が12年後に来るなら、移行に使える時間は2年しかない。</li><li>12月3日の勧告は、新しい期限を足したのではなく、「期限まで待たずに今から始めよ」という順番の変更と読める。根拠が明かされていないため、何が前に寄ったのかはまだ分からない。</li></ol></div>
+<div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 20px;font-size:13.5px">最新の判断は X で毎日 → <a href="https://x.com/capitallogs">@capitallogs</a></div>
+<figure class="hero"><img width="1600" height="900" src="../../images/articles/nsa-post-quantum-migration/hero.jpg" alt="image"><figcaption>イメージ図（YUKI CAPITAL作成）</figcaption></figure>
+<div class="card">
+<h2>問いと背景</h2>
+<p>先に言葉をそろえる。「耐量子暗号」は、量子計算機が実用になっても破られにくいと考えられる新しい暗号である。「CNSA 2.0」は、NSAが国の安全に関わるシステム向けに定めた、使ってよい暗号の一覧と移行の期限である。</p>
+<p>「今盗んで後で解く」攻撃は、暗号化された通信を今のうちに集めて保存し、量子計算機ができた後に解く手口を指す。英語ではHarvest now, decrypt laterと呼ばれる。</p>
+<p>12月3日の勧告について、報道は2つの点を伝えている。1つは、移行を「直ちに」進めるよう求めたこと。もう1つは、根拠として「最先端のAI企業から得た新しい知見」を挙げたことである。どの暗号がどれだけ危ないかは示されていない。</p>
+<p>NSAは、米国の国防と諜報の通信を守る役目を持つ。その機関が出す指針は、政府に製品を納める民間の会社にも事実上の基準として効く。CNSA 2.0の期限は、米国の大手のIT企業の製品計画にもすでに入っている。</p>
+<p>同じ日、市場は大きく動いた。ビットコインは1日で最大11%下げ、量子計算機の会社の株は上がり、サイバーセキュリティの株も買われた。勧告の中身より先に、期限が近づいたという受け止めが値段に出た。</p>
+<h2>データと方法</h2>
+<p>期限は、NSAのCNSA 2.0の資料（2022年9月公表、その後の更新を含む）と、NISTの資料から取った。NISTは2024年8月に耐量子暗号の標準FIPS 203・204・205を出し、11月に移行の期限案NIST IR 8547の草案を公表している。</p>
+<p>試算には「Moscaの式」を使った。カナダの研究者ミシェル・モスカ氏が示したもので、秘密を守る年数をX、移行にかかる年数をY、量子計算機が実用になるまでの年数をZとすると、X＋YがZを超えたときに情報は危なくなる。</p>
+<p>式の意味は単純である。量子計算機ができた日に、まだ守る必要のある秘密が古い暗号で残っていれば、その秘密は解かれうる。だから、移行は量子計算機の到来より、秘密を守る年数の分だけ早く終えなければならない。</p>
+<p>Xは情報の種類で、Yは組織の大きさで変わる。本稿では、Xを5年・10年・25年、Yを2年・5年・10年、Zを8年・12年・15年と置き、組み合わせごとに間に合うかを見た。</p>
+<p>Zの置き方は、量子計算機の必要な規模の見積もりを元にした。2025年の論文はRSA-2048を100万個未満の量子ビットで解けると見積もっており、今の機械との差から10〜15年前後という見方が多い。8年は、それより早まる場合として置いた。</p>
+<h2>結果</h2>
+<div class="tbl"><table><tr><th>分野（CNSA 2.0）</th><th>新しい暗号に対応し優先して使う</th><th>新しい暗号だけを使う</th></tr><tr><td>ソフトウェア・ファームウェアの署名</td><td>2025年まで</td><td>2030年まで</td></tr><tr><td>Webブラウザ・サーバー・クラウド</td><td>2025年まで</td><td>2033年まで</td></tr><tr><td>従来のネットワーク機器（VPN・ルーター）</td><td>2026年まで</td><td>2030年まで</td></tr><tr><td>OS</td><td>2027年まで</td><td>2033年まで</td></tr><tr><td>特殊な機器（制約の大きい機器など）</td><td>2030年まで</td><td>2033年まで</td></tr><tr><td>作り込みの古いシステム</td><td>更新か置き換え</td><td>2033年まで</td></tr></table></div>
+<figure><img width="1600" height="900" src="../../images/articles/nsa-post-quantum-migration/chart-timeline-ja.png" alt="chart"><figcaption>図1 CNSA 2.0の分野別の期限と、NISTの2030年・2035年案</figcaption></figure>
+<p>CNSA 2.0は、分野ごとに2段の期限を置いていた。まず新しい暗号に対応して優先して使い、その後に古い暗号をやめる。最も遅い分野でも、2033年には新しい暗号だけにする計画である。</p>
+<p>NISTの草案は、より広い範囲に期限を置いた。今の公開鍵暗号（112ビット相当の強さ）を2030年以降は非推奨とし、2035年までに使用不可とする。政府だけでなく、民間の製品にも影響する期限である。</p>
+<p>12月3日の勧告は、この表の期限を書き換えたとは報じられていない。求めたのは、期限を待たずに直ちに始めることだった。</p>
+<p>表を年で読むと、ソフトウェアの署名とネットワーク機器が最も早く、2030年に古い暗号をやめる。署名が先なのは、更新の仕組みそのものが乗っ取られると、後から直すことができなくなるためである。</p>
+<p>2033年と2035年の差も見ておきたい。国の安全に関わるシステムは民間より2年早く終える計画で、NSAはNISTより先を走る形を取ってきた。</p>
+<h2>感度分析</h2>
+<p>Moscaの式で、秘密を守る年数Xと量子計算機までの年数Zを動かし、移行に使える年数（Z−X）を計算した。0以下は、すでに間に合わないことを表す。</p>
+<div class="tbl"><table><tr><th>秘密を守る年数X</th><th>量子計算機まで8年</th><th>12年</th><th>15年</th></tr><tr><td>5年（一般的な通信）</td><td>3年</td><td>7年</td><td>10年</td></tr><tr><td>10年（企業の機密）</td><td>−2年</td><td>2年</td><td>5年</td></tr><tr><td>25年（国家機密・医療記録）</td><td>−17年</td><td>−13年</td><td>−10年</td></tr></table></div>
+<figure><img width="1600" height="900" src="../../images/articles/nsa-post-quantum-migration/chart-mosca-ja.png" alt="chart"><figcaption>図2 Moscaの式：秘密を守る年数と量子計算機までの年数から見た、移行に使える年数</figcaption></figure>
+<p>表の読み方を1つ示す。秘密を10年守る情報で、量子計算機が12年後に来るなら、12から10を引いた2年が移行に使える時間になる。この2年の間に、すべての機器と通信の暗号を入れ替えなければならない。</p>
+<p>25年守る情報は、どの置き方でも間に合わない。国の機密や医療の記録は、今送った時点で、将来に解かれる危険を抱えていることになる。</p>
+<p>10年守る情報は、量子計算機が12年後なら移行に使える時間は2年、8年後なら−2年である。大きな組織で移行に5年かかるなら、12年の置き方でも3年足りない。</p>
+<p>5年守る情報は、比較的余裕がある。ただ、量子計算機が8年で来れば、使える時間は3年に縮む。</p>
+<p>表から言えるのは、Zの置き方より、Xの長さのほうが結論を大きく動かすことである。Zを8年から15年に広げても、25年守る情報の答えは変わらない。守る年数の長い情報から先に移す、という順番が見えてくる。</p>
+<h2>考察</h2>
+<p>反対の見方もある。NSA自身は、差し迫った広い脅威ではないとしている。量子計算機の到達には大きな不確実性があり、Zを20年以上と見る研究者もいる。その場合、多くの情報には時間の余裕がある。</p>
+<p>一方で、移行の年数Yは軽く見られやすい。どこにどの暗号が使われているかを洗い出すだけで、大きな組織では数年かかるとされる。CISAとNSA、NISTが2023年に出した指針も、まず暗号の棚卸しから始めるよう求めている。暗号は、製品、通信の手順、証明書、古い機器の奥深くまで入っている。過去に弱い暗号をやめた例でも、移行には10年単位の時間がかかった。</p>
+<p>限界は3つある。12月3日の勧告の全文と根拠は公開されておらず、本稿は報道に頼っている。Zは推定で、幅が大きい。Xは情報の種類ごとの目安で、個々の組織では違う。</p>
+<p>答え合わせの基準は、NSAが勧告の根拠を示すか、CNSA 2.0の期限を書き換えるかである。期限が前に寄れば、量子計算機の到達Zを短く見直したことになる。逆に期限が変わらなければ、今回の勧告は順番の念押しだったと読める。</p>
+<p>もう1つの論点は、根拠の中身である。「AI企業からの新しい知見」が量子計算機の手順の改善を指すなら、必要な量子ビット数の見積もりがさらに下がった可能性がある。その場合、Zは本稿の置き方より短くなる。</p>
+<p>市場への示唆もある。移行が前倒しになるほど、暗号の入れ替えを手がける会社の仕事は増える。ただ、勧告の日の株価の上げは、仕事が売上に変わる速さより先を行っているのかもしれない。</p>
+<h2>結論</h2>
+<p>NSAは2022年の時点で、2033年までに国の安全に関わるシステムの移行を終える期限を置いていた。12月3日の勧告は、その期限を前に寄せたというより、今から直ちに始めよという順番の変更と読める。</p>
+<p>Moscaの式で見ると、10年以上守る秘密は、量子計算機が12年後に来るなら今から2年以内に移行を終える必要がある。守る側が急ぐ理由は、期限より、秘密を守る年数の長さにある。</p>
+<h2>僕はこう見ている</h2>
+<p>僕は量子計算機の会社の株を、IonQを中心に持っている。守る側が急ぎ始めたことは、量子の時代の始まりの合図の1つだと見ている。</p>
+<p>同時に、僕の会社でも、銀行と証券の二段階認証はすべて入れ、証券の注文は電話の口頭だけにしている。暗号の入れ替えは国と大企業の話に見えて、守りの順番を見直すことは自分の口座でもできると思う。</p>
+<h2>参考文献</h2><ol class="src"><li>NSA「Announcing the Commercial National Security Algorithm Suite 2.0（CNSA 2.0）」2022年9月 <a href="https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF" rel="noopener">https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF</a></li><li>NSA「The Commercial National Security Algorithm Suite 2.0 and Quantum Computing FAQ」 <a href="https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF" rel="noopener">https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF</a></li><li>NIST「FIPS 203 / 204 / 205（Post-Quantum Cryptography Standards）」2024年8月13日 <a href="https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved" rel="noopener">https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved</a></li><li>NIST「IR 8547（Initial Public Draft）Transition to Post-Quantum Cryptography Standards」2024年11月 <a href="https://csrc.nist.gov/pubs/ir/8547/ipd" rel="noopener">https://csrc.nist.gov/pubs/ir/8547/ipd</a></li><li>Michele Mosca「Cybersecurity in an era with quantum computers: will we be ready?」IEEE Security &amp; Privacy, 2018 <a href="https://doi.org/10.1109/MSP.2018.3761723" rel="noopener">https://doi.org/10.1109/MSP.2018.3761723</a></li><li>CISA・NSA・NIST「Quantum-Readiness: Migration to Post-Quantum Cryptography」2023年8月 <a href="https://www.cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography" rel="noopener">https://www.cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography</a></li><li>Craig Gidney「How to factor 2048 bit RSA integers with less than a million noisy qubits」arXiv, 2025年5月 <a href="https://arxiv.org/abs/2505.15917" rel="noopener">https://arxiv.org/abs/2505.15917</a></li><li>CoinDesk「Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears」2026年12月3日 <a href="https://www.coindesk.com/ja/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears" rel="noopener">https://www.coindesk.com/ja/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears</a></li><li>Yahoo Finance「Stock market today, Thursday, December 3」2026年12月3日 <a href="https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html" rel="noopener">https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html</a></li></ol>
+<p class="muted" style="font-size:12px">図とトップ画像はYUKI CAPITALが作成。本記事は筆者自身の記録であり、投資助言ではない。</p>
+<div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:16px 0 0;font-size:13.5px">最新の判断は X で毎日 → <a href="https://x.com/capitallogs">@capitallogs</a></div>
+<p>日々の数字と判断は X で、経営者としての実感は note で書いている。</p>
+<div class="cta"><a class="btn-dark" href="https://x.com/capitallogs">Xで毎日の数字を見る</a><a class="btn-light" href="https://note.com/capitallogs" style="border:1px solid var(--line)">note</a></div>
+</div>
+<!--related--><section class="related"><h2>関連する記事</h2><ul><li><a href="../what-is-post-quantum-cryptography/">量子計算機はRSAとビットコインの暗号を破れるのか。耐量子暗号とは何か――Shor・Gidney・NISTの資料で、必要な量子ビット数と今の機械の差を試算</a><span class="num">2026-12-04</span></li><li><a href="../megabank-core-systems/">メガバンク3行とりそなの勘定系システムは、本当に古くて危ないのか</a><span class="num">2026-10-25</span></li><li><a href="../supply-chain-shield/">矛より強い盾はない。マイクロソフトのクラウドとお名前.comの事件から見る、守りの技術と限界</a><span class="num">2026-10-23</span></li></ul></section><!--/related-->
+</article>
+<footer class="site-footer" style="padding-bottom:48px"><span>© 2026 YUKI CAPITAL</span><span><a href="../../">トップへ</a></span></footer>
+</main>
+<script>document.querySelectorAll('[data-setlang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.getAttribute('data-setlang'))}catch(e){}})});</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "abf23c1820ac43539efd93c2112996da"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>量子計算機はRSAとビットコインの暗号を破れるのか。耐量子暗号とは何か――Shor・Gidney・NISTの資料で、必要な量子ビット数と今の機械の差を試算</title>
+<meta name="description" content="RSA-2048を破るのに要る量子ビットは、2019年の見積もり約2,000万から2025年には100万未満へ下がった。公表された最大級の機械（約1,100）との差は約900倍で、量子ビット数が1.5年で2倍なら約15年かかる計算になる。">
+<meta property="og:title" content="量子計算機はRSAとビットコインの暗号を破れるのか。耐量子暗号とは何か――Shor・Gidney・NISTの資料で、必要な量子ビット数と今の機械の差を試算">
+<meta property="og:description" content="RSA-2048を破るのに要る量子ビットは、2019年の見積もり約2,000万から2025年には100万未満へ下がった。公表された最大級の機械（約1,100）との差は約900倍で、量子ビット数が1.5年で2倍なら約15年かかる計算になる。">
+<meta property="og:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/what-is-post-quantum-cryptography/hero.jpg">
+<meta property="og:url" content="https://yuki-capital.com/articles/what-is-post-quantum-cryptography/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@capitallogs">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/what-is-post-quantum-cryptography/hero.jpg">
+<meta property="og:type" content="article">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.art{max-width:760px;margin:0 auto;padding:24px 0 48px}
+.art .meta{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--muted)}
+.art h1{font-size:26px;line-height:1.45;margin:12px 0 16px}
+.art .lead{font-size:15px;line-height:1.9;color:var(--ink2);border-left:3px solid var(--accent);padding-left:14px;margin:0 0 20px}
+.art .lead p{margin:0}
+.art .card{padding:24px}
+.art h2{font-size:19px;margin:32px 0 12px;padding-top:4px}
+.art h2:first-child{margin-top:0}
+.art p{font-size:15.5px;line-height:2;margin:0 0 14px}
+.art figure{margin:20px 0;}
+.art figure img{width:100%;border-radius:12px;background:#fff}
+.art figcaption{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.6}
+.art .hero img{border-radius:18px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.art .tbl{overflow-x:auto;margin:12px 0 16px}
+.art table{border-collapse:collapse;font-size:13px;min-width:640px;width:100%}
+.art th,.art td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.art th{background:var(--accent-soft);font-weight:700}
+.art ol.src{font-size:12.5px;line-height:1.8;padding-left:18px;word-break:break-all}
+.art ol.src a{color:var(--accent)}
+.art .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.langsw{display:flex;gap:8px;font-size:12px}.langsw a{padding:4px 10px;border-radius:999px;background:var(--card)}.langsw a.on{background:var(--dark);color:#fff}
+@media(max-width:600px){.art h1{font-size:21px}.art .card{padding:18px}}
+</style>
+
+<!--seo-->
+<link rel="canonical" href="https://yuki-capital.com/articles/what-is-post-quantum-cryptography/">
+<link rel="alternate" hreflang="ja" href="https://yuki-capital.com/articles/what-is-post-quantum-cryptography/">
+<link rel="alternate" hreflang="en" href="https://yuki-capital.com/en/articles/what-is-post-quantum-cryptography/">
+<link rel="alternate" hreflang="zh-Hans" href="https://yuki-capital.com/zh/articles/what-is-post-quantum-cryptography/">
+<link rel="alternate" hreflang="x-default" href="https://yuki-capital.com/articles/what-is-post-quantum-cryptography/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="YUKI CAPITAL">
+<meta property="article:published_time" content="2026-12-04">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "量子計算機はRSAとビットコインの暗号を破れるのか。耐量子暗号とは何か――Shor・Gidney・NISTの資料で、必要な量子ビット数と今の機械の差を試算", "description": "12月3日、米国家安全保障局（NSA）は、国の安全に関わるシステムの運用者に、耐量子暗号への移行を直ちに進めるよう求めた。同じ日、ビットコインは1日で最大11%下げ、量子計算機の株は大きく上げた。 「量子計算機が暗号を破る」という話は、よく聞くわりに中身が見えにくい。何が、どれだけの規模の機械で、いつ破られうるのかは、数字で語られることが少ない。 本稿の問いは、今の公開鍵暗号を量子計算機が破るのに", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "inLanguage": "ja", "image": ["https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/what-is-post-quantum-cryptography/hero.jpg"], "author": {"@type": "Person", "name": "YUKI CAPITAL", "url": "https://yuki-capital.com/"}, "publisher": {"@type": "Organization", "name": "YUKI CAPITAL", "logo": {"@type": "ImageObject", "url": "https://yuki-capital.com/images/icon.png"}}, "mainEntityOfPage": "https://yuki-capital.com/articles/what-is-post-quantum-cryptography/", "keywords": ["量子", "サイバーセキュリティ", "テクノロジー"]}</script>
+<!--/seo-->
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a href="../../" class="brand"><img class="avatar" src="../../images/icon.png" alt=""><span>YUKI CAPITAL</span></a>
+<nav class="nav"><a href="../../articles/" class="primary">記事</a><a href="../../#capital">今日の資本</a><a href="../../archive/">毎日の記録</a><a href="../../#diary">日記</a><a href="../../about/">プロフィール</a></nav>
+<div class="hdr-actions"><a class="x" href="https://x.com/capitallogs" aria-label="X"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3l-7.3 8.3L21.8 21h-6.6l-4.6-6-5.3 6H2.3l7.8-8.9L2 3h6.7l4.2 5.5L17.5 3zm-1.1 16.2h1.8L7.7 4.7H5.8l10.6 14.5z"/></svg></a><a class="note" href="https://note.com/capitallogs">note</a></div>
+</div></header>
+<main class="wrap"><article class="art">
+<div class="meta"><span class="chip">量子</span><span class="chip">サイバーセキュリティ</span><span class="chip">テクノロジー</span><span class="num">2026年12月4日</span><span class="langsw" style="margin-left:auto"><a href="../../articles/what-is-post-quantum-cryptography/" data-setlang="ja" class="on">日本語</a><a href="../../en/articles/what-is-post-quantum-cryptography/" data-setlang="en">EN</a><a href="../../zh/articles/what-is-post-quantum-cryptography/" data-setlang="zh">中文</a></span></div>
+<h1>量子計算機はRSAとビットコインの暗号を破れるのか。耐量子暗号とは何か――Shor・Gidney・NISTの資料で、必要な量子ビット数と今の機械の差を試算</h1>
+<div class="lead"><p>12月3日、米国家安全保障局（NSA）は、国の安全に関わるシステムの運用者に、耐量子暗号への移行を直ちに進めるよう求めた。同じ日、ビットコインは1日で最大11%下げ、量子計算機の株は大きく上げた。</p><p>「量子計算機が暗号を破る」という話は、よく聞くわりに中身が見えにくい。何が、どれだけの規模の機械で、いつ破られうるのかは、数字で語られることが少ない。</p><p>本稿の問いは、今の公開鍵暗号を量子計算機が破るのに何個の量子ビットが要り、今の機械とどれだけ差があるか、である。論文と米国の標準の資料から数字を拾い、到達までの年数を試算する。</p></div>
+<div class="tldr"><b>結論</b><ol><li>RSA-2048を破るのに要る物理量子ビットの見積もりは、2019年の約2,000万個から、2025年には100万個未満へ下がった。6年で約20分の1である。</li><li>公表された最大級の機械は約1,100量子ビットで、100万個まで約900倍の差がある。量子ビット数が1.5年で2倍になると置くと、届くまで約15年かかる。</li><li>米国立標準技術研究所（NIST）は2024年8月に耐量子暗号の標準を3本出し、今の公開鍵暗号を2035年までに使えなくする案を示した。守る側の期限は、破る側の到達より先に置かれている。</li></ol></div>
+<div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 20px;font-size:13.5px">最新の判断は X で毎日 → <a href="https://x.com/capitallogs">@capitallogs</a></div>
+<figure class="hero"><img width="1600" height="900" src="../../images/articles/what-is-post-quantum-cryptography/hero.jpg" alt="image"><figcaption>イメージ図（YUKI CAPITAL作成）</figcaption></figure>
+<div class="card">
+<h2>問いと背景</h2>
+<p>先に言葉をそろえる。「公開鍵暗号」は、だれでも使える鍵で暗号にし、持ち主だけが持つ鍵で戻す仕組みである。ネットの通信やビットコインの署名は、主にRSAと楕円曲線暗号という2つの方式に頼っている。</p>
+<p>「量子ビット」は、量子計算機の計算の単位である。「物理量子ビット」は機械に実際に並ぶ数で、誤りを打ち消すために多くを束ねて、計算に使える「論理量子ビット」を1個作る。</p>
+<p>「耐量子暗号」は、量子計算機が実用になっても破られにくいと考えられる新しい暗号である。量子の性質で通信を守る「量子暗号（量子鍵配送）」とは別物で、今の計算機の上で動くソフトウェアの暗号を指す。</p>
+<p>RSAは大きな数を素因数に分けるのが難しいこと、楕円曲線暗号は離散対数という計算が難しいことに安全を頼っている。1994年、ピーター・ショア氏は、量子計算機ならこの2つを桁違いに速く解けることを示した。以来、問題は「解けるか」から「いつ、どれだけの機械で解けるか」に移った。</p>
+<p>ビットコインでは、送金のたびに楕円曲線暗号の署名が使われる。公開鍵がブロックチェーンに出た後なら、量子計算機で秘密鍵を逆算できれば、他人の資産を動かせることになる。一度も送金していない住所は公開鍵が出ていないため、守りが1段厚いとされる。</p>
+<p>12月3日の勧告で、この問いは市場の話にもなった。ビットコインは2年ぶりの安値をつけ、暗号資産の時価総額は1日で約1,700億ドル減ったと報じられている。</p>
+<h2>データと方法</h2>
+<p>必要な量子ビット数は、査読付き論文と研究者の公開論文から取った。2019年のGidney氏とEkerå氏の論文は、誤り率0.1%の物理量子ビット約2,000万個で、RSA-2048を約8時間で解けると見積もった。2025年5月のGidney氏の論文は、同じ前提で100万個未満、1週間未満と見積もり直した。</p>
+<p>楕円曲線暗号は、2017年のRoetteler氏らの論文から取った。256ビットの楕円曲線（ビットコインの署名と同じ大きさ）を解くのに、論理量子ビット約2,330個が要るとした。</p>
+<p>今の機械の大きさは、各社の公表から取った。IBMは2023年12月に1,121量子ビットの「Condor」を、グーグルは2024年12月に105量子ビットで誤りの抑え込みを示した「Willow」を発表している。</p>
+<p>到達までの年数は、単純な式で置いた。今の量子ビット数をN0、必要な数をN、2倍になる年数をdとすると、年数は「d×log2(N÷N0)」になる。誤り率や速さの改善は、この式に入れていない。</p>
+<p>守る側の期限は、NISTの標準（FIPS 203・204・205）と、移行の期限案（NIST IR 8547の草案）から取った。FIPS 203は鍵を共有する方式（ML-KEM）、204と205は署名の方式（ML-DSA・SLH-DSA）で、どれも格子や関数の性質に安全を頼る。</p>
+<p>なお、量子ビットの増え方に決まった法則はない。半導体のムーアの法則のような長い実績がないため、本稿では2倍になる年数を1年・1.5年・2年の3通りで置き、幅として示す。</p>
+<h2>結果</h2>
+<figure><img width="1600" height="900" src="../../images/articles/what-is-post-quantum-cryptography/chart-qubits-ja.png" alt="chart"><figcaption>図1 RSA-2048を破るのに要る物理量子ビットの見積もりと、公表された機械の大きさ（対数目盛り）</figcaption></figure>
+<p>RSA-2048の見積もりは、6年で約20分の1に下がった。下がった理由は機械の進歩ではなく、計算の手順と誤りの直し方の工夫である。必要な数は、作る側の進歩を待たずに下がりうる。</p>
+<div class="tbl"><table><tr><th>資料</th><th>対象</th><th>必要な量子ビット</th><th>時間</th></tr><tr><td>Gidney・Ekerå（2019）</td><td>RSA-2048</td><td>物理 約2,000万</td><td>約8時間</td></tr><tr><td>Gidney（2025）</td><td>RSA-2048</td><td>物理 100万未満</td><td>1週間未満</td></tr><tr><td>Roetteler ほか（2017）</td><td>楕円曲線256ビット</td><td>論理 約2,330</td><td>—</td></tr><tr><td>IBM Condor（2023）</td><td>公表された機械</td><td>物理 1,121</td><td>—</td></tr><tr><td>Google Willow（2024）</td><td>公表された機械</td><td>物理 105</td><td>—</td></tr></table></div>
+<p>公表された最大級の機械と、RSA-2048の最新の見積もりの間には、約900倍の差がある。しかも、今の機械の量子ビットは、見積もりが前提にする誤り率にまだ届いていないものが多い。</p>
+<p>もう1つ見えるのは、時間の短さである。2025年の見積もりでは、100万個の機械が1週間かからずにRSA-2048を解く。機械さえそろえば、1つの鍵を破る費用は思われているより小さくなりうる。</p>
+<p>楕円曲線暗号は、RSAより少ない論理量子ビットで解けると見積もられている。鍵が短く、同じ強さでも計算の量が小さいためである。ビットコインの署名が先に話題になるのは、このためでもある。</p>
+<h2>感度分析</h2>
+<p>到達の年数は、量子ビット数が2倍になる速さで大きく変わる。必要な数を3通り、2倍になる年数を3通り置いて計算した（出発点は1,121個）。</p>
+<div class="tbl"><table><tr><th>必要な物理量子ビット</th><th>1年で2倍</th><th>1.5年で2倍</th><th>2年で2倍</th></tr><tr><td>10万個（さらに工夫が進んだ場合）</td><td>約6.5年</td><td>約9.7年</td><td>約13.0年</td></tr><tr><td>100万個（2025年の見積もり）</td><td>約9.8年</td><td>約14.7年</td><td>約19.6年</td></tr><tr><td>2,000万個（2019年の見積もり）</td><td>約14.1年</td><td>約21.2年</td><td>約28.2年</td></tr></table></div>
+<figure><img width="1600" height="900" src="../../images/articles/what-is-post-quantum-cryptography/chart-sens-ja.png" alt="chart"><figcaption>図2 必要な量子ビット数と増え方の速さを動かしたときの到達年数</figcaption></figure>
+<p>表の真ん中の行が、2025年の見積もりを使った場合である。2倍になる年数を1.5年と置くと約15年で、2041年前後に届く計算になる。1年で2倍なら2036年前後、2年で2倍なら2046年前後である。</p>
+<p>最も速い組み合わせでは約6.5年、最も遅い組み合わせでは約28年になる。幅が4倍以上あるのは、どちらの前提もまだ固まっていないからである。</p>
+<h2>考察</h2>
+<p>反対の見方もある。量子ビットの数だけでは、暗号は破れない。誤り率を下げ、長い時間計算を続けられることが要り、この点の進み方は数ほど分かりやすくない。この見方に立つと、本稿の年数は短すぎる。</p>
+<p>逆の見方もある。2019年から2025年に必要な数が20分の1になったように、手順の工夫で数はさらに下がりうる。この見方では、本稿の年数は長すぎる。NSAが根拠に挙げた「最先端のAI企業からの新しい知見」も、手順の側の話である可能性がある。</p>
+<p>限界は3つある。今の機械の数は公表された分だけで、非公開の研究は入っていない。式は量子ビット数だけを見ており、誤り率と速さの改善を入れていない。楕円曲線暗号の物理量子ビットの数は、論理の数から換算していない。</p>
+<p>もう1つの論点は、「今盗んで、後で解く」攻撃である。暗号化された通信を今のうちに集めておき、量子計算機ができた後で解く。秘密を10年、20年守る必要がある情報なら、機械が完成する前から危ないことになる。守る側が急ぐ理由は、ここにもある。</p>
+<p>答え合わせの基準は、2つの数字である。1つは公表される機械の物理量子ビットと誤り率、もう1つはRSA-2048と楕円曲線256ビットの必要数の見積もりである。2つの差が100倍を切ったら、本稿の結論は前倒しになる。</p>
+<p>守る側の期限は、破る側の到達より先に置かれている。NISTは2024年8月に3本の標準を出し、今の公開鍵暗号を2030年以降に非推奨、2035年までに使用不可とする案を示した。</p>
+<h2>結論</h2>
+<p>今の公開鍵暗号を破るには、少なくとも数十万から100万個規模の物理量子ビットが要ると見積もられている。公表された最大級の機械とは約900倍の差があり、増え方しだいで到達は6年から28年と幅がある。</p>
+<p>ビットコインのような仕組みは、署名の方式を新しいものへ入れ替える合意を、多くの参加者の間で作る必要がある。技術より、合意にかかる時間のほうが長いのかもしれない。</p>
+<p>ただ、必要な数は6年で20分の1に下がった。数字の差より、差が縮む速さのほうが大事である。守る側が今急ぐのは、この速さを見ているからだと読める。</p>
+<h2>僕はこう見ている</h2>
+<p>僕はIonQを3,000株、D-WaveとRigettiを2,000株ずつ持っている。量子は10年、20年、30年の単位で持つと決めてきた。</p>
+<p>NSAの勧告が出たことで、僕は実用化の時期を前に寄せて見るようになった。2027年か2028年には実用化する可能性があると思っている。本稿の試算はそれより遅い。その差は、手順の工夫がどこまで進むかで埋まるのかもしれない。</p>
+<h2>参考文献</h2><ol class="src"><li>Peter W. Shor「Algorithms for quantum computation: discrete logarithms and factoring」Proceedings 35th FOCS, 1994 <a href="https://doi.org/10.1109/SFCS.1994.365700" rel="noopener">https://doi.org/10.1109/SFCS.1994.365700</a></li><li>Craig Gidney, Martin Ekerå「How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits」Quantum 5, 433 (2021) / arXiv 2019 <a href="https://arxiv.org/abs/1905.09749" rel="noopener">https://arxiv.org/abs/1905.09749</a></li><li>Craig Gidney「How to factor 2048 bit RSA integers with less than a million noisy qubits」arXiv, 2025年5月 <a href="https://arxiv.org/abs/2505.15917" rel="noopener">https://arxiv.org/abs/2505.15917</a></li><li>Martin Roetteler ほか「Quantum resource estimates for computing elliptic curve discrete logarithms」ASIACRYPT 2017 <a href="https://arxiv.org/abs/1706.06752" rel="noopener">https://arxiv.org/abs/1706.06752</a></li><li>NIST「FIPS 203 / 204 / 205（Post-Quantum Cryptography Standards）」2024年8月13日 <a href="https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved" rel="noopener">https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved</a></li><li>NIST「IR 8547（Initial Public Draft）Transition to Post-Quantum Cryptography Standards」2024年11月 <a href="https://csrc.nist.gov/pubs/ir/8547/ipd" rel="noopener">https://csrc.nist.gov/pubs/ir/8547/ipd</a></li><li>IBM「IBM Quantum Condor」2023年12月 <a href="https://www.ibm.com/quantum/blog/quantum-roadmap-2033" rel="noopener">https://www.ibm.com/quantum/blog/quantum-roadmap-2033</a></li><li>Google Quantum AI「Meet Willow, our state-of-the-art quantum chip」2024年12月 <a href="https://blog.google/technology/research/google-willow-quantum-chip/" rel="noopener">https://blog.google/technology/research/google-willow-quantum-chip/</a></li><li>CoinDesk「Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears」2026年12月3日 <a href="https://www.coindesk.com/ja/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears" rel="noopener">https://www.coindesk.com/ja/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears</a></li></ol>
+<p class="muted" style="font-size:12px">図とトップ画像はYUKI CAPITALが作成。本記事は筆者自身の記録であり、投資助言ではない。</p>
+<div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:16px 0 0;font-size:13.5px">最新の判断は X で毎日 → <a href="https://x.com/capitallogs">@capitallogs</a></div>
+<p>日々の数字と判断は X で、経営者としての実感は note で書いている。</p>
+<div class="cta"><a class="btn-dark" href="https://x.com/capitallogs">Xで毎日の数字を見る</a><a class="btn-light" href="https://note.com/capitallogs" style="border:1px solid var(--line)">note</a></div>
+</div>
+<!--related--><section class="related"><h2>関連する記事</h2><ul><li><a href="../nsa-post-quantum-migration/">NSAは12月3日に何を求めたのか。CNSA 2.0の移行期限とNISTの2035年案を並べ、「今盗んで後で解く」攻撃に間に合うかをMoscaの式で試算</a><span class="num">2026-12-04</span></li><li><a href="../megabank-core-systems/">メガバンク3行とりそなの勘定系システムは、本当に古くて危ないのか</a><span class="num">2026-10-25</span></li><li><a href="../supply-chain-shield/">矛より強い盾はない。マイクロソフトのクラウドとお名前.comの事件から見る、守りの技術と限界</a><span class="num">2026-10-23</span></li></ul></section><!--/related-->
+</article>
+<footer class="site-footer" style="padding-bottom:48px"><span>© 2026 YUKI CAPITAL</span><span><a href="../../">トップへ</a></span></footer>
+</main>
+<script>document.querySelectorAll('[data-setlang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.getAttribute('data-setlang'))}catch(e){}})});</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "abf23c1820ac43539efd93c2112996da"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

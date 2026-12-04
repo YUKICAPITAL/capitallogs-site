@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NSA在12月3日要求了什么？把CNSA 2.0的迁移期限与NIST的2035年方案并列，用Mosca不等式估算能否赶在“先窃取、后解密”之前</title>
+<meta name="description" content="NSA在2022年的CNSA 2.0中，把国家安全系统完成抗量子密码迁移的期限定在2033年。按Mosca不等式，需保密10年的信息，若量子计算机12年后到来，必须在2年内完成迁移。">
+<meta property="og:title" content="NSA在12月3日要求了什么？把CNSA 2.0的迁移期限与NIST的2035年方案并列，用Mosca不等式估算能否赶在“先窃取、后解密”之前">
+<meta property="og:description" content="NSA在2022年的CNSA 2.0中，把国家安全系统完成抗量子密码迁移的期限定在2033年。按Mosca不等式，需保密10年的信息，若量子计算机12年后到来，必须在2年内完成迁移。">
+<meta property="og:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/nsa-post-quantum-migration/hero.jpg">
+<meta property="og:url" content="https://yuki-capital.com/zh/articles/nsa-post-quantum-migration/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@capitallogs">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/nsa-post-quantum-migration/hero.jpg">
+<meta property="og:type" content="article">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../../images/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<style>
+.art{max-width:760px;margin:0 auto;padding:24px 0 48px}
+.art .meta{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--muted)}
+.art h1{font-size:26px;line-height:1.45;margin:12px 0 16px}
+.art .lead{font-size:15px;line-height:1.9;color:var(--ink2);border-left:3px solid var(--accent);padding-left:14px;margin:0 0 20px}
+.art .lead p{margin:0}
+.art .card{padding:24px}
+.art h2{font-size:19px;margin:32px 0 12px;padding-top:4px}
+.art h2:first-child{margin-top:0}
+.art p{font-size:15.5px;line-height:2;margin:0 0 14px}
+.art figure{margin:20px 0;}
+.art figure img{width:100%;border-radius:12px;background:#fff}
+.art figcaption{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.6}
+.art .hero img{border-radius:18px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.art .tbl{overflow-x:auto;margin:12px 0 16px}
+.art table{border-collapse:collapse;font-size:13px;min-width:640px;width:100%}
+.art th,.art td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.art th{background:var(--accent-soft);font-weight:700}
+.art ol.src{font-size:12.5px;line-height:1.8;padding-left:18px;word-break:break-all}
+.art ol.src a{color:var(--accent)}
+.art .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.langsw{display:flex;gap:8px;font-size:12px}.langsw a{padding:4px 10px;border-radius:999px;background:var(--card)}.langsw a.on{background:var(--dark);color:#fff}
+@media(max-width:600px){.art h1{font-size:21px}.art .card{padding:18px}}
+</style>
+
+<!--seo-->
+<link rel="canonical" href="https://yuki-capital.com/zh/articles/nsa-post-quantum-migration/">
+<link rel="alternate" hreflang="ja" href="https://yuki-capital.com/articles/nsa-post-quantum-migration/">
+<link rel="alternate" hreflang="en" href="https://yuki-capital.com/en/articles/nsa-post-quantum-migration/">
+<link rel="alternate" hreflang="zh-Hans" href="https://yuki-capital.com/zh/articles/nsa-post-quantum-migration/">
+<link rel="alternate" hreflang="x-default" href="https://yuki-capital.com/articles/nsa-post-quantum-migration/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="YUKI CAPITAL">
+<meta property="article:published_time" content="2026-12-04">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "NSA在12月3日要求了什么？把CNSA 2.0的迁移期限与NIST的2035年方案并列，用Mosca不等式估算能否赶在“先窃取、后解密”之前", "description": "12月3日，美国国家安全局（NSA）要求国家安全系统的运营者立即向抗量子密码迁移。亚马逊、苹果、谷歌、微软、OpenAI等发表联合声明表示支持。NSA早在2022年就以名为“CNSA 2.0”的指南给出了迁移期限。这次的建议与那些期限有何不同？本文的问题是：NSA的建议把迁移期限提前了多少？我把CNSA 2.0和NIST资料中的期限并列，用Mosca不等式估算能否赶在“先窃取、后解密”攻击之前。", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "inLanguage": "zh-Hans", "image": ["https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/nsa-post-quantum-migration/hero.jpg"], "author": {"@type": "Person", "name": "YUKI CAPITAL", "url": "https://yuki-capital.com/"}, "publisher": {"@type": "Organization", "name": "YUKI CAPITAL", "logo": {"@type": "ImageObject", "url": "https://yuki-capital.com/images/icon.png"}}, "mainEntityOfPage": "https://yuki-capital.com/zh/articles/nsa-post-quantum-migration/", "keywords": ["网络安全", "量子", "科技"]}</script>
+<!--/seo-->
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a href="../../../zh/" class="brand"><img class="avatar" src="../../../images/icon.png" alt=""><span>YUKI CAPITAL</span></a>
+<nav class="nav"><a href="../../../zh/articles/" class="primary">文章</a><a href="../../../zh/#capital">今日资本</a><a href="../../../archive/">每日记录</a><a href="../../../zh/#diary">日记</a><a href="../../../zh/about/">简介</a></nav>
+<div class="hdr-actions"><a class="x" href="https://x.com/capitallogs" aria-label="X"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3l-7.3 8.3L21.8 21h-6.6l-4.6-6-5.3 6H2.3l7.8-8.9L2 3h6.7l4.2 5.5L17.5 3zm-1.1 16.2h1.8L7.7 4.7H5.8l10.6 14.5z"/></svg></a><a class="note" href="https://note.com/capitallogs">note</a></div>
+</div></header>
+<main class="wrap"><article class="art">
+<div class="meta"><span class="chip">网络安全</span><span class="chip">量子</span><span class="chip">科技</span><span class="num">2026年12月4日</span><span class="langsw" style="margin-left:auto"><a href="../../../articles/nsa-post-quantum-migration/" data-setlang="ja">日本語</a><a href="../../../en/articles/nsa-post-quantum-migration/" data-setlang="en">EN</a><a href="../../../zh/articles/nsa-post-quantum-migration/" data-setlang="zh" class="on">中文</a></span></div>
+<h1>NSA在12月3日要求了什么？把CNSA 2.0的迁移期限与NIST的2035年方案并列，用Mosca不等式估算能否赶在“先窃取、后解密”之前</h1>
+<div class="lead"><p>12月3日，美国国家安全局（NSA）要求国家安全系统的运营者立即向抗量子密码迁移。亚马逊、苹果、谷歌、微软、OpenAI等发表联合声明表示支持。</p><p>NSA早在2022年就以名为“CNSA 2.0”的指南给出了迁移期限。这次的建议与那些期限有何不同？</p><p>本文的问题是：NSA的建议把迁移期限提前了多少？我把CNSA 2.0和NIST资料中的期限并列，用Mosca不等式估算能否赶在“先窃取、后解密”攻击之前。</p></div>
+<div class="tldr"><b>结论</b><ol><li>NSA在2022年的CNSA 2.0中按领域设定期限（如软件签名、网络设备），计划到2033年完成迁移。NIST提出到2035年停用现有公钥密码。</li><li>按Mosca不等式，当信息需保密的年数加上迁移所需年数超过量子计算机到来的年数，信息就有风险。需保密10年的信息，若量子计算机12年后到来，迁移只剩2年。</li><li>12月3日的建议与其说增加了新期限，不如说是改变了顺序：不等期限，现在就开始。由于依据未公开，究竟提前了什么尚不清楚。</li></ol></div>
+<div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 20px;font-size:13.5px">最新判断，每天在 X 更新 → <a href="https://x.com/YUKICAPITALchin">@YUKICAPITALchin</a></div>
+<figure class="hero"><img width="1600" height="900" src="../../../images/articles/nsa-post-quantum-migration/hero.jpg" alt="image"><figcaption>示意图（YUKI CAPITAL制作）</figcaption></figure>
+<div class="card">
+<h2>问题与背景</h2>
+<p>先统一用语。“抗量子密码”是被认为即使量子计算机实用化也难以破解的新密码。“CNSA 2.0”是NSA为国家安全系统规定的可用密码清单和迁移期限。</p>
+<p>“先窃取、后解密”攻击，指现在收集并保存加密通信，等量子计算机出现后再解密。</p>
+<p>关于12月3日的建议，报道指出了两点：一是要求“立即”推进迁移；二是以“来自前沿AI企业的新见解”为依据。它没有说明哪种密码、有多危险。</p>
+<p>NSA负责保护美国国防与情报通信。它发布的指南，对向政府供货的民间企业也是事实上的标准。CNSA 2.0的期限已写入美国大型IT企业的产品计划。</p>
+<p>同一天市场大幅波动。比特币一天内最多下跌11%，量子计算股上涨，网络安全股也被买入。在建议的细节之前，“期限临近”的感受先反映在了价格上。</p>
+<h2>数据与方法</h2>
+<p>期限取自NSA的CNSA 2.0资料（2022年9月公布，含后续更新）和NIST资料。NIST于2024年8月发布抗量子密码标准FIPS 203、204、205，11月公布迁移期限草案NIST IR 8547。</p>
+<p>估算使用“Mosca不等式”，由加拿大研究者米歇尔·莫斯卡提出。设信息需保密年数为X、迁移所需年数为Y、量子计算机实用化所需年数为Z，当X＋Y超过Z时，信息就有风险。</p>
+<p>含义很简单：量子计算机出现那天，若仍需保护的秘密还留在旧密码下，就可能被解开。因此迁移必须比量子计算机到来提前“保密年数”那么久完成。</p>
+<p>X随信息种类变化，Y随组织规模变化。本文把X设为5年、10年、25年，Y设为2年、5年、10年，Z设为8年、12年、15年，逐一检验各组合。</p>
+<p>Z的设定基于所需机器规模的估算。2025年的论文估计不到100万个量子比特即可破解RSA-2048，结合与现有机器的差距，多数看法在10到15年前后。8年作为更早到来的情形。</p>
+<h2>结果</h2>
+<div class="tbl"><table><tr><th>领域（CNSA 2.0）</th><th>支持并优先使用新密码</th><th>只使用新密码</th></tr><tr><td>软件与固件签名</td><td>2025年前</td><td>2030年前</td></tr><tr><td>浏览器、服务器、云</td><td>2025年前</td><td>2033年前</td></tr><tr><td>传统网络设备（VPN、路由器）</td><td>2026年前</td><td>2030年前</td></tr><tr><td>操作系统</td><td>2027年前</td><td>2033年前</td></tr><tr><td>特殊设备（受限设备等）</td><td>2030年前</td><td>2033年前</td></tr><tr><td>定制与旧系统</td><td>更新或替换</td><td>2033年前</td></tr></table></div>
+<figure><img width="1600" height="900" src="../../../images/articles/nsa-post-quantum-migration/chart-timeline-zh.png" alt="chart"><figcaption>图1 CNSA 2.0按领域的期限与NIST的2030年、2035年方案</figcaption></figure>
+<p>CNSA 2.0为每个领域设两步期限：先支持并优先使用新密码，再停用旧密码。即使最晚的领域，也计划在2033年只使用新密码。</p>
+<p>NIST草案的范围更广：现有公钥密码（112位强度）2030年后不推荐，2035年前停用。影响的不只是政府，也包括民间产品。</p>
+<p>报道并未称12月3日的建议改写了这些期限。它要求的是不等期限、立即开始。</p>
+<p>按年份看，软件签名与网络设备最早，2030年停用旧密码。签名优先，是因为更新机制本身一旦被劫持，事后就无法修复。</p>
+<p>2033年与2035年的差距也值得注意。国家安全系统计划比民间早2年完成，NSA一直走在NIST前面。</p>
+<h2>敏感度分析</h2>
+<p>用Mosca不等式，改变保密年数X与量子计算机到来年数Z，计算可用于迁移的年数（Z−X）。0以下表示已经来不及。</p>
+<div class="tbl"><table><tr><th>保密年数X</th><th>量子计算机8年后</th><th>12年后</th><th>15年后</th></tr><tr><td>5年（一般通信）</td><td>3年</td><td>7年</td><td>10年</td></tr><tr><td>10年（企业机密）</td><td>−2年</td><td>2年</td><td>5年</td></tr><tr><td>25年（国家机密、医疗记录）</td><td>−17年</td><td>−13年</td><td>−10年</td></tr></table></div>
+<figure><img width="1600" height="900" src="../../../images/articles/nsa-post-quantum-migration/chart-mosca-zh.png" alt="chart"><figcaption>图2 Mosca不等式：按保密年数与量子计算机到来年数看可用于迁移的年数</figcaption></figure>
+<p>举例来说，需保密10年的信息，若量子计算机12年后到来，12减10，迁移只剩2年。所有设备和通信的密码都要在这2年内更换。</p>
+<p>需保密25年的信息，在任何设定下都来不及。今天发送的国家机密和医疗记录，已经带着将来被解开的风险。</p>
+<p>需保密10年的信息，量子计算机12年后到来则剩2年，8年后到来则为−2年。大型组织若迁移需5年，即使按12年设定也差3年。</p>
+<p>需保密5年的信息相对有余地。但若量子计算机8年就到，余地缩到3年。</p>
+<p>表格显示，X比Z更能左右结论。把Z从8年放宽到15年，25年信息的答案也不变。由此可见顺序：先迁移需要保密最久的信息。</p>
+<h2>讨论</h2>
+<p>也有相反的看法。NSA本身表示并无迫在眉睫的广泛威胁。量子计算机到来的不确定性很大，也有研究者认为Z在20年以上；那样的话，多数信息时间充裕。</p>
+<p>另一方面，迁移年数Y容易被低估。仅仅摸清哪里用了哪种密码，大型组织就可能需要数年。CISA、NSA与NIST在2023年发布的指南，也要求先从密码盘点做起。密码深埋在产品、通信协议、证书和旧设备中，过去淘汰弱密码也花了约十年。</p>
+<p>局限有三点。12月3日建议的全文和依据未公开，本文依赖报道。Z是推测，区间很大。X只是按信息种类的大致标准，各组织不同。</p>
+<p>验证的基准是NSA是否公开依据，或改写CNSA 2.0的期限。期限若提前，意味着它缩短了对Z的估计；若不变，这次建议可理解为对顺序的提醒。</p>
+<p>另一个论点是依据本身。若“来自AI企业的新见解”指的是量子算法的改进，所需量子比特数的估算可能进一步下降，Z会比本文设定更短。</p>
+<p>对市场也有启示。迁移越提前，从事密码更换的公司工作就越多。但建议当天的股价上涨，也许跑在了工作变成收入的速度之前。</p>
+<h2>结论</h2>
+<p>截至2022年，NSA已把国家安全系统完成迁移的期限定在2033年。12月3日的建议与其说提前了期限，不如说是改变了顺序：现在就开始。</p>
+<p>按Mosca不等式，需保密10年以上的秘密，若量子计算机12年后到来，必须在2年内完成迁移。防守方着急的原因，与其说是期限，不如说是秘密需要保护的时间之长。</p>
+<h2>我的看法</h2>
+<p>我在日本，以IonQ为中心持有量子计算股。我把防守方开始着急，看作量子时代开始的信号之一。</p>
+<p>同时，我的公司在所有银行和证券账户都开启了双重验证，证券下单只通过电话口头进行。更换密码看似是国家和大企业的事，但重新审视防守的顺序，在自己的账户上也能做到。</p>
+<h2>参考文献</h2><ol class="src"><li>NSA「Announcing the Commercial National Security Algorithm Suite 2.0（CNSA 2.0）」2022年9月 <a href="https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF" rel="noopener">https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF</a></li><li>NSA「The Commercial National Security Algorithm Suite 2.0 and Quantum Computing FAQ」 <a href="https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF" rel="noopener">https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF</a></li><li>NIST「FIPS 203 / 204 / 205（Post-Quantum Cryptography Standards）」2024年8月13日 <a href="https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved" rel="noopener">https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved</a></li><li>NIST「IR 8547（Initial Public Draft）Transition to Post-Quantum Cryptography Standards」2024年11月 <a href="https://csrc.nist.gov/pubs/ir/8547/ipd" rel="noopener">https://csrc.nist.gov/pubs/ir/8547/ipd</a></li><li>Michele Mosca「Cybersecurity in an era with quantum computers: will we be ready?」IEEE Security &amp; Privacy, 2018 <a href="https://doi.org/10.1109/MSP.2018.3761723" rel="noopener">https://doi.org/10.1109/MSP.2018.3761723</a></li><li>CISA・NSA・NIST「Quantum-Readiness: Migration to Post-Quantum Cryptography」2023年8月 <a href="https://www.cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography" rel="noopener">https://www.cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography</a></li><li>Craig Gidney「How to factor 2048 bit RSA integers with less than a million noisy qubits」arXiv, 2025年5月 <a href="https://arxiv.org/abs/2505.15917" rel="noopener">https://arxiv.org/abs/2505.15917</a></li><li>CoinDesk「Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears」2026年12月3日 <a href="https://www.coindesk.com/ja/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears" rel="noopener">https://www.coindesk.com/ja/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears</a></li><li>Yahoo Finance「Stock market today, Thursday, December 3」2026年12月3日 <a href="https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html" rel="noopener">https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html</a></li></ol>
+<p class="muted" style="font-size:12px">图表与封面图由YUKI CAPITAL制作。本文为作者本人的记录，不构成投资建议。</p>
+<div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:16px 0 0;font-size:13.5px">最新判断，每天在 X 更新 → <a href="https://x.com/YUKICAPITALchin">@YUKICAPITALchin</a></div>
+<p>我每天在X上记录数字与判断，在note上写经营实业的体会。</p>
+<div class="cta"><a class="btn-dark" href="https://x.com/YUKICAPITALchin">在X查看每日数字</a><a class="btn-light" href="https://note.com/capitallogs" style="border:1px solid var(--line)">note</a></div>
+</div>
+<!--related--><section class="related"><h2>相关文章</h2><ul><li><a href="../what-is-post-quantum-cryptography/">量子计算机能破解RSA和比特币的加密吗？抗量子密码是什么——用Shor、Gidney和NIST的资料估算所需量子比特数与现有机器的差距</a><span class="num">2026-12-04</span></li><li><a href="../megabank-core-systems/">日本三大银行与里索那的核心系统，真的又旧又危险吗</a><span class="num">2026-10-25</span></li><li><a href="../supply-chain-shield/">没有比矛更强的盾：从微软云案件和Onamae.com事件看防守的技术与极限</a><span class="num">2026-10-23</span></li></ul></section><!--/related-->
+</article>
+<footer class="site-footer" style="padding-bottom:48px"><span>© 2026 YUKI CAPITAL</span><span><a href="../../../zh/">返回首页</a></span></footer>
+</main>
+<script>document.querySelectorAll('[data-setlang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.getAttribute('data-setlang'))}catch(e){}})});</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "abf23c1820ac43539efd93c2112996da"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

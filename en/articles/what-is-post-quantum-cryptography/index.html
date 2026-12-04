@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can quantum computers break RSA and Bitcoin&#x27;s cryptography? What post-quantum cryptography is, and how far today&#x27;s machines are from the qubits needed, estimated from Shor, Gidney and NIST</title>
+<meta name="description" content="Estimates of the qubits needed to break RSA-2048 fell from about 20 million in 2019 to under 1 million in 2025. The largest machines announced have about 1,100,…">
+<meta property="og:title" content="Can quantum computers break RSA and Bitcoin&#x27;s cryptography? What post-quantum cryptography is, and how far today&#x27;s machines are from the qubits needed, estimated from Shor, Gidney and NIST">
+<meta property="og:description" content="Estimates of the qubits needed to break RSA-2048 fell from about 20 million in 2019 to under 1 million in 2025. The largest machines announced have about 1,100, a gap of roughly 900x; if qubit counts double every 1.5 years, closing it takes about 15 years.">
+<meta property="og:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/what-is-post-quantum-cryptography/hero.jpg">
+<meta property="og:url" content="https://yuki-capital.com/en/articles/what-is-post-quantum-cryptography/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@capitallogs">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/what-is-post-quantum-cryptography/hero.jpg">
+<meta property="og:type" content="article">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../../images/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<style>
+.art{max-width:760px;margin:0 auto;padding:24px 0 48px}
+.art .meta{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--muted)}
+.art h1{font-size:26px;line-height:1.45;margin:12px 0 16px}
+.art .lead{font-size:15px;line-height:1.9;color:var(--ink2);border-left:3px solid var(--accent);padding-left:14px;margin:0 0 20px}
+.art .lead p{margin:0}
+.art .card{padding:24px}
+.art h2{font-size:19px;margin:32px 0 12px;padding-top:4px}
+.art h2:first-child{margin-top:0}
+.art p{font-size:15.5px;line-height:2;margin:0 0 14px}
+.art figure{margin:20px 0;}
+.art figure img{width:100%;border-radius:12px;background:#fff}
+.art figcaption{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.6}
+.art .hero img{border-radius:18px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.art .tbl{overflow-x:auto;margin:12px 0 16px}
+.art table{border-collapse:collapse;font-size:13px;min-width:640px;width:100%}
+.art th,.art td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.art th{background:var(--accent-soft);font-weight:700}
+.art ol.src{font-size:12.5px;line-height:1.8;padding-left:18px;word-break:break-all}
+.art ol.src a{color:var(--accent)}
+.art .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.langsw{display:flex;gap:8px;font-size:12px}.langsw a{padding:4px 10px;border-radius:999px;background:var(--card)}.langsw a.on{background:var(--dark);color:#fff}
+@media(max-width:600px){.art h1{font-size:21px}.art .card{padding:18px}}
+</style>
+
+<!--seo-->
+<link rel="canonical" href="https://yuki-capital.com/en/articles/what-is-post-quantum-cryptography/">
+<link rel="alternate" hreflang="ja" href="https://yuki-capital.com/articles/what-is-post-quantum-cryptography/">
+<link rel="alternate" hreflang="en" href="https://yuki-capital.com/en/articles/what-is-post-quantum-cryptography/">
+<link rel="alternate" hreflang="zh-Hans" href="https://yuki-capital.com/zh/articles/what-is-post-quantum-cryptography/">
+<link rel="alternate" hreflang="x-default" href="https://yuki-capital.com/articles/what-is-post-quantum-cryptography/">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="YUKI CAPITAL">
+<meta property="article:published_time" content="2026-12-04">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Can quantum computers break RSA and Bitcoin's cryptography? What post-quantum cryptography is, and how far tod", "description": "On December 3, the US National Security Agency (NSA) told operators of national security systems to move to post-quantum cryptography immediately. The same day, Bitcoin fell as much as 11% and quantum", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "inLanguage": "en", "image": ["https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/what-is-post-quantum-cryptography/hero.jpg"], "author": {"@type": "Person", "name": "YUKI CAPITAL", "url": "https://yuki-capital.com/"}, "publisher": {"@type": "Organization", "name": "YUKI CAPITAL", "logo": {"@type": "ImageObject", "url": "https://yuki-capital.com/images/icon.png"}}, "mainEntityOfPage": "https://yuki-capital.com/en/articles/what-is-post-quantum-cryptography/", "keywords": ["Quantum", "Cybersecurity", "Technology"]}</script>
+<!--/seo-->
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a href="../../../en/" class="brand"><img class="avatar" src="../../../images/icon.png" alt=""><span>YUKI CAPITAL</span></a>
+<nav class="nav"><a href="../../../en/articles/" class="primary">Articles</a><a href="../../../en/#capital">Today&#x27;s capital</a><a href="../../../archive/">Daily log</a><a href="../../../en/#diary">Diary</a><a href="../../../en/about/">Profile</a></nav>
+<div class="hdr-actions"><a class="x" href="https://x.com/capitallogs" aria-label="X"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3l-7.3 8.3L21.8 21h-6.6l-4.6-6-5.3 6H2.3l7.8-8.9L2 3h6.7l4.2 5.5L17.5 3zm-1.1 16.2h1.8L7.7 4.7H5.8l10.6 14.5z"/></svg></a><a class="note" href="https://note.com/capitallogs">note</a></div>
+</div></header>
+<main class="wrap"><article class="art">
+<div class="meta"><span class="chip">Quantum</span><span class="chip">Cybersecurity</span><span class="chip">Technology</span><span class="num">Dec 4, 2026</span><span class="langsw" style="margin-left:auto"><a href="../../../articles/what-is-post-quantum-cryptography/" data-setlang="ja">日本語</a><a href="../../../en/articles/what-is-post-quantum-cryptography/" data-setlang="en" class="on">EN</a><a href="../../../zh/articles/what-is-post-quantum-cryptography/" data-setlang="zh">中文</a></span></div>
+<h1>Can quantum computers break RSA and Bitcoin&#x27;s cryptography? What post-quantum cryptography is, and how far today&#x27;s machines are from the qubits needed, estimated from Shor, Gidney and NIST</h1>
+<div class="lead"><p>On December 3, the US National Security Agency (NSA) told operators of national security systems to move to post-quantum cryptography immediately. The same day, Bitcoin fell as much as 11% and quantum computing stocks jumped.</p><p>&quot;Quantum computers will break encryption&quot; is said often, but rarely with numbers. What breaks, with how large a machine, and when, is seldom spelled out.</p><p>The question here: how many qubits does a quantum computer need to break today&#x27;s public-key cryptography, and how far are today&#x27;s machines from that? I take numbers from research papers and US standards documents and estimate how many years it could take.</p></div>
+<div class="tldr"><b>Key findings</b><ol><li>Estimates of the physical qubits needed to break RSA-2048 fell from about 20 million in 2019 to under 1 million in 2025, roughly a 20x drop in six years.</li><li>The largest machines announced have about 1,100 qubits, about 900x short of 1 million. If qubit counts double every 1.5 years, reaching that level takes about 15 years.</li><li>NIST published three post-quantum standards in August 2024 and proposed disallowing today&#x27;s public-key algorithms by 2035. Defenders have set their deadline ahead of the attackers&#x27; likely arrival.</li></ol></div>
+<div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 20px;font-size:13.5px">Latest decisions, daily on X → <a href="https://x.com/YUKICAPITALen">@YUKICAPITALen</a></div>
+<figure class="hero"><img width="1600" height="900" src="../../../images/articles/what-is-post-quantum-cryptography/hero.jpg" alt="image"><figcaption>Illustration by YUKI CAPITAL</figcaption></figure>
+<div class="card">
+<h2>Question and background</h2>
+<p>First, definitions. Public-key cryptography encrypts with a key anyone can use and decrypts with a key only the owner holds. Internet traffic and Bitcoin signatures rely mainly on two schemes: RSA and elliptic-curve cryptography.</p>
+<p>A qubit is the unit of computation in a quantum computer. Physical qubits are what the machine actually has; many are bundled together to cancel errors and form one usable logical qubit.</p>
+<p>Post-quantum cryptography means new algorithms believed to resist quantum computers. It is different from quantum cryptography (quantum key distribution), which uses quantum physics to protect a link; post-quantum schemes are software that runs on ordinary computers.</p>
+<p>RSA relies on the difficulty of factoring large numbers; elliptic-curve cryptography relies on the difficulty of discrete logarithms. In 1994 Peter Shor showed that a quantum computer could solve both dramatically faster. Since then the question has shifted from &quot;can it be done&quot; to &quot;when, and with how large a machine&quot;.</p>
+<p>Bitcoin uses elliptic-curve signatures for every transfer. Once a public key appears on the blockchain, a quantum computer that could derive the private key could move someone else&#x27;s coins. Addresses that have never sent funds have not exposed their public keys, which gives them an extra layer of protection.</p>
+<p>The December 3 advisory turned this into a market story. Bitcoin hit a two-year low, and the total value of crypto assets reportedly fell by about $170 billion in a day.</p>
+<h2>Data and method</h2>
+<p>Qubit requirements come from peer-reviewed and preprint papers. Gidney and Ekerå (2019) estimated about 20 million physical qubits at a 0.1% error rate to factor RSA-2048 in about 8 hours. Gidney (May 2025) revised this to under 1 million qubits and under a week, under the same assumptions.</p>
+<p>For elliptic curves I use Roetteler et al. (2017), who estimated about 2,330 logical qubits to break a 256-bit curve, the same size as Bitcoin&#x27;s signatures.</p>
+<p>Machine sizes come from company announcements. IBM unveiled the 1,121-qubit Condor in December 2023, and Google announced the 105-qubit Willow, which demonstrated error suppression, in December 2024.</p>
+<p>Years to reach the target use a simple formula: with today&#x27;s qubit count N0, required count N and doubling time d, the years needed are d × log2(N ÷ N0). Improvements in error rates and speed are not included.</p>
+<p>Defenders&#x27; deadlines come from NIST&#x27;s standards (FIPS 203, 204 and 205) and its draft transition schedule (NIST IR 8547). FIPS 203 is for key exchange (ML-KEM); 204 and 205 are signatures (ML-DSA and SLH-DSA), relying on lattices and hash functions.</p>
+<p>There is no established law for how fast qubit counts grow, and no long track record like Moore&#x27;s law in semiconductors. I therefore use three doubling times, 1, 1.5 and 2 years, and show the result as a range.</p>
+<h2>Results</h2>
+<figure><img width="1600" height="900" src="../../../images/articles/what-is-post-quantum-cryptography/chart-qubits-en.png" alt="chart"><figcaption>Figure 1. Estimated physical qubits needed to break RSA-2048 versus announced machine sizes (log scale)</figcaption></figure>
+<p>The RSA-2048 estimate fell about 20x in six years. The drop came not from better machines but from cleverer algorithms and error correction. The required number can fall without waiting for hardware.</p>
+<div class="tbl"><table><tr><th>Source</th><th>Target</th><th>Qubits needed</th><th>Time</th></tr><tr><td>Gidney &amp; Ekerå (2019)</td><td>RSA-2048</td><td>~20 million physical</td><td>~8 hours</td></tr><tr><td>Gidney (2025)</td><td>RSA-2048</td><td>&lt;1 million physical</td><td>&lt;1 week</td></tr><tr><td>Roetteler et al. (2017)</td><td>256-bit elliptic curve</td><td>~2,330 logical</td><td>—</td></tr><tr><td>IBM Condor (2023)</td><td>Announced machine</td><td>1,121 physical</td><td>—</td></tr><tr><td>Google Willow (2024)</td><td>Announced machine</td><td>105 physical</td><td>—</td></tr></table></div>
+<p>Between the largest announced machine and the latest RSA-2048 estimate lies a gap of about 900x. Many of today&#x27;s qubits also have not reached the error rates the estimates assume.</p>
+<p>The other striking number is time. In the 2025 estimate, a 1-million-qubit machine breaks RSA-2048 in under a week. Once such a machine exists, the cost of breaking a single key may be lower than people assume.</p>
+<p>Elliptic curves are estimated to need fewer logical qubits than RSA, because their keys are shorter for the same strength. That is one reason Bitcoin signatures get attention first.</p>
+<h2>Sensitivity analysis</h2>
+<p>Years to arrival depend heavily on how fast qubit counts double. I varied the required count three ways and the doubling time three ways, starting from 1,121 qubits.</p>
+<div class="tbl"><table><tr><th>Physical qubits needed</th><th>Doubling every 1 year</th><th>Every 1.5 years</th><th>Every 2 years</th></tr><tr><td>100,000 (if methods improve further)</td><td>~6.5 years</td><td>~9.7 years</td><td>~13.0 years</td></tr><tr><td>1 million (2025 estimate)</td><td>~9.8 years</td><td>~14.7 years</td><td>~19.6 years</td></tr><tr><td>20 million (2019 estimate)</td><td>~14.1 years</td><td>~21.2 years</td><td>~28.2 years</td></tr></table></div>
+<figure><img width="1600" height="900" src="../../../images/articles/what-is-post-quantum-cryptography/chart-sens-en.png" alt="chart"><figcaption>Figure 2. Years to arrival under different requirements and growth rates</figcaption></figure>
+<p>The middle row uses the 2025 estimate. With a 1.5-year doubling time it takes about 15 years, landing around 2041; with one year, around 2036; with two years, around 2046.</p>
+<p>The fastest combination gives about 6.5 years and the slowest about 28. The range is more than fourfold because neither assumption is settled.</p>
+<h2>Discussion</h2>
+<p>There is an opposing view. Qubit counts alone do not break encryption; you also need low error rates and long, stable computations, and progress there is harder to read than raw counts. From that view, the years here are too short.</p>
+<p>There is also the reverse view. Just as the requirement fell 20x between 2019 and 2025, smarter methods could push it lower still. From that view, the years here are too long. The NSA&#x27;s cited basis, &quot;new insights from frontier AI companies&quot;, may also be about methods.</p>
+<p>There are three limits. Machine sizes include only what has been announced, not private research. The formula looks only at qubit counts, not error rates or speed. And I have not converted the elliptic-curve logical qubits into physical ones.</p>
+<p>Another issue is &quot;harvest now, decrypt later&quot;: collect encrypted traffic today and decrypt it once a quantum computer exists. Information that must stay secret for 10 or 20 years is at risk before the machine is even built. That is another reason defenders are hurrying.</p>
+<p>The check is two numbers: the physical qubits and error rates of announced machines, and the estimated requirements for RSA-2048 and 256-bit curves. If the gap falls below 100x, this article&#x27;s conclusion moves forward.</p>
+<p>Defenders&#x27; deadlines sit ahead of attackers&#x27; arrival. NIST issued three standards in August 2024 and proposed deprecating today&#x27;s public-key algorithms after 2030 and disallowing them by 2035.</p>
+<h2>Conclusion</h2>
+<p>Breaking today&#x27;s public-key cryptography is estimated to need at least hundreds of thousands to about 1 million physical qubits. That is about 900x beyond the largest announced machine, and arrival could take anywhere from 6 to 28 years depending on growth.</p>
+<p>A system like Bitcoin must also reach agreement among many participants to switch signature schemes. Agreement may take longer than the technology.</p>
+<p>Still, the requirement fell 20x in six years. The speed at which the gap is closing matters more than the gap itself, and that seems to be what defenders are watching.</p>
+<h2>How I see it</h2>
+<p>Here in Japan, I hold 3,000 shares of IonQ and 2,000 shares each of D-Wave and Rigetti. I decided to hold quantum on a 10-, 20- and 30-year horizon.</p>
+<p>After the NSA advisory, I moved my own expected timeline forward. I think practical use could arrive around 2027 or 2028. The estimate here is later than that, and the gap may be closed by how far the methods improve.</p>
+<h2>References</h2><ol class="src"><li>Peter W. Shor「Algorithms for quantum computation: discrete logarithms and factoring」Proceedings 35th FOCS, 1994 <a href="https://doi.org/10.1109/SFCS.1994.365700" rel="noopener">https://doi.org/10.1109/SFCS.1994.365700</a></li><li>Craig Gidney, Martin Ekerå「How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits」Quantum 5, 433 (2021) / arXiv 2019 <a href="https://arxiv.org/abs/1905.09749" rel="noopener">https://arxiv.org/abs/1905.09749</a></li><li>Craig Gidney「How to factor 2048 bit RSA integers with less than a million noisy qubits」arXiv, 2025年5月 <a href="https://arxiv.org/abs/2505.15917" rel="noopener">https://arxiv.org/abs/2505.15917</a></li><li>Martin Roetteler ほか「Quantum resource estimates for computing elliptic curve discrete logarithms」ASIACRYPT 2017 <a href="https://arxiv.org/abs/1706.06752" rel="noopener">https://arxiv.org/abs/1706.06752</a></li><li>NIST「FIPS 203 / 204 / 205（Post-Quantum Cryptography Standards）」2024年8月13日 <a href="https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved" rel="noopener">https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved</a></li><li>NIST「IR 8547（Initial Public Draft）Transition to Post-Quantum Cryptography Standards」2024年11月 <a href="https://csrc.nist.gov/pubs/ir/8547/ipd" rel="noopener">https://csrc.nist.gov/pubs/ir/8547/ipd</a></li><li>IBM「IBM Quantum Condor」2023年12月 <a href="https://www.ibm.com/quantum/blog/quantum-roadmap-2033" rel="noopener">https://www.ibm.com/quantum/blog/quantum-roadmap-2033</a></li><li>Google Quantum AI「Meet Willow, our state-of-the-art quantum chip」2024年12月 <a href="https://blog.google/technology/research/google-willow-quantum-chip/" rel="noopener">https://blog.google/technology/research/google-willow-quantum-chip/</a></li><li>CoinDesk「Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears」2026年12月3日 <a href="https://www.coindesk.com/ja/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears" rel="noopener">https://www.coindesk.com/ja/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears</a></li></ol>
+<p class="muted" style="font-size:12px">Charts and cover image by YUKI CAPITAL. This article is the author's own record and is not investment advice.</p>
+<div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:16px 0 0;font-size:13.5px">Latest decisions, daily on X → <a href="https://x.com/YUKICAPITALen">@YUKICAPITALen</a></div>
+<p>I record my daily numbers and decisions on X, and write about running businesses on note.</p>
+<div class="cta"><a class="btn-dark" href="https://x.com/YUKICAPITALen">See the daily numbers on X</a><a class="btn-light" href="https://note.com/capitallogs" style="border:1px solid var(--line)">note</a></div>
+</div>
+<!--related--><section class="related"><h2>Related articles</h2><ul><li><a href="../nsa-post-quantum-migration/">What did the NSA ask for on December 3? Lining up the CNSA 2.0 deadlines and NIST&#x27;s 2035 proposal, and testing with Mosca&#x27;s inequality whether &quot;harvest now, decrypt later&quot; can be beaten</a><span class="num">2026-12-04</span></li><li><a href="../megabank-core-systems/">Are the core banking systems of Japan&#x27;s three megabanks and Resona really old and dangerous?</a><span class="num">2026-10-25</span></li><li><a href="../supply-chain-shield/">No shield is stronger than the spear: what the Microsoft cloud case and the Onamae.com breach teach about defense and its limits</a><span class="num">2026-10-23</span></li></ul></section><!--/related-->
+</article>
+<footer class="site-footer" style="padding-bottom:48px"><span>© 2026 YUKI CAPITAL</span><span><a href="../../../en/">Back to top</a></span></footer>
+</main>
+<script>document.querySelectorAll('[data-setlang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.getAttribute('data-setlang'))}catch(e){}})});</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "abf23c1820ac43539efd93c2112996da"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

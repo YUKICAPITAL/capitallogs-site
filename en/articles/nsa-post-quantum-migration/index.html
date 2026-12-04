@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What did the NSA ask for on December 3? Lining up the CNSA 2.0 deadlines and NIST&#x27;s 2035 proposal, and testing with Mosca&#x27;s inequality whether &quot;harvest now, decrypt later&quot; can be beaten</title>
+<meta name="description" content="In CNSA 2.0 (2022), the NSA set 2033 as the deadline for national security systems to finish moving to post-quantum cryptography. By Mosca&#x27;s inequality, data th…">
+<meta property="og:title" content="What did the NSA ask for on December 3? Lining up the CNSA 2.0 deadlines and NIST&#x27;s 2035 proposal, and testing with Mosca&#x27;s inequality whether &quot;harvest now, decrypt later&quot; can be beaten">
+<meta property="og:description" content="In CNSA 2.0 (2022), the NSA set 2033 as the deadline for national security systems to finish moving to post-quantum cryptography. By Mosca&#x27;s inequality, data that must stay secret for 10 years needs migration done within 2 years if a quantum computer arrives in 12.">
+<meta property="og:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/nsa-post-quantum-migration/hero.jpg">
+<meta property="og:url" content="https://yuki-capital.com/en/articles/nsa-post-quantum-migration/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@capitallogs">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/nsa-post-quantum-migration/hero.jpg">
+<meta property="og:type" content="article">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../../images/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<style>
+.art{max-width:760px;margin:0 auto;padding:24px 0 48px}
+.art .meta{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--muted)}
+.art h1{font-size:26px;line-height:1.45;margin:12px 0 16px}
+.art .lead{font-size:15px;line-height:1.9;color:var(--ink2);border-left:3px solid var(--accent);padding-left:14px;margin:0 0 20px}
+.art .lead p{margin:0}
+.art .card{padding:24px}
+.art h2{font-size:19px;margin:32px 0 12px;padding-top:4px}
+.art h2:first-child{margin-top:0}
+.art p{font-size:15.5px;line-height:2;margin:0 0 14px}
+.art figure{margin:20px 0;}
+.art figure img{width:100%;border-radius:12px;background:#fff}
+.art figcaption{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.6}
+.art .hero img{border-radius:18px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.art .tbl{overflow-x:auto;margin:12px 0 16px}
+.art table{border-collapse:collapse;font-size:13px;min-width:640px;width:100%}
+.art th,.art td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.art th{background:var(--accent-soft);font-weight:700}
+.art ol.src{font-size:12.5px;line-height:1.8;padding-left:18px;word-break:break-all}
+.art ol.src a{color:var(--accent)}
+.art .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.langsw{display:flex;gap:8px;font-size:12px}.langsw a{padding:4px 10px;border-radius:999px;background:var(--card)}.langsw a.on{background:var(--dark);color:#fff}
+@media(max-width:600px){.art h1{font-size:21px}.art .card{padding:18px}}
+</style>
+
+<!--seo-->
+<link rel="canonical" href="https://yuki-capital.com/en/articles/nsa-post-quantum-migration/">
+<link rel="alternate" hreflang="ja" href="https://yuki-capital.com/articles/nsa-post-quantum-migration/">
+<link rel="alternate" hreflang="en" href="https://yuki-capital.com/en/articles/nsa-post-quantum-migration/">
+<link rel="alternate" hreflang="zh-Hans" href="https://yuki-capital.com/zh/articles/nsa-post-quantum-migration/">
+<link rel="alternate" hreflang="x-default" href="https://yuki-capital.com/articles/nsa-post-quantum-migration/">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="YUKI CAPITAL">
+<meta property="article:published_time" content="2026-12-04">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What did the NSA ask for on December 3? Lining up the CNSA 2.0 deadlines and NIST's 2035 proposal, and testing", "description": "On December 3, the US National Security Agency (NSA) told operators of national security systems to move to post-quantum cryptography immediately. Amazon, Apple, Google, Microsoft, OpenAI and others i", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "inLanguage": "en", "image": ["https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/nsa-post-quantum-migration/hero.jpg"], "author": {"@type": "Person", "name": "YUKI CAPITAL", "url": "https://yuki-capital.com/"}, "publisher": {"@type": "Organization", "name": "YUKI CAPITAL", "logo": {"@type": "ImageObject", "url": "https://yuki-capital.com/images/icon.png"}}, "mainEntityOfPage": "https://yuki-capital.com/en/articles/nsa-post-quantum-migration/", "keywords": ["Cybersecurity", "Quantum", "Technology"]}</script>
+<!--/seo-->
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a href="../../../en/" class="brand"><img class="avatar" src="../../../images/icon.png" alt=""><span>YUKI CAPITAL</span></a>
+<nav class="nav"><a href="../../../en/articles/" class="primary">Articles</a><a href="../../../en/#capital">Today&#x27;s capital</a><a href="../../../archive/">Daily log</a><a href="../../../en/#diary">Diary</a><a href="../../../en/about/">Profile</a></nav>
+<div class="hdr-actions"><a class="x" href="https://x.com/capitallogs" aria-label="X"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3l-7.3 8.3L21.8 21h-6.6l-4.6-6-5.3 6H2.3l7.8-8.9L2 3h6.7l4.2 5.5L17.5 3zm-1.1 16.2h1.8L7.7 4.7H5.8l10.6 14.5z"/></svg></a><a class="note" href="https://note.com/capitallogs">note</a></div>
+</div></header>
+<main class="wrap"><article class="art">
+<div class="meta"><span class="chip">Cybersecurity</span><span class="chip">Quantum</span><span class="chip">Technology</span><span class="num">Dec 4, 2026</span><span class="langsw" style="margin-left:auto"><a href="../../../articles/nsa-post-quantum-migration/" data-setlang="ja">日本語</a><a href="../../../en/articles/nsa-post-quantum-migration/" data-setlang="en" class="on">EN</a><a href="../../../zh/articles/nsa-post-quantum-migration/" data-setlang="zh">中文</a></span></div>
+<h1>What did the NSA ask for on December 3? Lining up the CNSA 2.0 deadlines and NIST&#x27;s 2035 proposal, and testing with Mosca&#x27;s inequality whether &quot;harvest now, decrypt later&quot; can be beaten</h1>
+<div class="lead"><p>On December 3, the US National Security Agency (NSA) told operators of national security systems to move to post-quantum cryptography immediately. Amazon, Apple, Google, Microsoft, OpenAI and others issued a joint statement backing the move.</p><p>The NSA had already set deadlines in 2022 in guidance called CNSA 2.0. How does this advisory differ from those deadlines?</p><p>The question here: how far forward does the NSA advisory pull the migration deadlines? I line up deadlines from CNSA 2.0 and NIST and use Mosca&#x27;s inequality to test whether defenders can beat &quot;harvest now, decrypt later&quot;.</p></div>
+<div class="tldr"><b>Key findings</b><ol><li>In CNSA 2.0 (2022), the NSA set deadlines by category, such as software signing and network equipment, with migration finished by 2033. NIST has proposed disallowing today&#x27;s public-key algorithms by 2035.</li><li>By Mosca&#x27;s inequality, data is at risk when the years it must stay secret plus the years migration takes exceed the years until a quantum computer arrives. For data kept secret 10 years, with a quantum computer 12 years away, only 2 years remain for migration.</li><li>The December 3 advisory reads less as a new deadline and more as a change of order: start now rather than waiting for the deadlines. Its basis has not been disclosed, so what moved forward is not yet known.</li></ol></div>
+<div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 20px;font-size:13.5px">Latest decisions, daily on X → <a href="https://x.com/YUKICAPITALen">@YUKICAPITALen</a></div>
+<figure class="hero"><img width="1600" height="900" src="../../../images/articles/nsa-post-quantum-migration/hero.jpg" alt="image"><figcaption>Illustration by YUKI CAPITAL</figcaption></figure>
+<div class="card">
+<h2>Question and background</h2>
+<p>First, definitions. Post-quantum cryptography means new algorithms believed to resist quantum computers. CNSA 2.0 is the NSA&#x27;s list of approved algorithms and migration deadlines for national security systems.</p>
+<p>&quot;Harvest now, decrypt later&quot; means collecting and storing encrypted traffic today, then decrypting it once a quantum computer exists.</p>
+<p>Reports on the December 3 advisory highlight two points. It asked for migration &quot;immediately&quot;, and it cited &quot;new insights from frontier AI companies&quot; as its basis. It did not say which algorithms are at risk or how much.</p>
+<p>The NSA protects US defense and intelligence communications. Its guidance works as a de facto standard for private companies that sell to the government, and CNSA 2.0 deadlines are already built into product plans at major US tech firms.</p>
+<p>Markets moved sharply the same day. Bitcoin fell as much as 11%, quantum computing stocks rose and cybersecurity stocks were bought. The sense that deadlines had come closer showed up in prices before the details did.</p>
+<h2>Data and method</h2>
+<p>Deadlines come from the NSA&#x27;s CNSA 2.0 documents (published September 2022, including later updates) and from NIST. NIST issued the post-quantum standards FIPS 203, 204 and 205 in August 2024 and published the draft transition schedule NIST IR 8547 in November.</p>
+<p>For the estimate I use Mosca&#x27;s inequality, proposed by Canadian researcher Michele Mosca. If X is how long data must stay secret, Y is how long migration takes and Z is how long until a practical quantum computer, data is at risk when X + Y exceeds Z.</p>
+<p>The logic is simple. If secrets that still need protecting remain under old cryptography on the day a quantum computer arrives, they can be read. So migration must finish earlier than that day by the length of time secrets must be kept.</p>
+<p>X depends on the kind of data, Y on the size of the organization. I set X at 5, 10 and 25 years, Y at 2, 5 and 10 years and Z at 8, 12 and 15 years, and checked each combination.</p>
+<p>Z is based on estimates of the machine size needed. A 2025 paper estimated RSA-2048 could be broken with under 1 million qubits, and given the gap with today&#x27;s machines, many put arrival around 10 to 15 years away. Eight years is the case where it comes sooner.</p>
+<h2>Results</h2>
+<div class="tbl"><table><tr><th>Category (CNSA 2.0)</th><th>Support and prefer new algorithms</th><th>Use new algorithms exclusively</th></tr><tr><td>Software and firmware signing</td><td>By 2025</td><td>By 2030</td></tr><tr><td>Web browsers, servers, cloud</td><td>By 2025</td><td>By 2033</td></tr><tr><td>Traditional networking (VPNs, routers)</td><td>By 2026</td><td>By 2030</td></tr><tr><td>Operating systems</td><td>By 2027</td><td>By 2033</td></tr><tr><td>Niche equipment (constrained devices etc.)</td><td>By 2030</td><td>By 2033</td></tr><tr><td>Custom and legacy systems</td><td>Update or replace</td><td>By 2033</td></tr></table></div>
+<figure><img width="1600" height="900" src="../../../images/articles/nsa-post-quantum-migration/chart-timeline-en.png" alt="chart"><figcaption>Figure 1. CNSA 2.0 deadlines by category and NIST&#x27;s 2030 and 2035 proposals</figcaption></figure>
+<p>CNSA 2.0 sets two steps for each category: first support and prefer the new algorithms, then drop the old ones. Even the slowest category is to use only new algorithms by 2033.</p>
+<p>NIST&#x27;s draft sets deadlines more broadly. Today&#x27;s public-key algorithms (112-bit security) would be deprecated after 2030 and disallowed by 2035, affecting private products as well as government ones.</p>
+<p>The December 3 advisory has not been reported to change these deadlines. What it asked was to start immediately, without waiting for them.</p>
+<p>Read by year, software signing and network equipment come first, dropping old algorithms by 2030. Signing goes first because if the update mechanism itself is compromised, nothing can be fixed afterward.</p>
+<p>The gap between 2033 and 2035 matters too. National security systems are to finish two years before the private sector; the NSA has run ahead of NIST.</p>
+<h2>Sensitivity analysis</h2>
+<p>Using Mosca&#x27;s inequality, I varied X (years data must stay secret) and Z (years to a quantum computer) and computed the years left for migration (Z − X). Zero or less means it is already too late.</p>
+<div class="tbl"><table><tr><th>Years secret (X)</th><th>Quantum computer in 8 years</th><th>12 years</th><th>15 years</th></tr><tr><td>5 years (ordinary traffic)</td><td>3 years</td><td>7 years</td><td>10 years</td></tr><tr><td>10 years (corporate secrets)</td><td>−2 years</td><td>2 years</td><td>5 years</td></tr><tr><td>25 years (state secrets, medical records)</td><td>−17 years</td><td>−13 years</td><td>−10 years</td></tr></table></div>
+<figure><img width="1600" height="900" src="../../../images/articles/nsa-post-quantum-migration/chart-mosca-en.png" alt="chart"><figcaption>Figure 2. Mosca&#x27;s inequality: years left for migration by secrecy period and time to a quantum computer</figcaption></figure>
+<p>An example: for data kept secret 10 years, with a quantum computer 12 years away, 12 minus 10 leaves 2 years for migration. Every device and connection must switch within those 2 years.</p>
+<p>Data kept secret 25 years is too late under every assumption. State secrets and medical records sent today already carry the risk of being read in the future.</p>
+<p>For data kept secret 10 years, 2 years remain if a quantum computer comes in 12, and −2 if it comes in 8. If a large organization needs 5 years to migrate, it is 3 years short even at 12.</p>
+<p>Data kept secret 5 years has more room, but if a quantum computer arrives in 8 years, that room shrinks to 3 years.</p>
+<p>The table shows that X moves the answer more than Z. Widening Z from 8 to 15 years does not change the answer for 25-year data. The order that follows is to move the longest-lived secrets first.</p>
+<h2>Discussion</h2>
+<p>There is an opposing view. The NSA itself says there is no imminent, widespread threat. Arrival is highly uncertain, and some researchers put Z at 20 years or more; in that case most data has time to spare.</p>
+<p>On the other hand, migration time Y tends to be underestimated. Just mapping which cryptography is used where can take a large organization years, and 2023 guidance from CISA, the NSA and NIST asks organizations to start with that inventory. Cryptography is buried deep in products, protocols, certificates and old equipment, and past phase-outs of weak algorithms took about a decade.</p>
+<p>There are three limits. The full text and basis of the December 3 advisory are not public, so this article relies on reports. Z is an estimate with a wide range. X is a rough guide by type of data and differs by organization.</p>
+<p>The check is whether the NSA discloses the basis or rewrites the CNSA 2.0 deadlines. If deadlines move forward, it has shortened its estimate of Z. If they stay, this advisory was a reminder about order.</p>
+<p>Another issue is the basis itself. If &quot;new insights from AI companies&quot; refers to better quantum methods, the qubit requirements may have fallen further, and Z would be shorter than assumed here.</p>
+<p>There is a market angle too. The more migration is pulled forward, the more work for companies that replace cryptography. But the rally on the day of the advisory may be running ahead of how fast that work turns into revenue.</p>
+<h2>Conclusion</h2>
+<p>As of 2022, the NSA had set 2033 as the deadline for national security systems to finish migrating. The December 3 advisory reads less as pulling that deadline forward and more as changing the order: start now.</p>
+<p>By Mosca&#x27;s inequality, secrets kept for 10 years or more need migration finished within 2 years if a quantum computer arrives in 12. Defenders are hurrying less because of deadlines than because of how long secrets must last.</p>
+<h2>How I see it</h2>
+<p>Here in Japan, I hold quantum computing stocks, centered on IonQ. I see defenders starting to hurry as one of the signals that the quantum era is beginning.</p>
+<p>At the same time, my company has two-factor authentication on every bank and brokerage account, and I place brokerage orders only by phone. Replacing cryptography looks like a matter for governments and big companies, but reviewing the order of your defenses is something you can do with your own account.</p>
+<h2>References</h2><ol class="src"><li>NSA「Announcing the Commercial National Security Algorithm Suite 2.0（CNSA 2.0）」2022年9月 <a href="https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF" rel="noopener">https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF</a></li><li>NSA「The Commercial National Security Algorithm Suite 2.0 and Quantum Computing FAQ」 <a href="https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF" rel="noopener">https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF</a></li><li>NIST「FIPS 203 / 204 / 205（Post-Quantum Cryptography Standards）」2024年8月13日 <a href="https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved" rel="noopener">https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved</a></li><li>NIST「IR 8547（Initial Public Draft）Transition to Post-Quantum Cryptography Standards」2024年11月 <a href="https://csrc.nist.gov/pubs/ir/8547/ipd" rel="noopener">https://csrc.nist.gov/pubs/ir/8547/ipd</a></li><li>Michele Mosca「Cybersecurity in an era with quantum computers: will we be ready?」IEEE Security &amp; Privacy, 2018 <a href="https://doi.org/10.1109/MSP.2018.3761723" rel="noopener">https://doi.org/10.1109/MSP.2018.3761723</a></li><li>CISA・NSA・NIST「Quantum-Readiness: Migration to Post-Quantum Cryptography」2023年8月 <a href="https://www.cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography" rel="noopener">https://www.cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography</a></li><li>Craig Gidney「How to factor 2048 bit RSA integers with less than a million noisy qubits」arXiv, 2025年5月 <a href="https://arxiv.org/abs/2505.15917" rel="noopener">https://arxiv.org/abs/2505.15917</a></li><li>CoinDesk「Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears」2026年12月3日 <a href="https://www.coindesk.com/ja/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears" rel="noopener">https://www.coindesk.com/ja/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears</a></li><li>Yahoo Finance「Stock market today, Thursday, December 3」2026年12月3日 <a href="https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html" rel="noopener">https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html</a></li></ol>
+<p class="muted" style="font-size:12px">Charts and cover image by YUKI CAPITAL. This article is the author's own record and is not investment advice.</p>
+<div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:16px 0 0;font-size:13.5px">Latest decisions, daily on X → <a href="https://x.com/YUKICAPITALen">@YUKICAPITALen</a></div>
+<p>I record my daily numbers and decisions on X, and write about running businesses on note.</p>
+<div class="cta"><a class="btn-dark" href="https://x.com/YUKICAPITALen">See the daily numbers on X</a><a class="btn-light" href="https://note.com/capitallogs" style="border:1px solid var(--line)">note</a></div>
+</div>
+<!--related--><section class="related"><h2>Related articles</h2><ul><li><a href="../what-is-post-quantum-cryptography/">Can quantum computers break RSA and Bitcoin&#x27;s cryptography? What post-quantum cryptography is, and how far today&#x27;s machines are from the qubits needed, estimated from Shor, Gidney and NIST</a><span class="num">2026-12-04</span></li><li><a href="../megabank-core-systems/">Are the core banking systems of Japan&#x27;s three megabanks and Resona really old and dangerous?</a><span class="num">2026-10-25</span></li><li><a href="../supply-chain-shield/">No shield is stronger than the spear: what the Microsoft cloud case and the Onamae.com breach teach about defense and its limits</a><span class="num">2026-10-23</span></li></ul></section><!--/related-->
+</article>
+<footer class="site-footer" style="padding-bottom:48px"><span>© 2026 YUKI CAPITAL</span><span><a href="../../../en/">Back to top</a></span></footer>
+</main>
+<script>document.querySelectorAll('[data-setlang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.getAttribute('data-setlang'))}catch(e){}})});</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "abf23c1820ac43539efd93c2112996da"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

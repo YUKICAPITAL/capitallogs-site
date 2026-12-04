@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:00:00+09:00",
+  "updated": "2026-12-04T10:20:00+09:00",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -16,38 +16,38 @@
     "note": "https://note.com/capitallogs"
   },
   "capital": {
-    "date": "2026-12-03",
-    "label": "12.3（木）",
-    "total": 390655479,
-    "diff": 5161973,
-    "diff_pct": 1.34,
-    "unreal": 56034854,
-    "unreal_pct": 16.87,
-    "cash": 2501371,
-    "cash_pct": 0.64,
+    "date": "2026-12-04",
+    "label": "12.4（金）",
+    "total": 389966832,
+    "diff": -688647,
+    "diff_pct": -0.18,
+    "unreal": 55041341,
+    "unreal_pct": 16.57,
+    "cash": 2806237,
+    "cash_pct": 0.72,
     "trade": "売買なし",
     "alloc": [
       {
         "name": "国内株",
-        "pct": 46.7,
+        "pct": 46.28,
         "name_en": "JP stocks",
         "name_zh": "日本股票"
       },
       {
         "name": "投信",
-        "pct": 26.7,
+        "pct": 26.76,
         "name_en": "Funds",
         "name_zh": "基金"
       },
       {
         "name": "外国株",
-        "pct": 25.96,
+        "pct": 26.24,
         "name_en": "Foreign stocks",
         "name_zh": "海外股票"
       },
       {
         "name": "現金",
-        "pct": 0.64,
+        "pct": 0.72,
         "name_en": "Cash",
         "name_zh": "现金"
       }
@@ -180,17 +180,21 @@
       {
         "date": "2026-12-03",
         "total": 390655479
+      },
+      {
+        "date": "2026-12-04",
+        "total": 389966832
       }
     ],
-    "label_en": "Dec 3 (Thu)",
-    "label_zh": "12.3（周四）",
+    "label_en": "Dec 4 (Fri)",
+    "label_zh": "12.4（周五）",
     "trade_en": "No trades",
     "trade_zh": "无交易",
     "week": {
-      "from": "2026-11-26",
-      "to": "2026-12-03",
-      "diff": 25514644,
-      "diff_pct": 6.99
+      "from": "2026-11-27",
+      "to": "2026-12-04",
+      "diff": 20957888,
+      "diff_pct": 5.68
     }
   },
   "conditions": [
@@ -211,7 +215,7 @@
     {
       "title": "IonQ を +500株",
       "rule": "20ドルを割ったら",
-      "now": "27.89ドル（12/1）・3,000株",
+      "now": "34.64ドル（12/3）・3,000株",
       "status": "未達",
       "title_en": "Add 500 IonQ",
       "rule_en": "if it falls below $20",
@@ -219,8 +223,8 @@
       "title_zh": "IonQ 加仓500股",
       "rule_zh": "跌破20美元时",
       "status_zh": "未达",
-      "now_en": "$27.89 (Dec 1); 3,000 shares",
-      "now_zh": "27.89美元（12/1）；共3,000股"
+      "now_en": "$34.64 (Dec 3); 3,000 shares",
+      "now_zh": "34.64美元（12/3）；共3,000股"
     },
     {
       "title": "三井住友FG を買い増し",
@@ -694,25 +698,25 @@
     }
   ],
   "diary": {
-    "date": "2026-12-02（水）",
-    "place": "実家・自宅",
-    "title": "実家の犬と遊び、信濃屋の水炊きと細麺の沖縄そば",
-    "text": "家族で実家に寄り、犬とボールで遊んだ。夜は信濃屋の鶏の水炊きに細麺の沖縄そばを合わせ、島とうがらし酢をかけた。食後は家族4人でハーゲンダッツを食べた。",
+    "date": "2026-12-03（木）",
+    "place": "ジム・ホテル",
+    "title": "ジムとサウナのあと、祖母と叔母とホテルで夕食",
+    "text": "ジムで30分走って歩き、スミスマシンでベンチプレスをした。小さなサウナのあと、片鼻呼吸法で整えた。夜は東京に来ている祖母と叔母とホテルで食事をした。祖母は「あったかいご飯がおいしい」と言っていた。",
     "image": "",
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
-    "date_en": "Wed, Dec 2, 2026",
-    "date_zh": "2026.12.2（周三）",
-    "place_en": "My parents' home, home",
-    "place_zh": "父母家、家",
-    "title_en": "Playing with my parents' dog, then Shinanoya chicken hot pot and thin Okinawa soba",
-    "title_zh": "和父母家的狗玩，吃信浓屋鸡肉水炊锅和细面冲绳面",
-    "text_en": "We stopped by my parents' home and I played ball with the dog. In the evening we had Shinanoya chicken hot pot finished with thin Okinawa soba and island chili vinegar. After dinner the four of us had Häagen-Dazs.",
-    "text_zh": "一家人回父母家，我和狗玩球。晚上吃了信浓屋鸡肉水炊锅，用细面冲绳面收尾，并加了岛辣椒醋。饭后一家四口吃了哈根达斯。"
+    "date_en": "Thu, Dec 3, 2026",
+    "date_zh": "2026.12.3（周四）",
+    "place_en": "Gym, hotel",
+    "place_zh": "健身房、酒店",
+    "title_en": "Gym and sauna, then dinner at a hotel with my grandmother and aunt",
+    "title_zh": "健身和桑拿之后，与祖母和姑姑在酒店吃晚饭",
+    "text_en": "At the gym I ran and walked for 30 minutes and did bench presses on the Smith machine. After a small sauna, I settled myself with alternate-nostril breathing. In the evening I had dinner at a hotel with my grandmother and aunt, who are visiting Tokyo. My grandmother said, \"Warm rice tastes so good.\"",
+    "text_zh": "在健身房跑走交替30分钟，用史密斯机做了卧推。在小桑拿房之后，用单鼻孔呼吸法调整状态。晚上和来东京的祖母、姑姑在酒店吃饭。祖母说：“热乎乎的米饭真好吃。”"
   },
   "media": {
-    "updated": "2026-12-03 09:51",
+    "updated": "2026-12-04 10:11",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -720,7 +724,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 180,
+        "count": 184,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -728,7 +732,7 @@
         "name": "X English",
         "handle": "@YUKICAPITALen",
         "url": "https://x.com/YUKICAPITALen",
-        "count": 124,
+        "count": 126,
         "name_en": "X English",
         "name_zh": "X 英文"
       },
@@ -736,7 +740,7 @@
         "name": "X 中文",
         "handle": "@YUKICAPITALchin",
         "url": "https://x.com/YUKICAPITALchin",
-        "count": 81,
+        "count": 84,
         "name_en": "X Chinese",
         "name_zh": "X 中文"
       },
@@ -755,22 +759,22 @@
           "name": "X 日本語",
           "name_en": "X Japanese",
           "name_zh": "X 日文",
-          "d7": 26626,
-          "d28": 177156
+          "d7": 28142,
+          "d28": 171814
         },
         {
           "name": "X English",
           "name_en": "X English",
           "name_zh": "X 英文",
-          "d7": 7655,
-          "d28": 33030
+          "d7": 7791,
+          "d28": 32645
         },
         {
           "name": "X 中文",
           "name_en": "X Chinese",
           "name_zh": "X 中文",
-          "d7": 4929,
-          "d28": 29440
+          "d7": 4847,
+          "d28": 28791
         },
         {
           "name": "note",
@@ -787,8 +791,8 @@
           "d28": 640
         }
       ],
-      "total_d7": 40446,
-      "total_d28": 245096
+      "total_d7": 42016,
+      "total_d28": 238720
     },
     "site": {
       "visits_24h": 6,
@@ -797,7 +801,6 @@
     },
     "daily": {
       "dates": [
-        "2026-11-06",
         "2026-11-07",
         "2026-11-08",
         "2026-11-09",
@@ -824,10 +827,10 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ],
       "x_ja": [
-        11069,
         7522,
         6245,
         9569,
@@ -853,11 +856,11 @@
         4926,
         5136,
         3796,
-        4644,
-        60
+        4639,
+        5680,
+        112
       ],
       "x_en": [
-        1610,
         1052,
         1033,
         1653,
@@ -884,10 +887,10 @@
         1691,
         1137,
         1196,
-        7
+        1187,
+        45
       ],
       "x_zh": [
-        1383,
         1453,
         1703,
         1583,
@@ -913,11 +916,11 @@
         770,
         926,
         962,
-        621,
-        8
+        620,
+        721,
+        22
       ],
       "note": [
-        226,
         106,
         167,
         173,
@@ -944,29 +947,41 @@
         119,
         255,
         307,
-        27
+        27,
+        null
       ]
     },
     "today": {
-      "date": "2026-12-03",
-      "x_ja": 60,
-      "x_en": 7,
-      "x_zh": 8,
-      "note": 27,
+      "date": "2026-12-04",
+      "x_ja": 112,
+      "x_en": 45,
+      "x_zh": 22,
+      "note": null,
       "site_visits_24h": 6,
       "site_pv_24h": 12,
-      "at": "2026-12-03 09:51"
+      "at": "2026-12-04 10:11"
     },
     "intraday": [
       {
-        "at": "2026-12-03 09:51",
-        "x": 75,
+        "at": "2026-12-04 10:11",
+        "x": 179,
         "site_pv_24h": 12,
         "site_visits_24h": 6
       }
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-04",
+      "label": "12.4（金）",
+      "total": 389966832,
+      "diff_pct": -0.18,
+      "memo": "前日比 −688,647円 ｜ 売買なし ｜ note 2本 ｜ 記事 2本",
+      "memo_en": "Day change −¥688,647 ｜ No trades ｜ 2 notes ｜ 2 articles",
+      "memo_zh": "较上一交易日 −688,647日元 ｜ 无交易 ｜ note 2篇 ｜ 文章 2篇",
+      "label_en": "Dec 4 Fri",
+      "label_zh": "12.4 周五"
+    },
     {
       "date": "2026-12-03",
       "label": "12.3（木）",
@@ -1508,6 +1523,44 @@
     }
   ],
   "articles": [
+    {
+      "slug": "what-is-post-quantum-cryptography",
+      "date": "2026-12-04",
+      "image": "images/articles/what-is-post-quantum-cryptography/hero.jpg",
+      "category": "量子",
+      "category_en": "Quantum",
+      "category_zh": "量子",
+      "tags": [
+        "quantum",
+        "cyber",
+        "tech"
+      ],
+      "title": "量子計算機はRSAとビットコインの暗号を破れるのか。耐量子暗号とは何か――Shor・Gidney・NISTの資料で、必要な量子ビット数と今の機械の差を試算",
+      "lead": "12月3日、米国家安全保障局（NSA）は、国の安全に関わるシステムの運用者に、耐量子暗号への移行を直ちに進めるよう求めた。同じ日、ビットコインは1日で最大11%下げ、量子計算機の株は大きく上げた。 「量子計算機が暗号を破る」という話は、よく聞くわりに中身が見えにくい。何が、どれだけの規模の機械で、いつ破られうるのかは、数字で語られることが少ない。 本稿の問いは、今の公開鍵暗号を量子計算機が破るのに何個の量子ビットが要り、今の機械とどれだけ差があるか、である。論文と米国の標準の資料から数字を拾い、到達までの年数を試算する。",
+      "title_en": "Can quantum computers break RSA and Bitcoin's cryptography? What post-quantum cryptography is, and how far today's machines are from the qubits needed, estimated from Shor, Gidney and NIST",
+      "lead_en": "On December 3, the US National Security Agency (NSA) told operators of national security systems to move to post-quantum cryptography immediately. The same day, Bitcoin fell as much as 11% and quantum computing stocks jumped. \"Quantum computers will break encryption\" is said often, but rarely with numbers. What breaks, with how large a machine, and when, is seldom spelled out. The question here: how many qubits does a quantum computer need to break today's public-key cryptography, and how far are today's machines from that? I take numbers from research papers and US standards documents and estimate how many years it could take.",
+      "title_zh": "量子计算机能破解RSA和比特币的加密吗？抗量子密码是什么——用Shor、Gidney和NIST的资料估算所需量子比特数与现有机器的差距",
+      "lead_zh": "12月3日，美国国家安全局（NSA）要求国家安全系统的运营者立即向抗量子密码迁移。同一天，比特币一天内最多下跌11%，量子计算股大涨。“量子计算机会破解加密”这句话常被提起，却很少用数字说明。破解什么、需要多大的机器、何时可能发生，往往看不清。本文的问题是：量子计算机破解现有公钥密码需要多少量子比特，与现有机器差距多大？我从论文和美国标准文件中取数，估算达到所需的年数。"
+    },
+    {
+      "slug": "nsa-post-quantum-migration",
+      "date": "2026-12-04",
+      "image": "images/articles/nsa-post-quantum-migration/hero.jpg",
+      "category": "サイバーセキュリティ",
+      "category_en": "Cybersecurity",
+      "category_zh": "网络安全",
+      "tags": [
+        "cyber",
+        "quantum",
+        "tech"
+      ],
+      "title": "NSAは12月3日に何を求めたのか。CNSA 2.0の移行期限とNISTの2035年案を並べ、「今盗んで後で解く」攻撃に間に合うかをMoscaの式で試算",
+      "lead": "12月3日、米国家安全保障局（NSA）は、国の安全に関わるシステムの運用者に、耐量子暗号への移行を直ちに進めるよう求めた。アマゾン、アップル、グーグル、マイクロソフト、OpenAIなどは、移行を支持する共同声明を出した。 NSAはもともと、2022年に「CNSA 2.0」という指針で移行の期限を示していた。今回の勧告は、その期限とどう違うのか。 本稿の問いは、NSAの勧告は移行の期限をどれだけ前に寄せる意味を持つのか、である。CNSA 2.0とNISTの資料から期限を並べ、Moscaの式で「今盗んで後で解く」攻撃に間に合うかを試算する。",
+      "title_en": "What did the NSA ask for on December 3? Lining up the CNSA 2.0 deadlines and NIST's 2035 proposal, and testing with Mosca's inequality whether \"harvest now, decrypt later\" can be beaten",
+      "lead_en": "On December 3, the US National Security Agency (NSA) told operators of national security systems to move to post-quantum cryptography immediately. Amazon, Apple, Google, Microsoft, OpenAI and others issued a joint statement backing the move. The NSA had already set deadlines in 2022 in guidance called CNSA 2.0. How does this advisory differ from those deadlines? The question here: how far forward does the NSA advisory pull the migration deadlines? I line up deadlines from CNSA 2.0 and NIST and use Mosca's inequality to test whether defenders can beat \"harvest now, decrypt later\".",
+      "title_zh": "NSA在12月3日要求了什么？把CNSA 2.0的迁移期限与NIST的2035年方案并列，用Mosca不等式估算能否赶在“先窃取、后解密”之前",
+      "lead_zh": "12月3日，美国国家安全局（NSA）要求国家安全系统的运营者立即向抗量子密码迁移。亚马逊、苹果、谷歌、微软、OpenAI等发表联合声明表示支持。NSA早在2022年就以名为“CNSA 2.0”的指南给出了迁移期限。这次的建议与那些期限有何不同？本文的问题是：NSA的建议把迁移期限提前了多少？我把CNSA 2.0和NIST资料中的期限并列，用Mosca不等式估算能否赶在“先窃取、后解密”攻击之前。"
+    },
     {
       "slug": "skylark-half-price-coupon",
       "date": "2026-12-03",
