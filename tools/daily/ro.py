@@ -1,6 +1,7 @@
 # 対策280：工程表は項目ごとに証拠を書いて1つずつ済にする。一括で済にしない（24 #481〜#483）
 # usage: ro.py init | ro.py done KEY "証拠（URL・件数・時刻など8字以上）" | ro.py check
-import json,sys,os
+import json,sys,os,datetime
+TODAY=(datetime.datetime.utcnow()+datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
 F='/home/claude/work/ro.json'
 ITEMS=[
 ('note1','note 1本目 下書き保存・見出し画像・予約'),
@@ -20,8 +21,8 @@ ITEMS=[
 d=json.load(open(F)) if os.path.exists(F) else {}
 c=sys.argv[1] if len(sys.argv)>1 else 'check'
 if c=='init':
-    if not d: d={k:None for k,_ in ITEMS}; json.dump(d,open(F,'w'),ensure_ascii=False)
-    print('ro init',len(d))
+    if not d or d.get('_date')!=TODAY: d={k:None for k,_ in ITEMS}; d['_date']=TODAY; json.dump(d,open(F,'w'),ensure_ascii=False)
+    print('ro init',d['_date'],len(ITEMS),'項目')
 elif c=='done':
     k,ev=sys.argv[2],' '.join(sys.argv[3:])
     if k not in dict(ITEMS): sys.exit('STOP: 無い項目 '+k)
