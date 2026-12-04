@@ -1,0 +1,35 @@
+# 対策280：工程表は項目ごとに証拠を書いて1つずつ済にする。一括で済にしない（24 #481〜#483）
+# usage: ro.py init | ro.py done KEY "証拠（URL・件数・時刻など8字以上）" | ro.py check
+import json,sys,os
+F='/home/claude/work/ro.json'
+ITEMS=[
+('note1','note 1本目 下書き保存・見出し画像・予約'),
+('note2','note 2本目 下書き保存・見出し画像・20:00予約'),
+('mag1','note 1本目を該当マガジンに追加（26 PRODUCT 0章(c)）'),
+('mag2','note 2本目を該当マガジンに追加'),
+('ana_xja','解析 X 日本語'),('ana_xen','解析 X 英語'),('ana_xzh','解析 X 中国語'),
+('ana_note','解析 note（PV・スキ）'),('ana_cf','解析 Cloudflare（サイト）'),
+('site','サイト 記事2本×3言語＋日々の値 同じ commit・本番確認'),
+('sc','Search Console 登録'),
+('scan','英中 scan.py 0件'),
+('img1','#1 グラフ画像 URL を img_1.txt に'),
+('x','X 3言語 全本（runs_all.txt の本数）'),
+('n1','note告知 N1（公開確認の後）'),('n2','note告知 N2 予約 20:05'),
+('p7','フェーズ7 プロジェクトと archive の両方'),
+]
+d=json.load(open(F)) if os.path.exists(F) else {}
+c=sys.argv[1] if len(sys.argv)>1 else 'check'
+if c=='init':
+    if not d: d={k:None for k,_ in ITEMS}; json.dump(d,open(F,'w'),ensure_ascii=False)
+    print('ro init',len(d))
+elif c=='done':
+    k,ev=sys.argv[2],' '.join(sys.argv[3:])
+    if k not in dict(ITEMS): sys.exit('STOP: 無い項目 '+k)
+    if len(ev)<8: sys.exit('STOP: 証拠が短い（URL・件数・時刻を書く）')
+    d[k]=ev; json.dump(d,open(F,'w'),ensure_ascii=False); print('済',k,ev)
+else:
+    r=[f'[ ] {k} {t}' for k,t in ITEMS if not d.get(k)]
+    for k,t in ITEMS:
+        if d.get(k): print(f'[x] {k} {t} ← {d[k]}')
+    print('\n'.join(r)); print('残り',len(r),'件')
+    if r: print('報告の「できなかったこと」に残りを全部書く。済にしない'); sys.exit(1)

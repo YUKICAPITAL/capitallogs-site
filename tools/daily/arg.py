@@ -5,9 +5,19 @@ if l=='ja' and n in ('N1','N2'):
     f='/home/claude/work/note_pub_'+n+'.txt'
     if n=='N1' and not os.path.exists(f):
         sys.exit('STOP: N1 は note 1本目の公開を Chrome で確かめ、'+f+' に「HH:MM 題」を書いてから（対策276）')
+# 対策279：#1 資本移動は推移グラフ画像つきでしか出さない（24 #479・継続事項309）
+if n=='1':
+    f='/home/claude/work/img_1.txt'
+    u=open(f).read().strip() if os.path.exists(f) else ''
+    if not u.startswith('https://'):
+        sys.exit('STOP: #1 は総金融資産の推移グラフ画像つき。画像を site に置き、その https URL を '+f+' に書いてから。IFTTT は post_new_tweet_with_image（対策279）')
+    sys.stderr.write('★ #1 は post_new_tweet_with_image／image_url='+u+'\n')
 if l=='ja': t=[p['text'] for p in json.load(open('/home/claude/work/ja.json')) if str(p['n'])==n][0]
 else: t=json.load(open('/home/claude/work/'+('en.json' if l=='en' else 'cn.json')))[n]
 # 対策259：中国語の「约」の重なりを止める（24 #474）
 import re
 if l=='zh' and re.search(r'约[为合]?约|超过约|约为约',t): sys.exit('STOP: 约の重なり（#474）')
+# 対策281：中国語の固定訳（24 #480）
+for bad,good in (('指针','指南'),):
+    if l=='zh' and bad in t: sys.exit('STOP: 中国語「'+bad+'」は「'+good+'」（対策281・#480）')
 print(json.dumps(t))

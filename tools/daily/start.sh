@@ -4,5 +4,6 @@ set -e
 mkdir -p /home/claude/work/tools
 cp /home/claude/work/site/tools/daily/*.py /home/claude/work/tools/
 cp /home/claude/work/site/tools/daily/nx.sh /home/claude/work/ && chmod +x /home/claude/work/nx.sh
-for f in p_core conv arg ov scan qcheck; do test -s /home/claude/work/tools/$f.py || { echo "STOP: $f.py が無い"; exit 1; }; done
+for f in p_core conv arg ov scan qcheck ro; do test -s /home/claude/work/tools/$f.py || { echo "STOP: $f.py が無い"; exit 1; }; done
 echo "tools OK: $(ls /home/claude/work/tools | tr '\n' ' ')"
+python3 /home/claude/work/tools/ro.py init
