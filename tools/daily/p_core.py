@@ -24,6 +24,30 @@ def xlen(s):
     s2=re.sub(r'https?://\S+','U'*23,s); return sum(1 if ord(c)<128 else 2 for c in s2)
 def sents(p): return [x for x in re.split(r'(?<=[。？！])',p) if x.strip()]
 def P(*xs): return list(xs)
+# 対策278・286：本人の段落は src.md の原文ラベル（2-A-1・Q12 など）に戻れること。完了の言い方は原文に同じ語があるときだけ（24 #476）
+import os as _os
+_DONE=[('買い増した','買い増'),('買った','買'),('売った','売'),('乗り換えた','乗り換え'),('替えた','替え'),('購入した','購入'),('契約した','契約'),('申し込んだ','申し込'),('注文した','注文'),('利益確定した','利益確定'),('始めた','始め'),('やめた','やめ'),('決めた','決め'),('辞めた','辞め'),('引っ越した','引っ越')]
+def _srcmd():
+    f='/home/claude/work/src.md'
+    return open(f,encoding='utf-8').read().split('\n') if _os.path.exists(f) else None
+def check_src(paras,srcs):
+    L=_srcmd(); out=[]
+    if L is None: return ['work/src.md が無い（本人の原文を先に貼る｜対策278）']
+    for i,(t,sr) in enumerate(zip(paras,srcs),1):
+        if sr is None: continue
+        if sr.strip()=='本人': out.append(f'P{i} 出典が「本人」だけ（Q番号か 2-A-n を書く）'); continue
+        if re.match(r'^2-(C-1|T-1|S-1)\b',sr) and not re.search(r'Q\d+\s*$',sr): continue   # 候補の材料（記事・トレンド）。本人の発言ではない
+        m=re.search(r'(Q\d+)\s*$',sr) or re.search(r'^2-C-2\s+(\d+)\s*$',sr) or re.match(r'(2-[A-Z]-\d)',sr)
+        if not m: continue
+        lab=m.group(1); lab=('Q'+lab) if lab.isdigit() else lab; hit=[l for l in L if re.match(re.escape(lab)+r'(?![0-9])',l.strip()) or re.search(r'(^|[（(\s・。])'+re.escape(lab)+r'(?![0-9])[:：\s]',l)]
+        if not hit: out.append(f'P{i} 出典 {lab} が src.md に無い'); continue
+        src_t=''.join(hit)
+        for w,stem in _DONE:
+            if re.search(re.escape(w)+r'(?=[。、]|ので|から|ばかり|ところ|$)',t) and stem not in src_t: out.append(f'P{i} 「{w}」が原文 {lab} に無い（意向を完了にしない｜対策278）')
+        for h,hp in (('ことにしている','ことにしている'),('いつも','いつも'),('毎回','毎回'),('必ず','必ず'),('毎日','毎日(?!の)'),('決まって','決まって'),('欠かさず','欠かさず')):
+            if re.search(hp,t) and h not in src_t: out.append(f'P{i} 習慣の言い方「{h}」が原文 {lab} に無い（1回の話を習慣にしない｜対策286）')
+    return out
+
 def add(n,kind,title,paras,close,url=None,tags=None,take=None,mine=None,allow=(),listblock=None):
     k=([x for x in RANGE if kind.startswith(x)] or [x for x in RANGE if x in kind])[0]
     srcs=[p[1] if isinstance(p,tuple) else None for p in paras]; paras=[p[0] if isinstance(p,tuple) else p for p in paras]
@@ -80,6 +104,7 @@ def add(n,kind,title,paras,close,url=None,tags=None,take=None,mine=None,allow=()
     if look: print(f'#{n} 要目視｜本文に無いタグ（抽象名詞なら可・固有名詞なら不可）', look)
     dan=[x for x in ss if re.search(DAN_RE,x)]
     if k in DAN and len(dan)>DAN[k]: err.append(f'文末の断定{len(dan)}文(上限{DAN[k]})')
+    err+=check_src(paras,srcs)
     weak=[i+1 for i,sr in enumerate(srcs) if sr is not None and not re.match(SRC_OK,sr)]
     if len(weak)>1: err.append(f'本人発言以外の段落{len(weak)}(P{weak})')
     x=xlen(text)

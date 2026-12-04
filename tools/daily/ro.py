@@ -39,6 +39,26 @@ elif c=='done':
         r='/home/claude/work/runs_all.txt'; nr=sum(1 for l in open(r) if l.strip()) if os.path.exists(r) else 0
         if str(nr) not in ev: sys.exit(f'STOP: runs_all.txt は {nr} 行。証拠にその数を書く')
     d[k]=ev; json.dump(d,open(F,'w'),ensure_ascii=False); print('済',k,ev)
+elif c=='auto':
+    # 対策287：道具で確かめられる項目は ro.py が自分で走らせて済にする（自己申告にしない）
+    import subprocess
+    def run(cmd):
+        r=subprocess.run(cmd,shell=True,capture_output=True,text=True); return r.returncode,(r.stdout+r.stderr).strip().split('\n')[-1]
+    T='/home/claude/work/tools/'; auto={}
+    a,b=run(f'python3 {T}scan.py en'); c2,d2=run(f'python3 {T}scan.py zh')
+    if '合計の違反 0本' in b and '合計の違反 0本' in d2: auto['scan']='auto: '+b[-20:]+' / '+d2[-20:]
+    a,b=run(f'python3 {T}scan_extra.py en'); c2,d2=run(f'python3 {T}scan_extra.py zh')
+    if a==0 and c2==0: auto['scan_x']='auto: '+b+' / '+d2
+    ok=all(run(f'python3 {T}note_check.py /home/claude/work/{f}')[0]==0 for f in ('note1.md','note2.md') if os.path.exists('/home/claude/work/'+f))
+    if ok and os.path.exists('/home/claude/work/note1.md'): auto['notechk']='auto: note_check OK'
+    r='/home/claude/work/runs_all.txt'
+    if os.path.exists(r): nr=sum(1 for l in open(r) if l.strip()); auto['x']=f'auto: runs_all.txt {nr}行'
+    if os.path.exists('/home/claude/work/report.md'):
+        a,b=run(f'python3 {T}jcheck.py /home/claude/work/report.md')
+        if a==0: auto['jcheck']='auto: '+b
+    for k,v in auto.items():
+        if not d.get(k): d[k]=v
+    json.dump(d,open(F,'w'),ensure_ascii=False); print('auto で済にした',list(auto))
 else:
     r=[f'[ ] {k} {t}' for k,t in ITEMS if not d.get(k)]
     for k,t in ITEMS:

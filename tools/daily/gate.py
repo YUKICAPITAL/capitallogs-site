@@ -1,0 +1,51 @@
+# 対策287：工程の関所。通らなければ次の工程の道具が動かない
+# usage: python3 tools/gate.py post   → ③の出口。通れば work/gate_post.ok（3つの json の指紋）。arg.py はこれが無い・指紋が違うと止まる
+#        python3 tools/gate.py report → 報告の前。ro.py check の残りが work/report.md の「できなかったこと」に全部あり、jcheck 0件、最終行が「？」
+import json,os,re,sys,hashlib,subprocess
+W='/home/claude/work/'; T=W+'tools/'
+def sh(c): r=subprocess.run(c,shell=True,capture_output=True,text=True); return r.returncode,(r.stdout+r.stderr).strip()
+def fp(): return hashlib.sha256(b''.join(open(W+f,'rb').read() for f in ('ja.json','en.json','cn.json'))).hexdigest()
+ng=[]
+if sys.argv[1]=='post':
+    ja=json.load(open(W+'ja.json')); en=json.load(open(W+'en.json')); cn=json.load(open(W+'cn.json'))
+    jn={str(p['n']) for p in ja}; want=jn-{'N1','N2'}
+    for nm,d_ in (('en',en),('cn',cn)):
+        miss=sorted(want-set(d_)); extra=sorted(set(d_)-jn)
+        if miss or extra: ng.append(f'{nm}.json の番号が ja と違う：不足{miss} 余分{extra}')
+    bad=[p['n'] for p in ja if p.get('err')]
+    if bad: ng.append(f'ja.json に add() の不合格 {bad}')
+    for l in ('en','zh'):
+        c,o=sh(f'python3 {T}scan.py {l}'); 
+        if '合計の違反 0本' not in o: ng.append(f'scan.py {l}: '+o.split('\n')[-1])
+        c,o=sh(f'python3 {T}scan_extra.py {l}')
+        if c: ng.append(f'scan_extra.py {l}: '+o.split('\n')[-1])
+    w=open(W+'ov_words.txt').read().split() if os.path.exists(W+'ov_words.txt') else None
+    if w is None: ng.append('work/ov_words.txt（その日の主題の固有名詞）が無い')
+    else:
+        c,o=sh(f'python3 {T}ov.py '+' '.join(w))
+        if not o.endswith('一致文 0'): ng.append('ov.py: '+o.split('\n')[-1])
+    for f in ('note1.md','note2.md'):
+        c,o=sh(f'python3 {T}note_check.py {W}{f}') if os.path.exists(W+f) else (1,'無い')
+        if c: ng.append(f'note_check {f}: '+o.split('\n')[-1])
+    k=[p.get('kind') for p in ja if str(p['n'])=='1']
+    if k and k[0]=='資本移動':
+        c,o=sh(f'python3 {T}arg.py ja 1 --check')
+        if 'STOP' in o: ng.append('#1 の画像：'+o.split('\n')[-1][:80])
+    if ng: print('\n'.join('NG '+x for x in ng)); print('gate post NG',len(ng)); sys.exit(1)
+    open(W+'gate_post.ok','w').write(fp()); print('gate post OK → gate_post.ok')
+elif sys.argv[1]=='report':
+    R=W+'report.md'
+    if not os.path.exists(R): print('NG work/report.md が無い'); sys.exit(1)
+    rep=open(R,encoding='utf-8').read()
+    c,o=sh(f'python3 {T}ro.py check')
+    rest=[l[4:].split(' ',1) for l in o.split('\n') if l.startswith('[ ] ')]
+    miss=[k for k,t in rest if t.split('（')[0][:8] not in rep and k not in rep]
+    if rest and 'できなかったこと' not in rep: ng.append('残りがあるのに「できなかったこと」が無い')
+    if miss: ng.append('「できなかったこと」に書いていない残り：'+'・'.join(miss))
+    if re.search(r'すべて終わ|全部終わ|全て完了|すべて完了',rep) and rest: ng.append('残りがあるのに「すべて終わった」と書いている（#481）')
+    c,o=sh(f'python3 {T}jcheck.py {R}')
+    if c: ng.append('jcheck：'+o.split('\n')[-1])
+    last=[l for l in rep.strip().split('\n') if l.strip()][-1]
+    if not last.rstrip().endswith('？'): ng.append('最終行が「？」で終わっていない')
+    if ng: print('\n'.join('NG '+x for x in ng)); print('gate report NG',len(ng)); sys.exit(1)
+    print('gate report OK（report.md をそのまま送る）')

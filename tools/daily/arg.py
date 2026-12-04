@@ -1,5 +1,6 @@
 import json,sys,os
 l,n=sys.argv[1],sys.argv[2]
+CHECK='--check' in sys.argv
 # 対策276：note告知は公開確認の記録が無ければ出さない（24 #464・#472）
 if l=='ja' and n in ('N1','N2'):
     f='/home/claude/work/note_pub_'+n+'.txt'
@@ -13,7 +14,14 @@ if n=='1' and _k and _k[0]=='資本移動':   # 平日の資本移動だけ。�
     png='/home/claude/work/site/images/capital/'+u.rsplit('/',1)[-1]
     if not u.startswith('https://') or not os.path.exists(png) or os.system('cd /home/claude/work/site && git ls-files --error-unmatch images/capital/'+u.rsplit('/',1)[-1]+' >/dev/null 2>&1') or os.popen('cd /home/claude/work/site && git rev-list --count @{u}..HEAD 2>/dev/null').read().strip()!='0':
         sys.exit('STOP: #1 は総金融資産の推移グラフ画像つき。python3 tools/graph.py で画像を作り、サイトの commit に入れて push してから。IFTTT は post_new_tweet_with_image（対策279）')
+    if CHECK: print('#1 画像 OK'); sys.exit(0)
     sys.stderr.write('★ #1 は post_new_tweet_with_image／photo_url='+u+'\n')
+# 対策287：③の出口の関所（gate.py post）を通っていなければ、どの番号も出さない
+if not CHECK:
+    import hashlib
+    g='/home/claude/work/gate_post.ok'
+    fpv=hashlib.sha256(b''.join(open('/home/claude/work/'+f,'rb').read() for f in ('ja.json','en.json','cn.json'))).hexdigest()
+    if not os.path.exists(g) or open(g).read().strip()!=fpv: sys.exit('STOP: gate.py post を通っていない、または通った後に ja/en/cn.json が変わった（対策287）')
 if l=='ja': t=[p['text'] for p in json.load(open('/home/claude/work/ja.json')) if str(p['n'])==n][0]
 else: t=json.load(open('/home/claude/work/'+('en.json' if l=='en' else 'cn.json')))[n]
 # 対策259：中国語の「约」の重なりを止める（24 #474）
