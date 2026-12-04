@@ -17,7 +17,7 @@ ITEMS=[
 ('reply','返信案の承認分を送った（無ければ「対象外（返信なし）」）'),
 ('prevcnt','前日の X 本数を from: で数えた（3言語）'),
 ('note_prev','前日の note 2本目をサイトの note 欄へ'),
-('verify','verify.py ja・en・zh の一致'),
+('verify','照合：verify.py（jsonl が無い日は Chrome で各言語の最初・最後と #1 の本文の先頭がファイルと一致）'),
 ('stale_size','stale.py 0件・size.py 0本（7-Z）'),
 ('jcheck','最後の報告を work/report.md に書き jcheck.py 0件（対策260）'),
 ('img1','#1 グラフ画像 URL を img_1.txt に'),
