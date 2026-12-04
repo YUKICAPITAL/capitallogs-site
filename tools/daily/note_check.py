@@ -1,0 +1,14 @@
+# 対策257：note の下書き保存の前の自己判定（26 PRODUCT 0章・52 ■3）
+# usage: python3 tools/note_check.py work/note1.md → 全部 OK でなければ終了コード1
+import re,sys
+t=open(sys.argv[1],encoding='utf-8').read(); body=re.sub(r'^TITLE:.*\n','',t)
+lines=t.strip().split('\n'); mag=t.split('同じマガジンの記事')[-1] if '同じマガジンの記事' in t else ''
+C=[('字数 2,500〜3,000',2500<=len(body)<=3000,len(body)),('見出し 5〜7',5<=len(re.findall(r'^## ',t,re.M))<=7,len(re.findall(r'^## ',t,re.M))),
+   ('この記事で分かること 3行','この記事で分かること' in t and len(re.findall(r'^・',t.split('この記事で分かること')[1].split('##')[0],re.M))==3,''),
+   ('表',bool(re.search(r'^\|.*\|',t,re.M)),''),('太字の一文',len(re.findall(r'\*\*[^*]+\*\*',t))>=1,''),
+   ('タグ6（最終行）',len(re.findall(r'#\S+',lines[-1]))>=6,len(re.findall(r'#\S+',lines[-1]))),
+   ('X への導線','x.com/capitallogs' in t or 'twitter.com/capitallogs' in t or '@capitallogs' in t,''),
+   ('同じマガジンの記事 2本',len(re.findall(r'note\.com/\S+/n/n\w+',mag))>=2,len(re.findall(r'note\.com/\S+/n/n\w+',mag))),
+   ('時系列の書き出し 0',not re.search(r'^(\d+時|朝|その後|それから)',body,re.M),'')]
+for k,ok,v in C: print(('OK ' if ok else 'NG ')+k,v)
+ng=sum(not ok for _,ok,_ in C); print('note_check NG',ng); sys.exit(1 if ng else 0)
