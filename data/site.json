@@ -368,7 +368,7 @@
     }
   ],
   "posts": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "count": 27,
     "items": [
       {
@@ -376,56 +376,62 @@
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.3",
-        "kind": "長文",
-        "kind_en": "Long read",
-        "kind_zh": "长文",
-        "title": "駐車場の賃料が30万円から66万円へ、相場は別の会社の申込みが教えてくれた",
-        "title_en": "My parking lot's rent rises from $1,865 to $4,102. Another company's application showed me the market price",
-        "title_zh": "停车场租金从12,516元人民币（1,865美元）涨到27,535元人民币（4,102美元），市场价是另一家公司的申请告诉我的"
-      },
-      {
-        "url": "https://x.com/capitallogs",
-        "url_en": "https://x.com/YUKICAPITALen",
-        "url_zh": "https://x.com/YUKICAPITALchin",
-        "impressions": null,
-        "time": "12.3",
+        "time": "12.4",
         "kind": "判断枠",
         "kind_en": "Judgment",
         "kind_zh": "判断",
-        "title": "M&Aで売り時と言われても、「売りませんか」の誘いを僕は全部断る",
-        "title_en": "Even when people say it is time to sell through M&A, I turn down every \"would you sell?\" offer",
-        "title_zh": "即使人们说靠并购卖出正当时，“要不要卖”的邀约我全部谢绝"
+        "title": "量子の実用化は2027〜2028年かもしれない、NSAの勧告で前に寄せた見立て",
+        "title_en": "Quantum may become practical in 2027–2028: a view I pulled forward after the NSA's call",
+        "title_zh": "量子或许在2027至2028年实用化，因NSA建议而提前的看法"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.3",
-        "kind": "ニュース",
-        "kind_en": "News",
-        "kind_zh": "新闻",
-        "title": "日銀が1.5%へ利上げの公算、借入ゼロの僕は銀行株の値動きだけを見る",
-        "title_en": "The Bank of Japan looks set to raise rates to 1.5%. With zero debt, I only watch my bank stocks",
-        "title_zh": "日本央行大概率加息至1.5%，零负债的我只看银行股的走势"
-      },
-      {
-        "url": "https://x.com/capitallogs",
-        "url_en": "https://x.com/YUKICAPITALen",
-        "url_zh": "https://x.com/YUKICAPITALchin",
-        "impressions": null,
-        "time": "12.3",
+        "time": "12.4",
         "kind": "日記",
         "kind_en": "Diary",
         "kind_zh": "日记",
-        "title": "実家の犬が久しぶりで喜んだ夜、信濃屋の水炊きと細麺の沖縄そばを家族で食べた",
-        "title_en": "My parents' dog was happy to see us after a while. That night, my family had Shinanoya chicken hot pot and thin Okinawa soba",
-        "title_zh": "老家的狗隔了一阵子见到我们很开心的那晚，家里吃了信浓屋的鸡肉水炊锅和细面冲绳面"
+        "title": "祖母と叔母と、なまこの醤油煮込み",
+        "title_en": "With my grandmother and aunt, sea cucumber braised in soy sauce",
+        "title_zh": "和祖母、姑姑一起，酱油炖海参"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.4",
+        "kind": "長文",
+        "kind_en": "Long read",
+        "kind_zh": "长文",
+        "title": "バフェット氏の死と、上がった米国株を一度手仕舞うかの迷い",
+        "title_en": "Warren Buffett's death, and my doubts about cashing out once on US stocks that have risen",
+        "title_zh": "巴菲特去世，以及要不要把上涨的美股先了结一次的犹豫"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.4",
+        "kind": "ニュース",
+        "kind_en": "News",
+        "kind_zh": "新闻",
+        "title": "IonQ 20.32%高の34.64ドル、Xで知った朝",
+        "title_en": "IonQ up 20.32% to $34.64, a morning I learned about it on X",
+        "title_zh": "IonQ上涨20.32%至34.64美元，在X上得知的早晨"
       }
     ]
   },
   "note": [
+    {
+      "date": "2026-12-04",
+      "title": "テスラとSpaceXの合併、イーロン・マスクに投資する僕が「交換比率」だけを待つ理由",
+      "url": "https://note.com/capitallogs/n/n7b75e57825f1",
+      "image": "https://assets.st-note.com/production/uploads/images/344475851/rectangle_large_type_2_94f00083076fc1bdecfa4e14fee47277.png"
+    },
     {
       "date": "2026-12-03",
       "title": "バフェット氏の成功と失敗を年表で読む。コカ・コーラは38年持ち、繊維会社は「最大の失敗」と呼んだ",
