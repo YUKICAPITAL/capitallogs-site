@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>季度SQ是什么？日经平均的SQ值与当日收盘价偏离多少：用大阪交易所的机制和2015〜2026年的140次结算检验</title>
+<meta name="description" content="2015〜2026年的47次季度SQ中，SQ值与当日收盘价的偏离平均为0.78%。与93次月度SQ的0.74%几乎相同，没有统计上的差异。 不过只看2020年以后，季度SQ为0.90%，月度SQ为0.68%，差距拉大到0.21个百分点。按现…">
+<meta property="og:title" content="季度SQ是什么？日经平均的SQ值与当日收盘价偏离多少：用大阪交易所的机制和2015〜2026年的140次结算检验">
+<meta property="og:description" content="2015〜2026年的47次季度SQ中，SQ值与当日收盘价的偏离平均为0.78%。与93次月度SQ的0.74%几乎相同，没有统计上的差异。 不过只看2020年以后，季度SQ为0.90%，月度SQ为0.68%，差距拉大到0.21个百分点。按现在的日经平均水平，约相当于540点的偏离。">
+<meta property="og:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/major-sq-nikkei-deviation/hero.jpg">
+<meta property="og:url" content="https://yuki-capital.com/zh/articles/major-sq-nikkei-deviation/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@capitallogs">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/major-sq-nikkei-deviation/hero.jpg">
+<meta property="og:type" content="article">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../../images/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../../assets/style.css">
+<style>
+.art{max-width:760px;margin:0 auto;padding:24px 0 48px}
+.art .meta{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--muted)}
+.art h1{font-size:26px;line-height:1.45;margin:12px 0 16px}
+.art .lead{font-size:15px;line-height:1.9;color:var(--ink2);border-left:3px solid var(--accent);padding-left:14px;margin:0 0 20px}
+.art .lead p{margin:0}
+.art .card{padding:24px}
+.art h2{font-size:19px;margin:32px 0 12px;padding-top:4px}
+.art h2:first-child{margin-top:0}
+.art p{font-size:15.5px;line-height:2;margin:0 0 14px}
+.art figure{margin:20px 0;}
+.art figure img{width:100%;border-radius:12px;background:#fff}
+.art figcaption{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.6}
+.art .hero img{border-radius:18px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.art .tbl{overflow-x:auto;margin:12px 0 16px}
+.art table{border-collapse:collapse;font-size:13px;min-width:640px;width:100%}
+.art th,.art td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.art th{background:var(--accent-soft);font-weight:700}
+.art ol.src{font-size:12.5px;line-height:1.8;padding-left:18px;word-break:break-all}
+.art ol.src a{color:var(--accent)}
+.art .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.langsw{display:flex;gap:8px;font-size:12px}.langsw a{padding:4px 10px;border-radius:999px;background:var(--card)}.langsw a.on{background:var(--dark);color:#fff}
+@media(max-width:600px){.art h1{font-size:21px}.art .card{padding:18px}}
+</style>
+
+<!--seo-->
+<link rel="canonical" href="https://yuki-capital.com/zh/articles/major-sq-nikkei-deviation/">
+<link rel="alternate" hreflang="ja" href="https://yuki-capital.com/articles/major-sq-nikkei-deviation/">
+<link rel="alternate" hreflang="en" href="https://yuki-capital.com/en/articles/major-sq-nikkei-deviation/">
+<link rel="alternate" hreflang="zh-Hans" href="https://yuki-capital.com/zh/articles/major-sq-nikkei-deviation/">
+<link rel="alternate" hreflang="x-default" href="https://yuki-capital.com/articles/major-sq-nikkei-deviation/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="YUKI CAPITAL">
+<meta property="article:published_time" content="2026-12-05">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "季度SQ是什么？日经平均的SQ值与当日收盘价偏离多少：用大阪交易所的机制和2015〜2026年的140次结算检验", "description": "12月4日，日经平均早盘一度涨到62,157点，之后一天内波动2,409点，最终下跌1,665点，收于59,944点。下周12月11日是今年最后一次季度SQ。 在日本，常有人说“SQ那一周行情会乱”。但“乱”到什么程度，很少有人用数字说明。 本文的问题是：季度SQ当天的SQ值，与当天日经平均收盘价偏离多少，与其他月份的SQ相比是否更大？本文用2015〜2026年的140次SQ来验证。", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "inLanguage": "zh-Hans", "image": ["https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/major-sq-nikkei-deviation/hero.jpg"], "author": {"@type": "Person", "name": "YUKI CAPITAL", "url": "https://yuki-capital.com/"}, "publisher": {"@type": "Organization", "name": "YUKI CAPITAL", "logo": {"@type": "ImageObject", "url": "https://yuki-capital.com/images/icon.png"}}, "mainEntityOfPage": "https://yuki-capital.com/zh/articles/major-sq-nikkei-deviation/", "keywords": ["市场·股票", "经济", "金融·银行"]}</script>
+<!--/seo-->
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a href="../../../zh/" class="brand"><img class="avatar" src="../../../images/icon.png" alt=""><span>YUKI CAPITAL</span></a>
+<nav class="nav"><a href="../../../zh/articles/" class="primary">文章</a><a href="../../../zh/#capital">今日资本</a><a href="../../../archive/">每日记录</a><a href="../../../zh/#diary">日记</a><a href="../../../zh/about/">简介</a></nav>
+<div class="hdr-actions"><a class="x" href="https://x.com/capitallogs" aria-label="X"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3l-7.3 8.3L21.8 21h-6.6l-4.6-6-5.3 6H2.3l7.8-8.9L2 3h6.7l4.2 5.5L17.5 3zm-1.1 16.2h1.8L7.7 4.7H5.8l10.6 14.5z"/></svg></a><a class="note" href="https://note.com/capitallogs">note</a></div>
+</div></header>
+<main class="wrap"><article class="art">
+<div class="meta"><span class="chip">市场·股票</span><span class="chip">经济</span><span class="chip">金融·银行</span><span class="num">2026年12月5日</span><span class="langsw" style="margin-left:auto"><a href="../../../articles/major-sq-nikkei-deviation/" data-setlang="ja">日本語</a><a href="../../../en/articles/major-sq-nikkei-deviation/" data-setlang="en">EN</a><a href="../../../zh/articles/major-sq-nikkei-deviation/" data-setlang="zh" class="on">中文</a></span></div>
+<h1>季度SQ是什么？日经平均的SQ值与当日收盘价偏离多少：用大阪交易所的机制和2015〜2026年的140次结算检验</h1>
+<div class="lead"><p>12月4日，日经平均早盘一度涨到62,157点，之后一天内波动2,409点，最终下跌1,665点，收于59,944点。下周12月11日是今年最后一次季度SQ。</p><p>在日本，常有人说“SQ那一周行情会乱”。但“乱”到什么程度，很少有人用数字说明。</p><p>本文的问题是：季度SQ当天的SQ值，与当天日经平均收盘价偏离多少，与其他月份的SQ相比是否更大？本文用2015〜2026年的140次SQ来验证。</p></div>
+<div class="tldr"><b>结论</b><ol><li>2015〜2026年的47次季度SQ中，SQ值与当日收盘价的偏离平均为0.78%。与93次月度SQ的0.74%几乎相同，没有统计上的差异。</li><li>不过只看2020年以后，季度SQ为0.90%，月度SQ为0.68%，差距拉大到0.21个百分点。按现在的日经平均水平，约相当于540点的偏离。</li><li>SQ当天出现大幅偏离的时候，往往与整个市场动荡的时期重叠。决定偏离大小的，与其说是SQ本身，不如说是那一周的行情气氛。</li></ol></div>
+<div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 20px;font-size:13.5px">最新判断，每天在 X 更新 → <a href="https://x.com/YUKICAPITALchin">@YUKICAPITALchin</a></div>
+<figure class="hero"><img width="1600" height="1067" src="../../../images/articles/major-sq-nikkei-deviation/hero.jpg" alt="image"><figcaption>照片：Maxim Hopman／Unsplash</figcaption></figure>
+<div class="card">
+<h2>问题与背景</h2><p>先统一用语。“期货”是约定在将来某一天，以现在决定的价格买卖。日经平均期货买卖的是日经平均这个数字本身，没有可以交割的股票。因此在最后一天，按规定的数值结算差价。</p><p>用于结算的数值就是“SQ值”（特别清算数值）。大阪交易所在SQ当天，收集日经平均225只成分股“当天的第一个价格（开盘价）”，计算出SQ值。它与日经平均早上的数值不一定一致，因为早上的数值还会用到尚未成交股票的报价。</p><p>“季度SQ”是3月、6月、9月、12月第二个星期五的SQ，大型期货、迷你期货和期权都在同一天结算。其他月份的第二个星期五是“月度SQ”，只结算迷你期货和期权。</p><p>“期权”是以约定价格买入或卖出的权利的交易。“日经平均VI”是根据期权价格计算出的、反映市场预期未来波动大小的指数，也被称为恐慌指数。</p><p>“套利交易”是利用期货与现货股票之间的价差，买入一方、卖出另一方的交易。期货结算的日子，会出现为了解除这种组合而买卖现货股票的订单。由于结算价按开盘价决定，这些订单容易集中在SQ当天早上的开盘时段。</p><p>SQ当天早上，配合结算的买卖订单集中在开盘时段。因此，价格可能只在早上大幅波动，随后又回到原处。在美国，这一现象自1980年代起就作为“到期日效应”被研究。</p><h2>数据与方法</h2><p>各次的SQ值与当日收盘价，取自日本一家股票信息网站整理的列表。SQ值的原始数据由大阪交易所公布。期间为2015年1月至2026年11月，季度SQ 47次、月度SQ 93次，共140次。缺少收盘价的3次（2017年8月、2022年2月、2023年8月）予以剔除。</p><p>指标是“SQ值与当日收盘价的偏离”，即两者之差除以收盘价，取不分方向的大小（绝对值）。如果早上为结算而集中的订单扭曲了价格，到下午又回来，这个偏离就会变大。</p><p>之所以不与前一天收盘价而与当日收盘价比较，是为了尽量剔除前一晚美股和汇率的变动，只看SQ当天早上的扭曲。即便如此，当天白天出现的新闻影响仍会留下。</p><p>季度与月度平均值的差异，用韦尔奇t检验来确认。这是检验两组平均值之差能否用偶然来解释的方法。</p><p>SQ的机制取自大阪交易所的说明和规则。到期日效应的思路，依据Stoll与Whaley的论文（1987年）以及以日本为对象的Karolyi的论文（1996年）。</p><h2>结果</h2><p>从整个期间看，偏离的平均值季度SQ为0.78%，月度SQ为0.74%，几乎相同。t值为0.48，差异在偶然范围之内。按中位数，季度为0.76%，月度为0.56%，季度略大。</p><p>按期间划分，情况就不同了。2015〜2019年季度为0.63%，月度为0.81%，月度更大。2020〜2026年季度为0.90%，月度为0.68%，正好相反。</p><figure><img width="1500" height="840" src="../../../images/articles/major-sq-nikkei-deviation/chart-mean-zh.png" alt="chart"><figcaption>图1 SQ值与当日收盘价偏离的平均值（%）。季度SQ与月度SQ，按期间（数据：根据大阪交易所公布的SQ值与日经平均收盘价列表，由笔者计算）</figcaption></figure><div class="tbl"><table><tr><th>期间</th><th>季度SQ（次数）</th><th>平均偏离</th><th>月度SQ（次数）</th><th>平均偏离</th></tr><tr><td>2015〜2026年</td><td>47次</td><td>0.78%</td><td>93次</td><td>0.74%</td></tr><tr><td>2015〜2019年</td><td>20次</td><td>0.63%</td><td>39次</td><td>0.81%</td></tr><tr><td>2020〜2026年</td><td>27次</td><td>0.90%</td><td>54次</td><td>0.68%</td></tr></table></div><p>把偏离较大的几次排列出来，会发现它们集中在整个市场动荡的时期。最大的是2016年5月月度SQ的2.64%，其次是2025年4月月度SQ的2.53%，正值美国宣布关税、全球股市暴跌之后。季度SQ最大的是2020年3月的2.17%，那是新冠疫情导致市场混乱的一周。</p><p>只看12月的11次季度SQ，偏离平均为0.75%，与整体平均几乎相同。并没有出现“年底特别大”的情况。</p><p>方向也不固定。47次季度SQ中，收盘价高于SQ值的有25次，大约一半对一半。看不出SQ当天早上会朝固定方向扭曲的规律。</p><h2>敏感性分析</h2><p>确认结论是否取决于“大幅偏离”的线划在哪里。分别统计偏离超过0.5%、1.0%、1.5%的次数占比，按季度与月度、按期间计算。</p><figure><img width="1500" height="840" src="../../../images/articles/major-sq-nikkei-deviation/chart-sens-zh.png" alt="chart"><figcaption>图2 偏离超过一定幅度的次数占比（把线的划法改变为3种）</figcaption></figure><div class="tbl"><table><tr><th>划线方式</th><th>季度 2015〜2026年</th><th>月度 2015〜2026年</th><th>季度 2020〜2026年</th><th>月度 2020〜2026年</th></tr><tr><td>超过0.5%</td><td>66%</td><td>62%</td><td>78%</td><td>56%</td></tr><tr><td>超过1.0%</td><td>32%</td><td>26%</td><td>41%</td><td>24%</td></tr><tr><td>超过1.5%</td><td>13%</td><td>12%</td><td>15%</td><td>7%</td></tr></table></div><p>从整个期间看，无论哪条线，季度与月度的差距都在6个百分点以内。无论线划得低还是高，整个期间都不会得出“只有季度SQ偏离特别大”的结果。不过只看2020年以后，超过1.0%的比例季度为41%、月度为24%，差距扩大到17个百分点。以现在约6万点的日经平均计算，1%约为600点。</p><h2>讨论</h2><p>也有相反的看法。“SQ那一周行情会乱”的感觉，可能不只来自SQ当天早上，也来自那一周期货的回补和移仓。本文只看了SQ值和当日收盘价这两个点，没有测量一周之内的波动幅度，并没有回答问题的全部。</p><p>数据也有局限。数字取自信息网站的列表，并未逐一与大阪交易所的原始数据核对。日经平均的水平在11年里涨了3倍以上，即使用百分比比较偏离，也无法剔除订单量和参与者的变化。</p><p>2020年以后季度SQ偏离变大的原因，本文也没有验证。期货交易增加、夜盘扩大、2025年开始的周三到期期权等都是可能的因素，但无法判断哪个起了作用。</p><p>美国的例子也有参考价值。Stoll与Whaley指出，在股指期货和期权同时到期的日子，收盘前最后1小时的波动变大，并有次日回落的倾向。此后，美国把股指期货的结算从收盘价改为按早上的价格决定。日本SQ值按开盘价决定，也是基于同样的思路：把结算价放在早上，即使出现扭曲，当天还有时间回归。</p><p>大阪交易所自身也针对SQ值大幅偏离的情况采取过措施。2022年10月，日经平均VI期货的SQ值为12.40，而指数开盘为26.23，交易所随后修改了计算规则。结算机制正在为例外的日子一点点完善。</p><p>检验标准是12月11日SQ值与当天收盘价的偏离。如果超过0.9%，就与2020年以后季度SQ的平均水平一致。前一天12月10日日本时间清晨会公布FOMC的结果，因此这次SQ的早上也会叠加对加息结果作出反应的订单。即使出现大幅偏离，也很难区分是SQ造成的还是FOMC造成的。这一点也会在下一次检验时一并写明。</p><h2>结论</h2><p>从2015〜2026年看，季度SQ当天SQ值与收盘价的偏离平均为0.78%，与月度SQ没有差别。2020年以后季度SQ的偏离扩大到0.90%，但大幅偏离的几次都与整个市场动荡的时期重叠。与其说“SQ让行情变乱”，不如说“SQ碰上动荡的日子，偏离就会变大”，这样的解读更贴近数字。</p><h2>我是这样看的</h2><p>我在日本，不会根据下周SQ或FOMC的结果来买卖。我从来没有一次根据结果来买卖过。</p><p>下周我有大约8场共享办公业务的融资面谈，比起行情，我自己的日程更满。即使SQ当天日经平均偏离几百点，我的资产配置也不会改变。</p>
+<h2>参考文献</h2><ol class="src"><li>大阪交易所「常见问题：SQ日的日经平均开盘价与日经225期货的SQ值（特别清算数值）不同吗」（日文） <a href="https://www.jpx.co.jp/faq/index.html" rel="noopener">https://www.jpx.co.jp/faq/index.html</a></li><li>二上季代司（日本证券经济研究所）「第16话 特别清算指数（SQ）的故事」大阪交易所衍生品专栏，2024年11月（日文） <a href="https://money-bu-jpx.com/wp/wp-content/uploads/2024/11/016_column.pdf" rel="noopener">https://money-bu-jpx.com/wp/wp-content/uploads/2024/11/016_column.pdf</a></li><li>大阪交易所「关于日经平均VI期货最终结算数值计算处理的业务规程实施规则部分修订」2022年11月24日（日文） <a href="https://www.jpx.co.jp/rules-participants/rules/revise/co3pgt00000027kj-att/gaiyo.pdf" rel="noopener">https://www.jpx.co.jp/rules-participants/rules/revise/co3pgt00000027kj-att/gaiyo.pdf</a></li><li>Hans R. Stoll, Robert E. Whaley「Program Trading and Expiration-Day Effects」Financial Analysts Journal 43(2)，1987年 <a href="https://doi.org/10.2469/faj.v43.n2.16" rel="noopener">https://doi.org/10.2469/faj.v43.n2.16</a></li><li>G. Andrew Karolyi「Stock Market Volatility around Expiration Days in Japan」Journal of Derivatives 4(2)，1996年 <a href="https://scholar.google.com/scholar?q=Karolyi+1996+Stock+Market+Volatility+around+Expiration+Days+in+Japan" rel="noopener">https://scholar.google.com/scholar?q=Karolyi+1996+Stock+Market+Volatility+around+Expiration+Days+in+Japan</a></li><li>株トレ「日经平均期货SQ值与计算日收盘价（按月）」（大阪交易所公布的SQ值与日经平均收盘价列表，日文） <a href="https://www.kabutore.biz/haito/sq.html?month=12" rel="noopener">https://www.kabutore.biz/haito/sq.html?month=12</a></li><li>日本媒体关于2026年12月4日日经平均走势的报道（报道） <a href="https://www.zaikei.co.jp/" rel="noopener">https://www.zaikei.co.jp/</a></li></ol>
+<p class="muted" style="font-size:12px">图表由YUKI CAPITAL制作。封面照片：Maxim Hopman（Unsplash）。本文为作者本人的记录，不构成投资建议。 <a href="https://unsplash.com/photos/stock-market-candlestick-chart-on-dark-screen-fiXLQXAhCfk" rel="noopener">Unsplash</a></p>
+<div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:16px 0 0;font-size:13.5px">最新判断，每天在 X 更新 → <a href="https://x.com/YUKICAPITALchin">@YUKICAPITALchin</a></div>
+<p>我每天在X上记录数字与判断，在note上写经营实业的体会。</p>
+<div class="cta"><a class="btn-dark" href="https://x.com/YUKICAPITALchin">在X查看每日数字</a><a class="btn-light" href="https://note.com/capitallogs" style="border:1px solid var(--line)">note</a></div>
+</div>
+<!--related--><section class="related"><h2>相关文章</h2><ul><li><a href="../fed-boj-same-month-hikes/">美联储与日本央行同时加息，日元会升值吗？1989年、2006年与2026年9月同期加息后3个月的美元兑日元、标普500与日经平均</a><span class="num">2026-12-01</span></li><li><a href="../boj-rates-tokyo-condo-prices/">日本央行若在12月加息至1.5%，东京公寓价格将如何变动？——用不动产经济研究所和国土交通省的数据检验1990年、2006年与2024年以后的加息</a><span class="num">2026-11-23</span></li><li><a href="../japan-trade-deficit-oct-2026/">出口创历史新高，日本贸易为何仍是逆差？——把日本财务省2026年10月贸易统计拆成数量、汇率和价格</a><span class="num">2026-11-19</span></li></ul></section><!--/related-->
+</article>
+<footer class="site-footer" style="padding-bottom:48px"><span>© 2026 YUKI CAPITAL</span><span><a href="../../../zh/">返回首页</a></span></footer>
+</main>
+<script>document.querySelectorAll('[data-setlang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.getAttribute('data-setlang'))}catch(e){}})});</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "abf23c1820ac43539efd93c2112996da"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

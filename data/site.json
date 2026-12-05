@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T10:20:00+09:00",
+  "updated": "2026-12-05T21:10:00+09:00",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -368,64 +368,76 @@
     }
   ],
   "posts": {
-    "date": "2026-12-04",
-    "count": 27,
+    "date": "2026-12-05",
+    "count": 18,
     "items": [
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.4",
-        "kind": "判断枠",
-        "kind_en": "Judgment",
-        "kind_zh": "判断",
-        "title": "量子の実用化は2027〜2028年かもしれない、NSAの勧告で前に寄せた見立て",
-        "title_en": "Quantum may become practical in 2027–2028: a view I pulled forward after the NSA's call",
-        "title_zh": "量子或许在2027至2028年实用化，因NSA建议而提前的看法"
+        "time": "12.5",
+        "kind": "シリーズ",
+        "kind_en": "Series",
+        "kind_zh": "系列",
+        "title": "三井家と越後屋。350年続く家が教える「続けることの重み」",
+        "title_en": "The Mitsui family and Echigoya: what a 350-year-old house teaches about the weight of continuing",
+        "title_zh": "三井家与越后屋：一个延续350年的家族教会我的“延续的分量”"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.4",
+        "time": "12.5",
         "kind": "日記",
         "kind_en": "Diary",
         "kind_zh": "日记",
-        "title": "祖母と叔母と、なまこの醤油煮込み",
-        "title_en": "With my grandmother and aunt, sea cucumber braised in soy sauce",
-        "title_zh": "和祖母、姑姑一起，酱油炖海参"
+        "title": "音楽が止まって、双子のセリフが聞こえた。発表会とカルボナーラの1日",
+        "title_en": "The music stopped, and I heard my twins' lines: a day of a recital and carbonara",
+        "title_zh": "音乐停下来，我听到了双胞胎的台词：演出和卡邦尼的一天"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.4",
+        "time": "12.5",
         "kind": "長文",
         "kind_en": "Long read",
         "kind_zh": "长文",
-        "title": "バフェット氏の死と、上がった米国株を一度手仕舞うかの迷い",
-        "title_en": "Warren Buffett's death, and my doubts about cashing out once on US stocks that have risen",
-        "title_zh": "巴菲特去世，以及要不要把上涨的美股先了结一次的犹豫"
+        "title": "去年は長男の発表会に間に合わなかった。双子の舞台で見た1年の成長",
+        "title_en": "Last year I missed my elder son's recital: a year of growth on my twins' stage",
+        "title_zh": "去年我没赶上大儿子的演出：在双胞胎舞台上看到的一年成长"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.4",
-        "kind": "ニュース",
-        "kind_en": "News",
-        "kind_zh": "新闻",
-        "title": "IonQ 20.32%高の34.64ドル、Xで知った朝",
-        "title_en": "IonQ up 20.32% to $34.64, a morning I learned about it on X",
-        "title_zh": "IonQ上涨20.32%至34.64美元，在X上得知的早晨"
+        "time": "12.5",
+        "kind": "資本枠",
+        "kind_en": "Capital",
+        "kind_zh": "资本",
+        "title": "今週は売買も入金もゼロ。日経平均6万円割れの週に何もしなかった",
+        "title_en": "Zero trades and zero deposits this week. I did nothing in the week the Nikkei fell below 60,000",
+        "title_zh": "本周买卖为零、入金为零。日经平均跌破6万点的一周，我什么也没做"
       }
     ]
   },
   "note": [
+    {
+      "date": "2026-12-05",
+      "title": "ソフトバンクGが1日で15%高から7%安。OpenAIの「売上目標2割未達」報道を、学生時代にソフトバンク株を売買した僕が動じなかった理由",
+      "url": "https://note.com/capitallogs/n/nb3a623546ecc",
+      "image": "https://assets.st-note.com/production/uploads/images/345178053/rectangle_large_type_2_d54f7e795350827f9dc47850173f306b.png"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "NSAが「耐量子暗号へ今すぐ」と言った日。IonQを3,000株持つ僕が見る、量子とビットコインのこれから",
+      "url": "https://note.com/capitallogs/n/nf777f5c8546c",
+      "image": "https://assets.st-note.com/production/uploads/images/344476873/rectangle_large_type_2_67b1d0b8a0828a0e088ccfcdc4256c09.png"
+    },
     {
       "date": "2026-12-04",
       "title": "テスラとSpaceXの合併、イーロン・マスクに投資する僕が「交換比率」だけを待つ理由",
@@ -710,25 +722,25 @@
     }
   ],
   "diary": {
-    "date": "2026-12-03（木）",
-    "place": "ジム・ホテル",
-    "title": "ジムとサウナのあと、祖母と叔母とホテルで夕食",
-    "text": "ジムで30分走って歩き、スミスマシンでベンチプレスをした。小さなサウナのあと、片鼻呼吸法で整えた。夜は東京に来ている祖母と叔母とホテルで食事をした。祖母は「あったかいご飯がおいしい」と言っていた。",
+    "date": "2026-12-04（金）",
+    "place": "インターナショナルスクール・自宅",
+    "title": "音楽が止まって、双子のセリフが聞こえた。発表会とカルボナーラの1日",
+    "text": "朝8時から9時半まで仕事をして、10時から子どもたちの発表会を見に行った。去年より踊りが上手くなっていた。夜は自家製のパンチェッタでカルボナーラを作り、妻の母も一緒に食べた。",
     "image": "",
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
-    "date_en": "Thu, Dec 3, 2026",
-    "date_zh": "2026.12.3（周四）",
-    "place_en": "Gym, hotel",
-    "place_zh": "健身房、酒店",
-    "title_en": "Gym and sauna, then dinner at a hotel with my grandmother and aunt",
-    "title_zh": "健身和桑拿之后，与祖母和姑姑在酒店吃晚饭",
-    "text_en": "At the gym I ran and walked for 30 minutes and did bench presses on the Smith machine. After a small sauna, I settled myself with alternate-nostril breathing. In the evening I had dinner at a hotel with my grandmother and aunt, who are visiting Tokyo. My grandmother said, \"Warm rice tastes so good.\"",
-    "text_zh": "在健身房跑走交替30分钟，用史密斯机做了卧推。在小桑拿房之后，用单鼻孔呼吸法调整状态。晚上和来东京的祖母、姑姑在酒店吃饭。祖母说：“热乎乎的米饭真好吃。”"
+    "date_en": "Fri, Dec 4, 2026",
+    "date_zh": "2026.12.4（周五）",
+    "place_en": "International school, home",
+    "place_zh": "国际学校、家",
+    "title_en": "The music stopped, and I heard my twins' lines: a day of a recital and carbonara",
+    "title_zh": "音乐停下来，我听到了双胞胎的台词：演出和卡邦尼的一天",
+    "text_en": "I worked from 8 to 9:30 a.m., then went at 10 to see my children's recital. They danced better than last year. At night I made carbonara with homemade pancetta, and my wife's mother ate with us.",
+    "text_zh": "早上8点到9点半工作，10点去看了孩子们的演出。舞跳得比去年好。晚上用自制的意式培根做了卡邦尼，妻子的母亲也一起吃了。"
   },
   "media": {
-    "updated": "2026-12-04 10:11",
+    "updated": "2026-12-05 21:10",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -736,7 +748,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 184,
+        "count": 197,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -744,7 +756,7 @@
         "name": "X English",
         "handle": "@YUKICAPITALen",
         "url": "https://x.com/YUKICAPITALen",
-        "count": 126,
+        "count": 125,
         "name_en": "X English",
         "name_zh": "X 英文"
       },
@@ -752,7 +764,7 @@
         "name": "X 中文",
         "handle": "@YUKICAPITALchin",
         "url": "https://x.com/YUKICAPITALchin",
-        "count": 84,
+        "count": 85,
         "name_en": "X Chinese",
         "name_zh": "X 中文"
       },
@@ -771,29 +783,29 @@
           "name": "X 日本語",
           "name_en": "X Japanese",
           "name_zh": "X 日文",
-          "d7": 28142,
-          "d28": 171814
+          "d7": 46181,
+          "d28": 186184
         },
         {
           "name": "X English",
           "name_en": "X English",
           "name_zh": "X 英文",
-          "d7": 7791,
-          "d28": 32645
+          "d7": 8080,
+          "d28": 33277
         },
         {
           "name": "X 中文",
           "name_en": "X Chinese",
           "name_zh": "X 中文",
-          "d7": 4847,
-          "d28": 28791
+          "d7": 4021,
+          "d28": 27338
         },
         {
           "name": "note",
           "name_en": "note",
           "name_zh": "note",
-          "d7": 1095,
-          "d28": 4830
+          "d7": 1463,
+          "d28": 5136
         },
         {
           "name": "サイト",
@@ -803,8 +815,8 @@
           "d28": 640
         }
       ],
-      "total_d7": 42016,
-      "total_d28": 238720
+      "total_d7": 59886,
+      "total_d28": 252575
     },
     "site": {
       "visits_24h": 6,
@@ -813,7 +825,6 @@
     },
     "daily": {
       "dates": [
-        "2026-11-07",
         "2026-11-08",
         "2026-11-09",
         "2026-11-10",
@@ -840,10 +851,10 @@
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-05"
       ],
       "x_ja": [
-        7522,
         6245,
         9569,
         6522,
@@ -870,10 +881,10 @@
         3796,
         4639,
         5680,
-        112
+        18314,
+        3690
       ],
       "x_en": [
-        1052,
         1033,
         1653,
         1529,
@@ -900,10 +911,10 @@
         1137,
         1196,
         1187,
-        45
+        1398,
+        331
       ],
       "x_zh": [
-        1453,
         1703,
         1583,
         1324,
@@ -930,10 +941,10 @@
         962,
         620,
         721,
-        22
+        22,
+        null
       ],
       "note": [
-        106,
         167,
         173,
         172,
@@ -959,30 +970,42 @@
         119,
         255,
         307,
-        27,
-        null
+        228,
+        320,
+        117
       ]
     },
     "today": {
-      "date": "2026-12-04",
-      "x_ja": 112,
-      "x_en": 45,
-      "x_zh": 22,
-      "note": null,
+      "date": "2026-12-05",
+      "x_ja": 3690,
+      "x_en": 331,
+      "x_zh": null,
+      "note": 117,
       "site_visits_24h": 6,
       "site_pv_24h": 12,
-      "at": "2026-12-04 10:11"
+      "at": "2026-12-05 21:10"
     },
     "intraday": [
       {
-        "at": "2026-12-04 10:11",
-        "x": 179,
+        "at": "2026-12-05 21:10",
+        "x": 4021,
         "site_pv_24h": 12,
         "site_visits_24h": 6
       }
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-05",
+      "label": "12.5（土）",
+      "total": null,
+      "diff_pct": null,
+      "memo": "休場 ｜ 18本×3言語 ｜ 売買なし ｜ note 2本 ｜ 記事 2本",
+      "memo_en": "Market closed ｜ 18 posts x 3 languages ｜ No trades ｜ 2 notes ｜ 2 articles",
+      "memo_zh": "休市 ｜ 18条×3种语言 ｜ 无交易 ｜ note 2篇 ｜ 文章 2篇",
+      "label_en": "Dec 5 Sat",
+      "label_zh": "12.5 周六"
+    },
     {
       "date": "2026-12-04",
       "label": "12.4（金）",
@@ -1535,6 +1558,44 @@
     }
   ],
   "articles": [
+    {
+      "slug": "nvidia-nt-10q-late-filing",
+      "date": "2026-12-05",
+      "image": "images/articles/nvidia-nt-10q-late-filing/hero.jpg",
+      "category": "企業分析",
+      "category_en": "Company analysis",
+      "category_zh": "企业分析",
+      "tags": [
+        "company",
+        "markets",
+        "tech"
+      ],
+      "title": "エヌビディアの10-Q提出遅延（NT 10-Q）とは何か。提出が遅れた会社の株価はその後どうなったか――SEC規則12b-25と2,115社の研究、東証の上場廃止基準で検証",
+      "lead": "12月4日、米エヌビディアは、10月25日に終わった四半期の報告書（Form 10-Q）を期限までに出せないと、米証券取引委員会（SEC）に届け出た。同社が四半期報告書を遅らせるのは2006年以来と報じられている。 株価はこの日、届け出の前から7.81%下げて138.81ドルで引け、届け出の後の時間外でさらに売られた。決算の数字そのものは11月17日にすでに出ている。 本稿の問いは、決算書の提出が遅れたと届け出た会社の株価が、その後どれだけ下がったか、である。米国の規則と研究、日本の制度を並べ、エヌビディアの場合に当てはめて試算する。",
+      "title_en": "What is Nvidia's late 10-Q (NT 10-Q)? What happened to stocks of companies that filed late: SEC Rule 12b-25, a 2,115-firm study and Tokyo Stock Exchange delisting rules",
+      "lead_en": "On December 4, Nvidia told the US Securities and Exchange Commission (SEC) that it could not file on time its quarterly report (Form 10-Q) for the quarter that ended October 25. Reports say it is the company's first late quarterly report since 2006. The stock fell 7.81% that day, before the notice, to close at $138.81, and slid further after hours once the notice was filed. The quarter's numbers themselves had already been released on November 17. The question here: when a company announces that its financial report will be late, how far does its stock fall afterward? I set US rules and research beside Japan's system, and apply them to Nvidia.",
+      "title_zh": "英伟达10-Q延迟提交（NT 10-Q）是什么？延迟提交财报的公司股价后来怎样：用SEC规则12b-25、2,115家公司的研究和东京证券交易所退市标准检验",
+      "lead_zh": "12月4日，美国英伟达向美国证券交易委员会（SEC）提交通知，表示无法按期提交截至10月25日季度的季度报告（Form 10-Q）。据报道，这是该公司自2006年以来首次延迟提交季度报告。 当天股价在通知之前就已下跌7.81%，收于138.81美元，提交通知后在盘后交易中继续走低。该季度的业绩数字本身已于11月17日公布。 本文的问题是：宣布财报将延迟提交的公司，股价之后会跌多少？本文把美国的规则与研究、日本的制度放在一起，并套用到英伟达身上进行测算。"
+    },
+    {
+      "slug": "major-sq-nikkei-deviation",
+      "date": "2026-12-05",
+      "image": "images/articles/major-sq-nikkei-deviation/hero.jpg",
+      "category": "相場・株",
+      "category_en": "Markets",
+      "category_zh": "市场·股票",
+      "tags": [
+        "markets",
+        "economy",
+        "finance"
+      ],
+      "title": "メジャーSQとは何か。日経平均のSQ値は当日の終値からどれだけずれるのか――大阪取引所の仕組みと2015〜2026年の140回で検証",
+      "lead": "12月4日の日経平均は、朝に62,157円まで上げた後、1日で2,409円動き、1,665円安の59,944円で引けた。来週の12月11日は、今年最後のメジャーSQである。 「SQの週は荒れる」とよく言われる。けれども、その「荒れ」がどれだけの大きさなのかは、数字で示されることが少ない。 本稿の問いは、メジャーSQの日のSQ値は、その日の日経平均の終値からどれだけずれ、ほかの月のSQと比べて大きいのか、である。2015〜2026年の140回のSQで確かめる。",
+      "title_en": "What is a major SQ? How far does the Nikkei 225's SQ value stray from the same-day close: Osaka Exchange's rules and 140 settlements from 2015 to 2026",
+      "lead_en": "On December 4, the Nikkei 225 rose to 62,157 in the morning, then moved 2,409 points in a single day and closed down 1,665 at 59,944. Next Friday, December 11, is the year's last major SQ. \"SQ weeks are rough,\" people often say in Japan. But how rough that is is rarely shown in numbers. The question here: how far does the SQ value on a major SQ day stray from that day's Nikkei close, and is the gap larger than on other months' SQ days? I check 140 SQ settlements from 2015 to 2026.",
+      "title_zh": "季度SQ是什么？日经平均的SQ值与当日收盘价偏离多少：用大阪交易所的机制和2015〜2026年的140次结算检验",
+      "lead_zh": "12月4日，日经平均早盘一度涨到62,157点，之后一天内波动2,409点，最终下跌1,665点，收于59,944点。下周12月11日是今年最后一次季度SQ。 在日本，常有人说“SQ那一周行情会乱”。但“乱”到什么程度，很少有人用数字说明。 本文的问题是：季度SQ当天的SQ值，与当天日经平均收盘价偏离多少，与其他月份的SQ相比是否更大？本文用2015〜2026年的140次SQ来验证。"
+    },
     {
       "slug": "what-is-post-quantum-cryptography",
       "date": "2026-12-04",
