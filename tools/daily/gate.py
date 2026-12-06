@@ -27,6 +27,10 @@ if sys.argv[1]=='post':
     for f in ('note1.md','note2.md'):
         c,o=sh(f'python3 {T}note_check.py {W}{f}') if os.path.exists(W+f) else (1,'無い')
         if c: ng.append(f'note_check {f}: '+o.split('\n')[-1])
+    # 12/6 対策297：朝の確認（pre・prevcnt・reply）が済んでいなければ投稿に進めない
+    ro=json.load(open(W+'ro.json')) if os.path.exists(W+'ro.json') else {}
+    miss=[k for k in ('pre','prevcnt','reply') if not ro.get(k)]
+    if miss: ng.append('朝の確認が済んでいない：'+'・'.join(miss)+'（便1の直後に Chrome で｜対策297）')
     # 対策295：設計表の関所（design_check.py が通っていなければ投稿に進めない）
     if not os.path.exists(W+'design.ok') or not os.path.exists(W+'design.md') or open(W+'design.ok').read()!=hashlib.sha256(open(W+'design.md',encoding='utf-8').read().encode()).hexdigest():
         ng.append('設計表の関所：design_check.py が通っていない（05 POST の形で work/design.md｜対策295）')

@@ -107,6 +107,10 @@ def add(n,kind,title,paras,close,url=None,tags=None,take=None,mine=None,allow=()
     err+=check_src(paras,srcs)
     weak=[i+1 for i,sr in enumerate(srcs) if sr is not None and not re.match(SRC_OK,sr)]
     if len(weak)>1: err.append(f'本人発言以外の段落{len(weak)}(P{weak})')
+    # 12/6：シリーズであることを見せない（予告・前後の回への言及｜05 POST【5】・04 NEWS 3章）
+    if k=='シリーズ':
+        sr=re.findall(r'明日(?:から|は|以降)|次回|前回|続き|シリーズ|連載|第[0-9０-９一二三四五六]+回|[0-9０-９一二三四五六]+回目|順に追|[0-9０-９一二三四五六]つの年号|(?:歴史|行方|年表)を追(?:って|う)|この(?:発明|会社)は、?やがて',text)
+        if sr: err.append('シリーズの予告・回の言及:'+'・'.join(sorted(set(map(str,sr)))))
     x=xlen(text)
     if x>3600: err.append('X換算')
     POSTS.append(dict(n=n,kind=kind,text=text,count=count,x=x,close=close,rev=rev,take=take,err=err,long=len(long),me=me))

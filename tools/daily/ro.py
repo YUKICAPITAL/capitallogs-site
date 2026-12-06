@@ -1,6 +1,6 @@
 # 対策280：工程表は項目ごとに証拠を書いて1つずつ済にする。一括で済にしない（24 #481〜#483）
 # usage: ro.py init | ro.py done KEY "証拠（URL・件数・時刻など8字以上）" | ro.py check
-import json,sys,os,datetime
+import json,sys,os,datetime,re
 TODAY=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
 F='/home/claude/work/ro.json'
 ITEMS=[
@@ -38,6 +38,9 @@ elif c=='done':
     if k not in dict(ITEMS): sys.exit('STOP: 無い項目 '+k)
     if len(ev)<8: sys.exit('STOP: 証拠が短い（URL・件数・時刻を書く）')
     if k=='img1' and not ev.startswith('対象外（') and not os.path.exists('/home/claude/work/img_1.txt'): sys.exit('STOP: img_1.txt が無い。graph.py を先に（土日祝・お休みの日は「対象外（土日祝の資本枠）」）')
+    # 12/6 対策297：朝の確認は中身の証拠が無いと済にできない
+    if k=='reply' and not re.search(r'to:|status/',ev): sys.exit('STOP: reply は to: 検索の結果（件数・時刻）か送った返信の status URL を書く')
+    if k=='pre' and not re.search(r'マガジン|magazine',ev): sys.exit('STOP: pre は マガジン・Cloudflare・X の確認結果を書く')
     if k=='x':
         r='/home/claude/work/runs_all.txt'; nr=sum(1 for l in open(r) if l.strip()) if os.path.exists(r) else 0
         if str(nr) not in ev: sys.exit(f'STOP: runs_all.txt は {nr} 行。証拠にその数を書く')
