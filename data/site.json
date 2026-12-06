@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T21:10:00+09:00",
+  "updated": "2026-12-06T19:41:00+09:00",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -368,7 +368,7 @@
     }
   ],
   "posts": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "count": 18,
     "items": [
       {
@@ -376,52 +376,234 @@
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.5",
-        "kind": "シリーズ",
-        "kind_en": "Series",
-        "kind_zh": "系列",
-        "title": "三井家と越後屋。350年続く家が教える「続けることの重み」",
-        "title_en": "The Mitsui family and Echigoya: what a 350-year-old house teaches about the weight of continuing",
-        "title_zh": "三井家与越后屋：一个延续350年的家族教会我的“延续的分量”"
-      },
-      {
-        "url": "https://x.com/capitallogs",
-        "url_en": "https://x.com/YUKICAPITALen",
-        "url_zh": "https://x.com/YUKICAPITALchin",
-        "impressions": null,
-        "time": "12.5",
-        "kind": "日記",
-        "kind_en": "Diary",
-        "kind_zh": "日记",
-        "title": "音楽が止まって、双子のセリフが聞こえた。発表会とカルボナーラの1日",
-        "title_en": "The music stopped, and I heard my twins' lines: a day of a recital and carbonara",
-        "title_zh": "音乐停下来，我听到了双胞胎的台词：演出和卡邦尼的一天"
-      },
-      {
-        "url": "https://x.com/capitallogs",
-        "url_en": "https://x.com/YUKICAPITALen",
-        "url_zh": "https://x.com/YUKICAPITALchin",
-        "impressions": null,
-        "time": "12.5",
-        "kind": "長文",
-        "kind_en": "Long read",
-        "kind_zh": "长文",
-        "title": "去年は長男の発表会に間に合わなかった。双子の舞台で見た1年の成長",
-        "title_en": "Last year I missed my elder son's recital: a year of growth on my twins' stage",
-        "title_zh": "去年我没赶上大儿子的演出：在双胞胎舞台上看到的一年成长"
-      },
-      {
-        "url": "https://x.com/capitallogs",
-        "url_en": "https://x.com/YUKICAPITALen",
-        "url_zh": "https://x.com/YUKICAPITALchin",
-        "impressions": null,
-        "time": "12.5",
+        "time": "12.6",
         "kind": "資本枠",
         "kind_en": "Capital",
         "kind_zh": "资本",
-        "title": "今週は売買も入金もゼロ。日経平均6万円割れの週に何もしなかった",
-        "title_en": "Zero trades and zero deposits this week. I did nothing in the week the Nikkei fell below 60,000",
-        "title_zh": "本周买卖为零、入金为零。日经平均跌破6万点的一周，我什么也没做"
+        "title": "資本移動なしの1週間｜12月第1週の記録",
+        "title_en": "No capital moved this week｜Record for the first week of December",
+        "title_zh": "一周没有资本移动｜12月第一周的记录"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "シリーズ",
+        "kind_en": "Series",
+        "kind_zh": "系列",
+        "title": "1987年、東芝がNAND型フラッシュメモリを発表した",
+        "title_en": "1987: Toshiba unveils NAND flash memory",
+        "title_zh": "1987年，东芝发布NAND型闪存"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "シリーズ",
+        "kind_en": "Series",
+        "kind_zh": "系列",
+        "title": "東芝メモリ、約2兆円で売られた2018年",
+        "title_en": "Toshiba Memory, sold for about $12.43 billion in 2018",
+        "title_zh": "2018年，以约833.67亿元人民币出售的东芝存储"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "シリーズ",
+        "kind_en": "Series",
+        "kind_zh": "系列",
+        "title": "キオクシア、2020年の上場中止から2024年12月の上場へ",
+        "title_en": "Kioxia: from a canceled IPO in 2020 to listing in December 2024",
+        "title_zh": "铠侠：从2020年中止上市到2024年12月上市"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "シリーズ",
+        "kind_en": "Series",
+        "kind_zh": "系列",
+        "title": "キオクシア、時価総額44兆円の後に8,000億円の自社株買い",
+        "title_en": "Kioxia: a $4.97 billion buyback after a $273.46 billion market value",
+        "title_zh": "铠侠：市值约1.83万亿元人民币之后，约333.47亿元人民币的回购"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "シリーズ",
+        "kind_en": "Series",
+        "kind_zh": "系列",
+        "title": "キオクシア、2.2兆円・25%の自社株買いと米国上場の準備",
+        "title_en": "Kioxia: a $13.67 billion, 25% buyback and preparations for a US listing",
+        "title_zh": "铠侠：约917.04亿元人民币、25%的回购与赴美上市的准备"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "シリーズ",
+        "kind_en": "Series",
+        "kind_zh": "系列",
+        "title": "持ち主が替わり続けたキオクシアと、株100%を子供に渡す僕",
+        "title_en": "Kioxia, whose owners kept changing, and me, handing 100% of my shares to my children",
+        "title_zh": "主人不断更替的铠侠，和把股份100%交给孩子的我"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "長文",
+        "kind_en": "Essay",
+        "kind_zh": "长文",
+        "title": "中学生の頃から通う美容室で聞いた、従業員2人の店の悩み",
+        "title_en": "Problems at a two-staff salon I have gone to since junior high school",
+        "title_zh": "从初中起就去的美发店：两名员工的店的烦恼"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "長文",
+        "kind_en": "Essay",
+        "kind_zh": "长文",
+        "title": "六本木ヒルズクラブ、若い頃と子連れの今で違った対応",
+        "title_en": "Roppongi Hills Club: different service when I was young and now with kids",
+        "title_zh": "六本木Hills Club：年轻时和带孩子的现在，不同的对待"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "長文",
+        "kind_en": "Essay",
+        "kind_zh": "长文",
+        "title": "美容室で聞いた「AIに勝てるのは量子だけなんじゃないか」",
+        "title_en": "At the salon: \"Maybe only quantum can beat AI\"",
+        "title_zh": "在美发店听到：“能战胜AI的，也许只有量子”"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "長文",
+        "kind_en": "Essay",
+        "kind_zh": "长文",
+        "title": "六本木ヒルズのクリスマスマーケット、飾りより屋台が広がっていた",
+        "title_en": "Roppongi Hills Christmas market: food stalls spread wider than ornaments",
+        "title_zh": "六本木Hills的圣诞市集：小吃摊比装饰品更多了"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "週間の振り返り",
+        "kind_en": "Weekly review",
+        "kind_zh": "每周回顾",
+        "title": "空き個室に申込み、駐車場は値上げ｜今週の資本",
+        "title_en": "A vacant room gets an application, parking rent goes up｜This week's capital",
+        "title_zh": "空置房间来了申请，停车场涨价了｜本周的资本"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "週間の振り返り",
+        "kind_en": "Weekly review",
+        "kind_zh": "每周回顾",
+        "title": "テスラとスペースXの合併報道、交換比率を考えた1週間",
+        "title_en": "The Tesla–SpaceX merger report: a week of thinking about the exchange ratio",
+        "title_zh": "特斯拉与SpaceX的合并报道：思考换股比例的一周"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "市場の1本",
+        "kind_en": "Market pick",
+        "kind_zh": "市场一篇",
+        "title": "ビットコイン、1週間で6万1,428ドルから4万1,399ドルへ",
+        "title_en": "Bitcoin: from $61,428 to $41,399 in a week",
+        "title_zh": "比特币：一周从61,428美元跌到41,399美元"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "来週の予定",
+        "kind_en": "Next week",
+        "kind_zh": "下周日程",
+        "title": "FOMC・米CPI・メジャーSQ、12/7〜12/11の予定",
+        "title_en": "FOMC, US CPI and the major SQ: the schedule for Dec 7–11",
+        "title_zh": "FOMC、美国CPI、日经大型SQ：12月7日至11日的日程"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "トレンド",
+        "kind_en": "Trend",
+        "kind_zh": "热点",
+        "title": "アンソロピック、AI株が売られた12/4に4.10%高",
+        "title_en": "Anthropic rose 4.10% on Dec 4, the day AI stocks were sold",
+        "title_zh": "Anthropic在AI股被抛售的12月4日上涨4.10%"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "トレンド",
+        "kind_en": "Trend",
+        "kind_zh": "热点",
+        "title": "FOMC、雇用6,000人減でも0.25%の利上げをほぼ織り込み",
+        "title_en": "FOMC: a 0.25% hike nearly priced in despite 6,000 fewer jobs",
+        "title_zh": "FOMC：就业减少6,000人，0.25%的加息仍几乎被计入"
+      },
+      {
+        "url": "https://x.com/capitallogs",
+        "url_en": "https://x.com/YUKICAPITALen",
+        "url_zh": "https://x.com/YUKICAPITALchin",
+        "impressions": null,
+        "time": "12.6",
+        "kind": "日記",
+        "kind_en": "Diary",
+        "kind_zh": "日记",
+        "title": "美容室、麻布十番の公園、六本木ヒルズクラブの土曜日",
+        "title_en": "Hair salon, a park in Azabu-Juban and Roppongi Hills Club: my Saturday",
+        "title_zh": "美发店、麻布十番的公园、六本木Hills Club的周六"
       }
     ]
   },
@@ -431,6 +613,12 @@
       "title": "ソフトバンクGが1日で15%高から7%安。OpenAIの「売上目標2割未達」報道を、学生時代にソフトバンク株を売買した僕が動じなかった理由",
       "url": "https://note.com/capitallogs/n/nb3a623546ecc",
       "image": "https://assets.st-note.com/production/uploads/images/345178053/rectangle_large_type_2_d54f7e795350827f9dc47850173f306b.png"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "TBSが保有株の売却益335億円で増配と自社株買い。法人で「付き合いの株」を一度も持ったことがない僕が、株主還元より事業を見る理由",
+      "url": "https://note.com/capitallogs/n/n68b6442d72a5",
+      "image": "https://assets.st-note.com/production/uploads/images/345178909/rectangle_large_type_2_3af5175690c206d85f23bb35e81310a3.png"
     },
     {
       "date": "2026-12-04",
@@ -722,25 +910,25 @@
     }
   ],
   "diary": {
-    "date": "2026-12-04（金）",
-    "place": "インターナショナルスクール・自宅",
-    "title": "音楽が止まって、双子のセリフが聞こえた。発表会とカルボナーラの1日",
-    "text": "朝8時から9時半まで仕事をして、10時から子どもたちの発表会を見に行った。去年より踊りが上手くなっていた。夜は自家製のパンチェッタでカルボナーラを作り、妻の母も一緒に食べた。",
+    "date": "2026-12-05（土）",
+    "place": "美容室・麻布十番の公園・六本木ヒルズ",
+    "title": "トミカを貸せた双子と、相手で変えないサービス。美容室と公園とヒルズクラブの土曜日",
+    "text": "中学生の頃から通う美容室で、経営の悩みと量子の話をした。麻布十番の公園で90分遊び、子どもたちは同い年の男の子にトミカを貸してあげた。昼は父と六本木ヒルズクラブで景色を見ながら食べた。",
     "image": "",
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
-    "date_en": "Fri, Dec 4, 2026",
-    "date_zh": "2026.12.4（周五）",
-    "place_en": "International school, home",
-    "place_zh": "国际学校、家",
-    "title_en": "The music stopped, and I heard my twins' lines: a day of a recital and carbonara",
-    "title_zh": "音乐停下来，我听到了双胞胎的台词：演出和卡邦尼的一天",
-    "text_en": "I worked from 8 to 9:30 a.m., then went at 10 to see my children's recital. They danced better than last year. At night I made carbonara with homemade pancetta, and my wife's mother ate with us.",
-    "text_zh": "早上8点到9点半工作，10点去看了孩子们的演出。舞跳得比去年好。晚上用自制的意式培根做了卡邦尼，妻子的母亲也一起吃了。"
+    "date_en": "Sat, Dec 5, 2026",
+    "date_zh": "2026.12.5（周六）",
+    "place_en": "Hair salon, a park in Azabu-Juban, Roppongi Hills",
+    "place_zh": "美发店、麻布十番的公园、六本木Hills",
+    "title_en": "Twins who lent their Tomica, and service that does not change with the customer: a Saturday of a salon, a park and the Hills Club",
+    "title_zh": "把Tomica借给朋友的双胞胎，和不因人而变的服务：美发店、公园和Hills Club的周六",
+    "text_en": "At the hair salon I have gone to since junior high school, we talked about management worries and quantum. We played for 90 minutes in a park in Azabu-Juban, and my kids lent their Tomica cars to a boy their age. For lunch, I ate with my father at Roppongi Hills Club, looking at the view.",
+    "text_zh": "在从初中起一直去的美发店，聊了经营的烦恼和量子。在麻布十番的公园玩了90分钟，孩子们把Tomica小汽车借给了同龄的男孩。中午和父亲在六本木Hills Club边看风景边吃饭。"
   },
   "media": {
-    "updated": "2026-12-05 21:10",
+    "updated": "2026-12-06 19:41",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -748,7 +936,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 197,
+        "count": 194,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -983,11 +1171,11 @@
       "note": 117,
       "site_visits_24h": 6,
       "site_pv_24h": 12,
-      "at": "2026-12-05 21:10"
+      "at": "2026-12-06 19:41"
     },
     "intraday": [
       {
-        "at": "2026-12-05 21:10",
+        "at": "2026-12-06 19:41",
         "x": 4021,
         "site_pv_24h": 12,
         "site_visits_24h": 6
@@ -995,6 +1183,17 @@
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-06",
+      "label": "12.6（日）",
+      "total": null,
+      "diff_pct": null,
+      "memo": "休場 ｜ 18本×3言語 ｜ 売買なし ｜ note 2本 ｜ 記事 2本",
+      "memo_en": "Market closed ｜ 18 posts x 3 languages ｜ No trades ｜ 2 notes ｜ 2 articles",
+      "memo_zh": "休市 ｜ 18条×3种语言 ｜ 无交易 ｜ note 2篇 ｜ 文章 2篇",
+      "label_en": "Dec 6 Sun",
+      "label_zh": "12.6 周日"
+    },
     {
       "date": "2026-12-05",
       "label": "12.5（土）",
@@ -1558,6 +1757,42 @@
     }
   ],
   "articles": [
+    {
+      "slug": "japan-gdp-second-estimate-revision",
+      "date": "2026-12-06",
+      "image": "images/articles/japan-gdp-second-estimate-revision/hero.jpg",
+      "category": "経済",
+      "category_en": "Economy",
+      "category_zh": "经济",
+      "tags": [
+        "economy",
+        "markets"
+      ],
+      "title": "GDP改定値（2次速報）とは何か。1次速報の数字はどれだけ書き直されるのか――2026年7〜9月期の年率▲0.1%は12月8日にプラスへ変わるか、法人企業統計と民間3社の予測で検証",
+      "lead": "11月16日、内閣府は2026年7〜9月期の実質GDPを、前期比▲0.02%、年率▲0.1%と発表した。4四半期ぶりのマイナス成長と報じられた。 12月8日には、同じ期の「2次速報」が出る。1次速報の後に公表された統計を加えて、数字を書き直す発表である。 本稿の問いは、1次速報の数字が2次速報でどれだけ動くのか、そして今回の▲0.1%は符号まで変わりうるのか、である。過去の改定の例と、12月1日の法人企業統計、民間3社の予測で確かめる。",
+      "title_en": "What is Japan's second GDP estimate? How much do first-estimate numbers get rewritten? Will the July–September 2026 annualized −0.1% turn positive on December 8? Checking with corporate statistics and three private forecasts",
+      "lead_en": "On November 16, Japan's Cabinet Office reported real GDP for July–September 2026 at −0.02% quarter on quarter, or −0.1% annualized. It was reported as the first contraction in four quarters. On December 8, the second estimate for the same quarter comes out. It rewrites the numbers using statistics released after the first estimate. This article asks how much the first-estimate number moves in the second estimate, and whether this −0.1% could even change sign. It checks past revisions, the corporate statistics released on December 1 and forecasts from three private research firms.",
+      "title_zh": "日本GDP修正值（第二次速报）是什么？第一次速报的数字会被改写多少？2026年7至9月按年率计算的−0.1%会在12月8日转为正值吗？用法人企业统计和三家民间机构的预测检验",
+      "lead_zh": "11月16日，日本内阁府公布2026年7至9月的实际GDP环比−0.02%，按年率计算为−0.1%。报道称这是四个季度以来首次负增长。 12月8日，同一季度的“第二次速报”将公布。这是在第一次速报之后，加入新公布的统计、重新改写数字的发布。 本文的问题是：第一次速报的数字在第二次速报中会变动多少，这次的−0.1%是否连正负号都可能改变。本文用过去的修正案例、12月1日的法人企业统计以及三家民间机构的预测来检验。"
+    },
+    {
+      "slug": "sharp-kameyama-renesas-factory-conversion",
+      "date": "2026-12-06",
+      "image": "images/articles/sharp-kameyama-renesas-factory-conversion/hero.jpg",
+      "category": "企業分析",
+      "category_en": "Company analysis",
+      "category_zh": "企业分析",
+      "tags": [
+        "company",
+        "tech"
+      ],
+      "title": "ルネサスがシャープ亀山第2工場を買う方針。液晶の工場は半導体の工場に変われるのか――堺・三重・亀山、シャープが手放した工場の行き先と値段を検証",
+      "lead": "12月4日、半導体大手のルネサスエレクトロニクスが、シャープの亀山工場（三重県亀山市）の第2工場を買収する方針であることが分かったと、共同通信が報じた。AI関連の半導体の生産拠点にするとみられる。 亀山第2工場は、スマホやパソコン向けの液晶パネルを作っていた。当初は親会社の鴻海精密工業に売る予定だったが頓挫し、10月末に操業を止めていたという。 本稿の問いは、液晶の工場は半導体の工場に変われるのか、そしてシャープがこの2年で手放した工場は、誰にいくらで渡り、何に使われているのか、である。各社の発表と報道で確かめる。",
+      "title_en": "Renesas plans to buy Sharp's Kameyama No. 2 plant. Can an LCD factory become a chip factory? Where Sharp's factories in Sakai, Mie and Kameyama went, and for how much",
+      "lead_en": "On December 4, Kyodo News reported that chipmaker Renesas Electronics plans to buy the No. 2 plant of Sharp's Kameyama factory in Mie Prefecture, Japan. It is expected to become a production base for AI-related chips. The Kameyama No. 2 plant made LCD panels for smartphones and PCs. It was initially to be sold to parent company Hon Hai Precision Industry (Foxconn), but that fell through, and it stopped operating at the end of October. This article asks whether an LCD factory can become a chip factory, and who received the factories Sharp let go of over the past two years, for how much, and for what use. It checks company announcements and reports.",
+      "title_zh": "瑞萨计划收购夏普龟山第二工厂。液晶工厂能变成半导体工厂吗？检验夏普在堺、三重、龟山出售的工厂去向与价格",
+      "lead_zh": "12月4日，共同社报道，半导体大厂瑞萨电子计划收购夏普龟山工厂（日本三重县龟山市）的第二工厂。预计将成为AI相关半导体的生产基地。 龟山第二工厂曾生产智能手机和电脑用的液晶面板。原计划出售给母公司鸿海精密工业，但未能实现，据说已在10月底停产。 本文的问题是：液晶工厂能否变成半导体工厂？夏普这两年出售的工厂，以多少钱交给了谁，又被用在了哪里？本文用各公司的公告和报道来检验。"
+    },
     {
       "slug": "nvidia-nt-10q-late-filing",
       "date": "2026-12-05",
