@@ -5,6 +5,8 @@ TODAY=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9))
 F='/home/claude/work/ro.json'
 ITEMS=[
 ('pre','朝の前提の確認（note のマガジン3つが実在・Cloudflare にログイン済み・X の安全確認なし｜便1の直後に Chrome で。欠けは便1の直後に本人へ1行｜対策289）'),
+('design','設計表 design_check.py OK（05 POST の14列・表2枚・8点申告｜対策295）を承認①の前に'),
+('q_ok','便2・便3を送る前に qcheck.py OK（コードブロック0・トレンド候補6要素｜対策293・294）'),
 ('note1','note 1本目 下書き保存・見出し画像・予約'),
 ('note2','note 2本目 下書き保存・見出し画像・20:00予約'),
 ('mag1','note 1本目を該当マガジンに追加（26 PRODUCT 0章(c)）'),

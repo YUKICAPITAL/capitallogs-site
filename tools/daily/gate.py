@@ -27,6 +27,9 @@ if sys.argv[1]=='post':
     for f in ('note1.md','note2.md'):
         c,o=sh(f'python3 {T}note_check.py {W}{f}') if os.path.exists(W+f) else (1,'無い')
         if c: ng.append(f'note_check {f}: '+o.split('\n')[-1])
+    # 対策295：設計表の関所（design_check.py が通っていなければ投稿に進めない）
+    if not os.path.exists(W+'design.ok') or not os.path.exists(W+'design.md') or open(W+'design.ok').read()!=hashlib.sha256(open(W+'design.md',encoding='utf-8').read().encode()).hexdigest():
+        ng.append('設計表の関所：design_check.py が通っていない（05 POST の形で work/design.md｜対策295）')
     k=[p.get('kind') for p in ja if str(p['n'])=='1']
     if k and k[0]=='資本移動':
         c,o=sh(f'python3 {T}arg.py ja 1 --check')

@@ -11,6 +11,20 @@ SETTLED={
 }
 t=open(sys.argv[1],encoding='utf-8').read()
 hit=[(k,m.group(0)) for k,p in SETTLED.items() for m in [re.search(p,t)] if m]
-for k,w in hit: print('NG 記録済みの方針:',k,'←',w)
-if hit: sys.exit('STOP: 問い直しを外してから送る（対策274）')
+# 対策293：便の質問・候補はコードブロックに入れない（24 #499）
+if '```' in t: hit.append(('コードブロック（普通の文で送る｜対策293）','```'))
+# 対策294：トレンド候補は1本ごとに 見出し・概要・A・B・C・D の6要素（24 #501）
+sec=None; blocks=[]
+for line in t.split('\n'):
+    s_=line.strip()
+    if s_.startswith(('■','【','##')): sec='trend' if 'トレンド' in s_ else None; continue
+    if sec=='trend' and re.match(r'^[①-⑳]',s_): blocks.append([s_]); continue
+    if sec=='trend' and blocks: blocks[-1].append(s_)
+for b in blocks:
+    body='\n'.join(b[1:])
+    lack=[k for k,p in (('概要',r'^概要'),('A',r'^A[：:）)]'),('B',r'^B[：:）)]'),('C',r'^C[：:）)]'),('D',r'^D[：:）)]')) if not re.search(p,body,re.M)]
+    if lack: hit.append(('トレンド候補の要素不足（対策294）',b[0][:20]+' に '+'・'.join(lack)+' が無い'))
+if 'トレンド' in t and not blocks: hit.append(('トレンド候補（対策294）','「■トレンド」の節に ①〜 の候補が無い'))
+for k,w in hit: print('NG',k,'←',w)
+if hit: sys.exit('STOP: 直してから送る（対策274・293・294）')
 print('qcheck OK 0件')

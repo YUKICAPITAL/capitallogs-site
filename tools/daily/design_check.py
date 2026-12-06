@@ -1,0 +1,41 @@
+# 対策295：設計表は 05 POST「■ 設計表」の形（14列・表A／表B・8点申告）。通れば work/design.ok。gate.py post は design.ok が無い・design.md と指紋が違うと止まる（24 #502）
+# usage: python3 tools/design_check.py <本数>   （work/design.md に表A・表B を書いてから。送るのはこの出力の8点申告を1行目に置いた design.md）
+import sys,re,hashlib
+W='/home/claude/work/'; N=int(sys.argv[1])
+A=['#','種別','仮タイトル','主張（1行）','フック','狙う読後感','発見']
+B=['#','賢い読者の持ち帰り','学び','出典','本日ここだけで使うキーフレーズ','属性','消費素材','積むブランド資産']
+t=open(W+'design.md',encoding='utf-8').read(); ng=[]
+if '```' in t: ng.append('コードブロックに入れている（マークダウンの表で出す）')
+tables=[];cur=[]
+for l in t.split('\n'):
+    if l.strip().startswith('|'): cur.append([c.strip() for c in l.strip().strip('|').split('|')])
+    elif cur: tables.append(cur); cur=[]
+if cur: tables.append(cur)
+if len(tables)!=2: ng.append(f'表の枚数 {len(tables)}（2枚）')
+def hd(h,want,nm):
+    hh=[re.sub(r'（.*?）|\(.*?\)','',x).strip() for x in h]; ww=[re.sub(r'（.*?）|\(.*?\)','',x).strip() for x in want]
+    AL={'狙う読後感':'読後感','本日ここだけで使うキーフレーズ':'キーフレーズ','積むブランド資産':'ブランド','賢い読者の持ち帰り':'持ち帰り'}
+    ok=len(hh)==len(ww) and all(a==b or AL.get(b)==a for a,b in zip(hh,ww))
+    if not ok: ng.append(f'{nm} の列 {hh} ≠ {ww}')
+rows={}
+for i,(tb,want,nm) in enumerate(zip(tables,(A,B),('表A','表B'))):
+    hd(tb[0],want,nm); body=[r for r in tb[2:] if any(r)]
+    if len(body)!=N: ng.append(f'{nm} の行数 {len(body)}（本数 {N}）')
+    rows[nm]=body
+    for r in body:
+        for c in r:
+            if len(c)>40: ng.append(f'{nm} #{r[0]} 40字超のセル（{len(c)}字）')
+        if any(not c or c in('—','-') and want[j] not in('属性',) for j,c in enumerate(r) if j<len(want) and want[j] in('発見','学び','賢い読者の持ち帰り','積むブランド資産')): ng.append(f'{nm} #{r[0]} 発見・学び・持ち帰り・ブランド資産の空欄')
+if 'rows' and '表B' in rows:
+    for r in rows['表B']:
+        if len(r)>2 and r[1]==r[2]: ng.append(f'表B #{r[0]} 学び＝持ち帰り（同文）')
+if '表A' in rows:
+    ty=[re.match(r'[ABC]',r[6]).group(0) if len(r)>6 and re.match(r'[ABC]',r[6]) else '?' for r in rows['表A']]
+    cap=-(-N//3)
+    for k in 'ABC':
+        if ty.count(k)>cap: ng.append(f'発見の型{k} {ty.count(k)}本（上限 {cap}）')
+    if '?' in ty: ng.append('発見の型（A／B／C）が書いていない行がある')
+if not re.search(r'U1',t): ng.append('URL の一覧（U1〜）が表の外に無い')
+if ng: print('\n'.join('NG '+x for x in ng)); sys.exit('design NG（05 POST「■ 設計表」を開いて作り直す｜対策295）')
+open(W+'design.ok','w').write(hashlib.sha256(t.encode()).hexdigest())
+print(f'design OK 表2枚・14列・{N}行×2・40字以内・発見 A{ty.count("A")} B{ty.count("B")} C{ty.count("C")}・学びと持ち帰りの同文0 → design.ok')
