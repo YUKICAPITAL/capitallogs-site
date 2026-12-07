@@ -15,3 +15,10 @@ YUKI CAPITAL の公式サイト（https://yuki-capital.com）。GitHub Pages で
 2. 記事を出す日は `articles/<slug>/index.html` を足し、`site.json` の `articles` 先頭に1件足す
 3. `git add -A && git commit -m "update YYYY-MM-DD" && git push origin main`
 4. 数分後に https://yuki-capital.com を開いて、日付と総金融資産が当日の値になっているか確かめる
+
+## サイトの計測（2026-12-07 から）
+- `worker/` … 記録係（Cloudflare Workers＋D1）。`https://api.yuki-capital.com/e` が表示を受け取り、`/s` が集計を返す。Cookie なし・IP は保存しない
+- `assets/s.js` … 全ページの `</body>` 直前で読み込む（新しいページも同じ行を入れる。テンプレートを写せば入る）
+- トップの「メディアの数字」のサイト欄は `/s` を直接読む。読めず、`site.json` の `media.site.at` も36時間より古ければ「集計中」
+- 自分のアクセスを数えないとき：その端末で `https://yuki-capital.com/?nocount=1` を1回開く（戻すときは `?nocount=0`）
+- デプロイは `.github/workflows/counter.yml`（push・手動・毎時の見回り）。Secrets の `CLOUDFLARE_API_TOKEN` が要る

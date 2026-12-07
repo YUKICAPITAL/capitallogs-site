@@ -1,0 +1,73 @@
+# サイトの記録係（worker/）を Cloudflare に自動で出す。push・手動・毎時（止まっていたら出し直す）で動く
+name: counter
+
+on:
+  push:
+    branches: [main]
+    paths: ['worker/**', '.github/workflows/counter.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *' # 毎時：記録係が止まっていたら出し直す（鍵を登録した直後も、1時間以内に自動で出る）
+
+concurrency: counter
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: worker
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: 鍵があるか
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && curl -fsS -m 10 https://api.yuki-capital.com/health >/dev/null 2>&1; then
+            echo "動いているので何もしない"; echo "SKIP=1" >> "$GITHUB_ENV"; exit 0
+          fi
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::warning::GitHub の Secrets に CLOUDFLARE_API_TOKEN がまだ無いので、デプロイを飛ばした（31 SITE の手順で登録したら手動で実行）"
+          fi
+
+      - name: アカウント ID（Secrets に無ければ鍵から調べる）
+        if: env.CLOUDFLARE_API_TOKEN != '' && env.SKIP != '1'
+        run: |
+          if [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then echo "$CLOUDFLARE_ACCOUNT_ID" > /tmp/acct; else
+            ID=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" https://api.cloudflare.com/client/v4/accounts | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const j=JSON.parse(s);if(!j.success||!j.result.length){console.error(JSON.stringify(j.errors));process.exit(1)}console.log(j.result[0].id)})')
+            echo "$ID" > /tmp/acct
+          fi
+          test -s /tmp/acct
+
+      - name: wrangler を入れる
+        if: env.CLOUDFLARE_API_TOKEN != '' && env.SKIP != '1'
+        run: npm i -g wrangler@4
+
+      - name: データベース（無ければ作る）
+        if: env.CLOUDFLARE_API_TOKEN != '' && env.SKIP != '1'
+        run: |
+          export CLOUDFLARE_ACCOUNT_ID=$(cat /tmp/acct)
+          get_id() { wrangler d1 list --json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const a=JSON.parse(s);const r=a.find(x=>x.name==="capitallogs-counter");console.log(r?r.uuid:"")})'; }
+          ID=$(get_id)
+          if [ -z "$ID" ]; then wrangler d1 create capitallogs-counter; ID=$(get_id); fi
+          test -n "$ID"
+          sed -i "s/__D1_ID__/$ID/" wrangler.toml
+          wrangler d1 execute capitallogs-counter --remote --file schema.sql
+
+      - name: デプロイ
+        if: env.CLOUDFLARE_API_TOKEN != '' && env.SKIP != '1'
+        run: CLOUDFLARE_ACCOUNT_ID=$(cat /tmp/acct) wrangler deploy
+
+      - name: 動作確認（証明書の発行を最大10分待つ）
+        if: env.CLOUDFLARE_API_TOKEN != '' && env.SKIP != '1'
+        run: |
+          for i in $(seq 1 40); do
+            if curl -fsS https://api.yuki-capital.com/health; then echo; curl -fsS https://api.yuki-capital.com/s | head -c 400; exit 0; fi
+            sleep 15
+          done
+          echo "::error::api.yuki-capital.com が10分たっても応答しない"; exit 1

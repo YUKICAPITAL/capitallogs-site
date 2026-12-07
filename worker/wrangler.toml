@@ -1,0 +1,15 @@
+# 記録係（Cloudflare Workers・無料枠）。デプロイは GitHub Actions（.github/workflows/counter.yml）が行う
+name = "capitallogs-counter"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+routes = [{ pattern = "api.yuki-capital.com", custom_domain = true }]
+
+[triggers]
+crons = ["30 15 * * *"] # 毎日 0:30（日本時間）に前日分を固定し、古い記録を消す
+
+[[d1_databases]]
+binding = "DB"
+database_name = "capitallogs-counter"
+database_id = "__D1_ID__" # Actions が作成・取得した ID で置き換える

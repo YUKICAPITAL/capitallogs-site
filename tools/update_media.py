@@ -36,7 +36,7 @@ SI=inp.get('site') or {}
 if 'サイト' in rows and SI.get('pv_7d') is not None:
     rows['サイト']['d7']=SI['pv_7d']; rows['サイト']['d28']=max(SI['pv_7d'],SI.get('pv_30d') or 0)
 R=M['impressions']['rows']; M['impressions']['total_d7']=sum(r['d7'] or 0 for r in R); M['impressions']['total_d28']=sum(r['d28'] or 0 for r in R)
-if SI.get('visits_24h') is not None: M['site']={'visits_24h':SI['visits_24h'],'pv_24h':SI.get('pv_24h'),'visits_7d':SI.get('visits_7d')}
+if SI.get('visits_24h') is not None: M['site']={'visits_24h':SI['visits_24h'],'pv_24h':SI.get('pv_24h'),'visits_7d':SI.get('visits_7d'),'at':stamp}  # at が36時間より古ければトップは「集計中」
 for f,lg in zip(M['followers'],('ja','en','zh')):
     if isinstance(X.get(lg),dict): f['count']=X[lg]['followers']
 i=-1

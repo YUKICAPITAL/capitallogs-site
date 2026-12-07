@@ -32,10 +32,21 @@
   document.querySelectorAll('[data-i18n]').forEach(function(el){var k=el.getAttribute('data-i18n'); if(T[k]!=null) el.textContent=T[k];});
 
   var ready=function(){document.documentElement.classList.add('ready')};
+  // サイトの記録係（api.yuki-capital.com）から直接読む。36時間より古い値は出さない（53 サイト計測 計画）
+  var API='https://api.yuki-capital.com', LIVE=null, LAST=null, FRESH=36*3600*1000;
+  var loadLive=function(){ if(!$('site-visits')) return; fetch(API+'/s',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){ if(j&&j.generated_at){LIVE=j; if(LAST) render(LAST);} }).catch(function(){}) };
+  var siteNow=function(M){
+    if(LIVE&&Date.now()-Date.parse(LIVE.generated_at)<FRESH) return {v24:LIVE.h24.visitors,pv24:LIVE.h24.pv,pv7:LIVE.d7.pv,pv28:LIVE.d28.pv,src:LIVE.sources_7d||[]};
+    var S=M.site||{}, at=S.at?Date.parse(String(S.at).replace(' ','T')+'+09:00'):NaN;
+    if(S.visits_24h!=null&&Date.now()-at<FRESH){ var r=(M.impressions.rows||[]).filter(function(x){return x.name==='サイト'})[0]||{}; return {v24:S.visits_24h,pv24:S.pv_24h,pv7:r.d7,pv28:r.d28,src:[]}; }
+    return null;
+  };
   fetch(ROOT+'data/site.json',{cache:'no-store'}).then(function(r){return r.json()}).then(render).then(ready).catch(function(e){console.error(e);ready()});
+  loadLive(); setInterval(loadLive,300000);
   setInterval(function(){fetch(ROOT+'data/site.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(render).catch(function(){})},300000);
 
   function render(d){
+    LAST=d;
     var xkey=LANG==='en'?'x_en':LANG==='zh'?'x_zh':'x_ja';
     document.querySelectorAll('[data-link]').forEach(function(a){var k=a.getAttribute('data-link'); if(k==='x_main') k=xkey; if(d.links[k]) a.href=d.links[k];});
     var icon=ROOT+(L(d.profile,'icon')||d.profile.icon);
@@ -102,12 +113,13 @@
 
     var M=d.media;
     $('media-upd').textContent=M.updated?T.media_upd+M.updated:T.media_upd_na;
-    var S=M.site||{};
-    $('site-visits').textContent=S.visits_24h==null?'[—]':fmt(S.visits_24h);
-    $('site-pv').textContent=S.pv_24h==null?'':T.media_pv+fmt(S.pv_24h);
-    var I=M.impressions||{rows:[]};
+    var SN=siteNow(M);
+    $('site-visits').textContent=SN?fmt(SN.v24):T.media_counting;
+    $('site-pv').innerHTML=SN?esc(T.media_pv+fmt(SN.pv24))+(SN.src.length?'<br>'+esc(T.media_src7+SN.src.slice(0,4).map(function(x){return (T['src_'+x.src]||x.src)+' '+fmt(x.visitors)}).join('／')):''):'';
+    var I0=M.impressions||{rows:[]}, I={rows:I0.rows.map(function(r){ if(r.name!=='サイト') return r; var c={}; for(var k in r) c[k]=r[k]; c.d7=SN?SN.pv7:null; c.d28=SN?SN.pv28:null; c.na=!SN; return c; })};
+    I.total_d7=I.rows.reduce(function(a,r){return a+(r.d7||0)},0); I.total_d28=I.rows.reduce(function(a,r){return a+(r.d28||0)},0);
     var mx=Math.max.apply(null,I.rows.map(function(r){return r.d28||0}).concat([1]));
-    $('imp-list').innerHTML=I.rows.map(function(r){return '<div class="row" style="flex-wrap:wrap;gap:4px 12px"><span style="font-size:14px;font-weight:500">'+esc(L(r,'name'))+'</span><span class="num" style="font-size:14px">'+nullv(r.d7)+' <span class="muted">／</span> <b>'+nullv(r.d28)+'</b></span><div style="flex-basis:100%;height:4px;background:var(--line);border-radius:2px"><div style="height:4px;border-radius:2px;background:var(--accent,#1f4e79);width:'+((r.d28||0)/mx*100)+'%"></div></div></div>'}).join('')+'<div class="row"><span style="font-size:14px;font-weight:700">'+esc(T.media_total)+'</span><span class="num" style="font-size:16px;font-weight:700">'+nullv(I.total_d7)+' <span class="muted">／</span> '+nullv(I.total_d28)+'</span></div>';
+    $('imp-list').innerHTML=I.rows.map(function(r){return '<div class="row" style="flex-wrap:wrap;gap:4px 12px"><span style="font-size:14px;font-weight:500">'+esc(L(r,'name'))+'</span><span class="num" style="font-size:14px">'+(r.na?'<span class="muted">'+esc(T.media_counting)+'</span>':nullv(r.d7)+' <span class="muted">／</span> <b>'+nullv(r.d28)+'</b>')+'</span><div style="flex-basis:100%;height:4px;background:var(--line);border-radius:2px"><div style="height:4px;border-radius:2px;background:var(--accent,#1f4e79);width:'+((r.d28||0)/mx*100)+'%"></div></div></div>'}).join('')+'<div class="row"><span style="font-size:14px;font-weight:700">'+esc(T.media_total)+'</span><span class="num" style="font-size:16px;font-weight:700">'+nullv(I.total_d7)+' <span class="muted">／</span> '+nullv(I.total_d28)+'</span></div>';
     $('imp-note').textContent=T.media_imp_note;
 
     // daily trend + today
@@ -127,7 +139,7 @@
       svg+='</svg>'; $('trend-chart').innerHTML=svg;
       $('trend-legend').innerHTML=C.map(function(c){return '<span><i style="background:'+c[4]+'"></i>'+esc(nm(c))+'</span>'}).join('');
       $('trend-sum').textContent=T.media_sum28+fmt(sum);
-      var td=M.today; if(td){ var cells=[[T.media_today+' X',(td.x_ja||0)+(td.x_en||0)+(td.x_zh||0)],['X 日本語',td.x_ja],['note',td.note],[LANG==='ja'?'サイト訪問（24時間）':LANG==='zh'?'网站访问（24小时）':'Site visits (24h)',td.site_visits_24h]];
+      var td=M.today; if(td){ var cells=[[T.media_today+' X',(td.x_ja||0)+(td.x_en||0)+(td.x_zh||0)],['X 日本語',td.x_ja],['note',td.note],[LANG==='ja'?'サイト訪問（24時間）':LANG==='zh'?'网站访问（24小时）':'Site visits (24h)',(SN?SN.v24:null)]];
         $('today-row').innerHTML=cells.map(function(c){return '<div class="t"><span>'+esc(c[0])+'</span><b class="num">'+fmt(c[1])+'</b></div>'}).join(''); }
     })();
     $('fol-list').innerHTML=M.followers.map(function(f){return '<a class="row" href="'+esc(f.url)+'"><span style="font-size:14px;font-weight:500">'+esc(L(f,'name'))+' <span class="muted" style="font-size:12px">'+esc(f.handle)+'</span></span><span class="r">'+nullv(f.count)+'<span class="chip">'+esc(T.media_follow)+'</span></span></a>'}).join('');
