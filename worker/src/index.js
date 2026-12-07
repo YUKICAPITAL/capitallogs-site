@@ -30,6 +30,20 @@ function refSource(ref) {
   return h.slice(0, 60);
 }
 
+const SCHEMA = [
+  'CREATE TABLE IF NOT EXISTS hits (ts INTEGER NOT NULL, day TEXT NOT NULL, path TEXT NOT NULL, lang TEXT, src TEXT, vid TEXT NOT NULL, country TEXT)',
+  'CREATE INDEX IF NOT EXISTS hits_ts ON hits (ts)',
+  'CREATE INDEX IF NOT EXISTS hits_day ON hits (day)',
+  'CREATE TABLE IF NOT EXISTS daily (day TEXT PRIMARY KEY, pv INTEGER, visitors INTEGER)',
+  'CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT)',
+];
+let ready = false; // 表が無ければ作る（ダッシュボードから作った場合も動くように）
+async function ensure(env) {
+  if (ready) return;
+  await env.DB.batch(SCHEMA.map((q) => env.DB.prepare(q)));
+  ready = true;
+}
+
 async function salt(env) {
   const r = await env.DB.prepare("SELECT v FROM meta WHERE k='salt'").first();
   if (r) return r.v;
@@ -104,6 +118,7 @@ export default {
     const url = new URL(req.url);
     const origin = req.headers.get('Origin') || '';
     try {
+      if (url.pathname !== '/health' && req.method !== 'OPTIONS') await ensure(env);
       if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
       if (req.method === 'POST' && url.pathname === '/e') return await hit(req, env);
       if (req.method === 'GET' && url.pathname === '/s') return await stats(req, env);
@@ -113,5 +128,5 @@ export default {
       return json({ error: String(e && e.message || e) }, origin, { status: 500 });
     }
   },
-  async scheduled(_ev, env, ctx) { ctx.waitUntil(cleanup(env)); },
+  async scheduled(_ev, env, ctx) { ctx.waitUntil(ensure(env).then(() => cleanup(env))); },
 };
