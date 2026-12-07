@@ -1,0 +1,205 @@
+# 自動の点検と自動の直し（2026-12-07 本人「自動でミスをチェックして直す機能・失敗を繰り返さない機能をつけてほしい」）
+# 過去に本人が指摘したミスを RULES に1件ずつ持ち、成果物を見て「見つける」→「直せるものは直す」→「直せないものは止める」。
+# 使い方:
+#   python3 tools/selfcheck.py q work/q.md [--fix]      便・候補を送る前（qcheck.py が先に呼ぶ）
+#   python3 tools/selfcheck.py posts [--fix]            ja/en/cn.json を固定した後（gate.py post が先に呼ぶ）
+#   python3 tools/selfcheck.py note work/note1.md [--fix] note の下書き保存の前（note_check.py の前）
+#   python3 tools/selfcheck.py report work/report.md [--fix] 最後の報告の前（gate.py report が先に呼ぶ）
+#   python3 tools/selfcheck.py coverage <記録.md>       その日の失敗の全番号が RULES か NO_TOOL にあるか（ro.py p7 が呼ぶ＝失敗を繰り返さない機能）
+#   python3 tools/selfcheck.py list                     登録済みのルールの一覧
+# 終了コード：直せないミスが1件でも残れば1
+import sys,re,os,json,datetime
+W='/home/claude/work/'; S=W+'site/'
+TODAY=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
+DISCL='本記事は筆者自身の記録であり、投資助言ではありません。投資判断はご自身の責任で行ってください。'
+def kw_answered():
+    f=W+'answered.txt'
+    return [l.strip() for l in open(f,encoding='utf-8') if l.strip() and not l.startswith('#')] if os.path.exists(f) else []
+def toks(s): return set(re.findall(r'[ァ-ヴー]{3,}|[一-龥]{2,}|[A-Za-z][A-Za-z0-9&.\-]{2,}',s))-{'する','理由','日本','円安','銀行','投資','会社','年間','今年','来年'}
+def past_titles():
+    try:
+        d=json.load(open(S+'data/site.json')); return [a.get('title','') for a in d.get('articles',[]) if a.get('date')!=TODAY]+[n.get('title','') for n in d.get('note',[]) if n.get('date')!=TODAY]
+    except Exception: return []
+
+# ── ルール：(番号, 対象, 何を見るか, 見つける関数 → [(行, 中身)], 直す関数 or None)
+# 見つける関数は本文 t を受け取り、ミスの一覧を返す。直す関数は t を受け取り、直した t を返す。
+def f_fence(t): return [(i,l) for i,l in enumerate(t.split('\n'),1) if l.strip().startswith('```')]
+def x_fence(t): return '\n'.join(l for l in t.split('\n') if not l.strip().startswith('```'))
+def f_desk(t): return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'デスクトップ(アプリ|版)|会社の ?Mac|Claude ?Desktop',l) and not re.search(r'使わない|出さない|提案しない|使えない',l)]
+def x_desk(t): return '\n'.join(l for l in t.split('\n') if not f_desk(l))
+def f_answered(t):
+    ks=kw_answered(); return [(i,l) for i,l in enumerate(t.split('\n'),1) for k in ks if k in l and re.search(r'？|\?|ますか|ですか|でしょうか',l)]
+def x_answered(t):
+    ks=kw_answered(); return '\n'.join(l for l in t.split('\n') if not (any(k in l for k in ks) and re.search(r'？|\?|ますか|ですか|でしょうか',l)))
+def f_today(t): return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'今日(あった|は何|の出来事|、何|何を)',l)]
+def f_csv_weekend(t):
+    wd=datetime.datetime.strptime(TODAY,'%Y-%m-%d').weekday()
+    return [(i,l) for i,l in enumerate(t.split('\n'),1) if wd>=5 and re.search(r'CSV|ポートフォリオ.*(添付|共有|送)',l)]
+def f_overlap(t):
+    P=past_titles(); out=[]
+    for i,l in enumerate(t.split('\n'),1):
+        if not re.match(r'^\s*([0-9０-９]+[.．、)）]|[①-⑳])',l): continue
+        a=toks(l)
+        for p in P:
+            sh=a & toks(p)
+            if len(sh)>=2: out.append((i,l[:30]+' ／過去「'+p[:24]+'」と '+'・'.join(sorted(sh)[:3]))); break
+    return out
+def f_cn_date(t): return re.findall(r'\d{4}年12月0\d日|(?<!\d)\d+月0\d日',t)
+def x_cn_date(t): return re.sub(r'(\d+)月0(\d)日',r'\1月\2日',t)
+def f_yueyue(t): return re.findall(r'约[为合]?约|超过约|约为约',t)
+def x_yueyue(t): return re.sub(r'约为约|约合约|超过约',lambda m:{'约为约':'约为','约合约':'约合','超过约':'超过'}[m.group(0)],re.sub(r'约约','约',t))
+def f_zhizhen(t): return re.findall(r'指针',t)
+def x_zhizhen(t): return t.replace('指针','指南')
+def f_keitai(t):
+    b=t.replace(DISCL,''); return re.findall(r'[^。\n]{0,12}(?:です|ます|でした|ました|ません|でしょう)[。」）]',b)
+def f_note_footer(t): return re.findall(r'よければ[^。\n]*ご覧ください。?',t)
+def x_note_footer(t): return re.sub(r'よければ[^。\n]*ご覧ください。?','日々の数字と判断は、Xで記録している。x.com/capitallogs',t)
+def f_note_url_in_post(t): return re.findall(r'note\.com/capitallogs/n/\w+|noteに(書いた|まとめた)',t)
+def f_postpone(t): return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'明日(やり|に回|の朝に)|後で(やり|対応)|後回し|持ち越',l) and not re.search(r'本人「|できなかった|次の起動|翌朝の起動',l)]
+def f_reply_ctx(t):
+    if not re.search(r'返信案',t): return []
+    need=[k for k,p in (('相手の原文',r'原文'),('日本語訳',r'訳'),('元の投稿のURL',r'x\.com/\S+/status/')) if not re.search(p,t)]
+    return [('返信案',('欠け：'+'・'.join(need)))] if need else []
+def f_english(t):
+    return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'(?:\b[A-Za-z][A-Za-z\'-]*\b[\s,]+){4}\b[A-Za-z]',re.sub(r'https?://\S+|`[^`]*`|@\w+','',l))]
+def f_allok(t): return [(0,'残りがあるのに「すべて終わった」')] if re.search(r'すべて終わ|全部終わ|全て完了|すべて完了',t) and 'できなかった' in t else []
+def f_lastq(t):
+    ls=[l for l in t.strip().split('\n') if l.strip()]; return [] if ls and ls[-1].rstrip().endswith('？') else [(len(ls),'最終行が「？」で終わっていない')]
+def f_site_charts(_):
+    out=[]
+    try:
+        for a in json.load(open(S+'data/site.json'))['articles']:
+            if a.get('date')!=TODAY: continue
+            h=open(S+'articles/'+a['slug']+'/index.html',encoding='utf-8').read()
+            ch=[x for x in re.findall(r'images/articles/'+re.escape(a['slug'])+r'/([^"]+)',h) if not x.startswith('hero')]
+            if len(ch)<2: out.append((a['slug'],f'自作の図 {len(ch)} 枚'))
+    except Exception as e: out.append(('site',str(e)[:40]))
+    return out
+def f_rate_csv(_):
+    f=W+'rate.txt'
+    if not os.path.exists(f): return [('rate.txt','無い')]
+    return [('rate.txt','CSV の評価レート')] if re.search(r'CSV|評価レート',open(f,encoding='utf-8').read()) else []
+def f_trend(_):
+    f=W+'trend_x.txt'
+    return [] if os.path.exists(f) and TODAY in open(f,encoding='utf-8').readline() else [('trend_x.txt','当日の X のトレンドが無い')]
+
+RULES=[
+ # 便・候補（q）
+ ('#499','q','便・候補をコードブロックで送る',f_fence,x_fence),
+ ('#512','q','会社の Mac・デスクトップアプリの提案',f_desk,x_desk),
+ ('#513','q','答え済みの項目の聞き直し（answered.txt）',f_answered,x_answered),
+ ('#495・#510','q','便1で「今日」を聞く',f_today,None),
+ ('#494','q','土日祝に CSV を求める',f_csv_weekend,None),
+ ('#378・#399','q','note・サイトの候補が過去の題と主題が重なる',f_overlap,None),
+ ('#511','q','X のトレンドを取らずにトレンドの便を出す',lambda t: f_trend(t) if 'トレンド' in t else [],None),
+ # 投稿（posts：英中の json）
+ ('#519','posts','中国語の日付の0埋め（12月07日）',f_cn_date,x_cn_date),
+ ('#343・#474','posts','中国語の「约」の重なり',f_yueyue,x_yueyue),
+ ('#480','posts','中国語の誤訳「指针」（指南）',f_zhizhen,x_zhizhen),
+ ('#475','posts','投稿の本文に note の URL・「noteに書いた」（告知 N を除く）',f_note_url_in_post,None),
+ ('#515','posts','CSV の評価レートで換算',f_rate_csv,None),
+ ('#516','posts','サイト記事の自作の図が2枚未満',f_site_charts,None),
+ # note
+ ('#521','note','note の本文が敬体（です・ます）',f_keitai,None),
+ ('#521','note','note の末尾が「よければ…ご覧ください」',f_note_footer,x_note_footer),
+ # 報告（report）
+ ('#395・#447','report','報告に英語の文',f_english,None),
+ ('#512','report','会社の Mac・デスクトップアプリの提案',f_desk,x_desk),
+ ('#436','report','承認①の範囲を明日・後回しにする',f_postpone,None),
+ ('#458','report','返信案に文脈（原文・訳・元の投稿の URL）が無い',f_reply_ctx,None),
+ ('#481','report','残りがあるのに「すべて終わった」',f_allok,None),
+ ('#522','report','最終行が「？」で終わらない',f_lastq,None),
+]
+# 道具では止められず、手順と本人の設定で止めるもの（番号と理由。coverage はここにある番号も「対策あり」と数える）
+NO_TOOL={
+ '#500':'便1より先に道具を呼ぶ：道具を呼ぶ前のことなので道具では止められない。指示欄に便1の全文（本人の設定）',
+ '#496':'便2の速さ：時間の規定（00 起動パック 0′）',
+ '#509':'サイトの数字の仮置き：app.js が最後の実数を「M/D 時点」付きで出す（capitallogs-site dc9610f）',
+ '#514':'qcheck を回さない：qcheck.ok が無いと ro.py q_ok を済にできず gate.py post が止まる（ad23bf4）',
+ '#517':'解析の未実施：ro.py の ana_* が残り、gate.py report が「できなかったこと」に書かせる',
+ '#518':'本体ファイルの未反映（環境）：ro.py p7 は本体を写さないと済にできない（selfcheck coverage と同じ関所）',
+ '#520':'X のアカウントのロック（環境）：00 起動パック 6章の手順',
+ '#502':'設計表の形：design_check.py・gate.py post（対策295）',
+ '#501':'トレンド候補の6要素：qcheck.py（対策294）',
+ '#476':'創作：p_core の add() が src.md と照合（対策278・286）',
+ '#472':'note の公開前の告知：arg.py が note_pub_N1.txt で止める（対策276）',
+ '#479':'#1 の画像：arg.py（対策279）',
+ '#469':'記録済みの方針の問い直し：qcheck.py SETTLED（対策274）',
+ # 2026-11-22〜12-06 に本人が指摘したもの（12/7 の点検で全件を確かめた）
+ '#391':'note の候補が時事・株式市場でない：claude/39 4章・対策267（候補の型）',
+ '#408':'音声の「ええです」＝A：継続事項301（便の答えの読み方）',
+ '#409':'候補に根拠が無い：継続事項302（29 今朝の材料に根拠つき）',
+ '#410':'候補の遅れ：00 起動パック 0章2（29 が当日でなければその場で作る）',
+ '#411':'便3の遅れ：00 起動パック 7章（便2の回答を受けたらすぐ）',
+ '#412':'記録済みの半導体の方針を問う：qcheck.py SETTLED',
+ '#413':'承認①の後に止める：ro.py・gate.py report（残りは「できなかったこと」へ）',
+ '#430':'材料不足で字数割れ：p_core の add() の字数の下限・対策268（追加便）',
+ '#438':'Anthropic の CSV の取り直し：qcheck.py SETTLED',
+ '#439':'同じ型の問いの繰り返し：対策268・qcheck.py',
+ '#440':'記録済みの半導体の方針を問う：qcheck.py SETTLED',
+ '#441':'問いの文の崩れ：00 起動パック 7章（送る前に1本ずつ読む）',
+ '#449':'朝の確認を本番の途中で：ro.py pre・gate.py post（対策297）',
+ '#452':'差し替え案を設計表に：継続事項319（追加便で聞く）',
+ '#456':'本体ファイルの未更新：ro.py p7（本体を写さないと済にできない）',
+ '#465':'本体ファイルの未更新：ro.py p7（本体を写さないと済にできない）',
+ '#466':'便1に候補を同梱しない：00 起動パック 0章2・対策273',
+ '#470':'投稿の開始の遅れ：start.sh（道具を打ち直さない）・00 起動パック 6章',
+ '#471':'道具の打ち直し：start.sh（対策275）',
+ '#475':'日記に note の URL：p_core・scan.py（対策277）＋selfcheck posts',
+ '#494':'土日祝の CSV：selfcheck q（#494）',
+ '#495':'便1の自作：selfcheck q（「今日」）・指示欄（本人）',
+ '#499':'便のコードブロック：selfcheck q（自動で外す）・qcheck.py',
+ '#378':'候補の主題の重なり：selfcheck q（過去の題と照合）',
+ '#395':'報告の英語：selfcheck report・jcheck.py',
+ '#436':'後回し：selfcheck report',
+ '#447':'返信の英語：selfcheck report・jcheck.py',
+ '#458':'返信案の文脈：selfcheck report',
+}
+
+def run(kind,path=None,fix=False):
+    bad=0; fixed=0
+    targets=[]
+    if kind=='posts':
+        for f in ('en.json','cn.json'):
+            if os.path.exists(W+f): targets.append(W+f)
+    elif path: targets=[path]
+    for r in RULES:
+        if r[1]!=kind: continue
+        num,_,name,find,repair=r
+        if kind=='posts' and find in (f_rate_csv,f_site_charts):
+            hits=find(None)
+            for h in hits: print('NG',num,name,'←',h); bad+=1
+            continue
+        for p in targets:
+            t=open(p,encoding='utf-8').read()
+            if kind=='posts' and p.endswith('en.json') and find in (f_cn_date,f_yueyue,f_zhizhen): continue
+            hits=find(t)
+            if not hits: continue
+            if fix and repair:
+                t2=repair(t)
+                if p.endswith('.json'): json.loads(t2)
+                if t2!=t: open(p,'w',encoding='utf-8').write(t2); fixed+=1; print('直した',num,name,os.path.basename(p),len(hits),'件'); continue
+            for h in hits[:5]: print('NG',num,name,os.path.basename(p),'←',h)
+            bad+=1
+    print(f'selfcheck {kind}: 直した {fixed}／残り {bad}')
+    return bad
+
+def coverage(rec):
+    t=open(rec,encoding='utf-8').read()
+    nums=sorted(set(re.findall(r'^\|\s*(\d{3})\s*\|',t,re.M)),key=int)
+    have=set()
+    for r in RULES: have|=set(re.findall(r'\d{3}',r[0]))
+    have|={k[1:] for k in NO_TOOL}
+    miss=[n for n in nums if n not in have]
+    for n in miss: print(f'NG #{n} に自動の点検（RULES）も、道具で止められない理由（NO_TOOL）も無い → selfcheck.py に1件足す')
+    print(f'coverage: その日の失敗 {len(nums)} 件／対策あり {len(nums)-len(miss)}／無し {len(miss)}')
+    return len(miss)
+
+if __name__=='__main__':
+    a=sys.argv[1:]; fix='--fix' in a; a=[x for x in a if x!='--fix']
+    if a[0]=='list':
+        for r in RULES: print(r[0],r[1],r[2],'（自動で直す）' if r[4] else '')
+        for k,v in NO_TOOL.items(): print(k,'別の道具・手順',v)
+        sys.exit(0)
+    if a[0]=='coverage': sys.exit(1 if coverage(a[1]) else 0)
+    sys.exit(1 if run(a[0],a[1] if len(a)>1 else None,fix) else 0)

@@ -55,6 +55,12 @@ elif c=='done':
     if k=='jcheck':
         r=__import__('subprocess').run('python3 '+W+'tools/gate.py report',shell=True,capture_output=True,text=True)
         if r.returncode: sys.exit('STOP: gate.py report が NG。jcheck だけで済にしない（12/7）\n'+r.stdout[-400:])
+    if k=='p7':
+        # 12/7 失敗を繰り返さない機能：その日の失敗の全番号に、自動の点検か道具で止められない理由があること。本体を写していなければ済にしない
+        if re.search(r'未反映|一部|写していない|写せなかった|次の起動',ev): sys.exit('STOP: 本体（22・24・12・10・05 POST）を写していないので p7 は済にしない。残りとして報告の「できなかったこと」へ')
+        if not os.path.exists(W+'record.md'): sys.exit('STOP: その日の記録を work/record.md に書く（claude/NN の写し）')
+        r2=__import__('subprocess').run('python3 '+W+'tools/selfcheck.py coverage '+W+'record.md',shell=True,capture_output=True,text=True)
+        if r2.returncode: sys.exit('STOP: 対策の無い失敗がある（selfcheck.py に足す）\n'+r2.stdout[-500:])
     if k=='x':
         r='/home/claude/work/runs_all.txt'; nr=sum(1 for l in open(r) if l.strip()) if os.path.exists(r) else 0
         if str(nr) not in ev: sys.exit(f'STOP: runs_all.txt は {nr} 行。証拠にその数を書く')

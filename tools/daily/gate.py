@@ -7,6 +7,8 @@ def sh(c): r=subprocess.run(c,shell=True,capture_output=True,text=True); return 
 def fp(): return hashlib.sha256(b''.join(open(W+f,'rb').read() for f in ('ja.json','en.json','cn.json'))).hexdigest()
 ng=[]
 if sys.argv[1]=='post':
+    c,o=sh(f'python3 {T}selfcheck.py posts --fix'); print(o)
+    if c: ng.append('selfcheck posts：直せないミスが残っている')
     ja=json.load(open(W+'ja.json')); en=json.load(open(W+'en.json')); cn=json.load(open(W+'cn.json'))
     jn={str(p['n']) for p in ja}; want=jn-{'N1','N2'}
     for nm,d_ in (('en',en),('cn',cn)):
@@ -25,6 +27,7 @@ if sys.argv[1]=='post':
         c,o=sh(f'python3 {T}ov.py '+' '.join(w))
         if not o.endswith('一致文 0'): ng.append('ov.py: '+o.split('\n')[-1])
     for f in ('note1.md','note2.md'):
+        if os.path.exists(W+f): sh(f'python3 {T}selfcheck.py note {W}{f} --fix')
         c,o=sh(f'python3 {T}note_check.py {W}{f}') if os.path.exists(W+f) else (1,'無い')
         if c: ng.append(f'note_check {f}: '+o.split('\n')[-1])
     # 12/6 対策297：朝の確認（pre・prevcnt・reply）が済んでいなければ投稿に進めない
@@ -53,6 +56,8 @@ if sys.argv[1]=='post':
 elif sys.argv[1]=='report':
     R=W+'report.md'
     if not os.path.exists(R): print('NG work/report.md が無い'); sys.exit(1)
+    c,o=sh(f'python3 {T}selfcheck.py report {R} --fix'); print(o)
+    if c: ng.append('selfcheck report：直せないミスが残っている')
     rep=open(R,encoding='utf-8').read()
     c,o=sh(f'python3 {T}ro.py check')
     rest=[l[4:].split(' ',1) for l in o.split('\n') if l.startswith('[ ] ')]

@@ -11,6 +11,9 @@ SETTLED={
  '次男の目（書いてよい・病名は書かない｜12/7）':r'(次男|目).*(書いて(よ|い)|載せて|弱視)',
  '為替介入（あまり気にしない｜12/6）':r'介入.*(気に|どう思|理由)',
 }
+import subprocess,os
+# 12/7 本人「自動でミスをチェックして直す機能」：先に selfcheck で直せるミスを直す（コードブロック・デスクトップの提案・答え済みの問い）
+_r=subprocess.run(['python3',os.path.join(os.path.dirname(os.path.abspath(__file__)),'selfcheck.py'),'q',sys.argv[1],'--fix'],capture_output=True,text=True); print(_r.stdout.strip())
 t=open(sys.argv[1],encoding='utf-8').read()
 hit=[(k,m.group(0)) for k,p in SETTLED.items() for m in [re.search(p,t)] if m]
 # 対策293：便の質問・候補はコードブロックに入れない（24 #499）
@@ -39,6 +42,7 @@ if 'トレンド' in t:
     today=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
     if not os.path.exists('/home/claude/work/trend_x.txt') or today not in open('/home/claude/work/trend_x.txt',encoding='utf-8').readline():
         hit.append(('X のトレンドを取っていない（対策299）','work/trend_x.txt の1行目に '+today+' と取得時刻、続けて Chrome で見たトレンドとニュースタブを書く'))
+if _r.returncode: hit.append(('selfcheck q','直せないミスが残っている（上の NG）'))
 for k,w in hit: print('NG',k,'←',w)
 if hit: sys.exit('STOP: 直してから送る（対策274・293・294）')
 print('qcheck OK 0件')
