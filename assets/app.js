@@ -2,7 +2,7 @@
   var LANG=document.documentElement.getAttribute('data-lang')||'ja';
   var T=window.I18N[LANG]||window.I18N.ja;
   var ROOT=document.documentElement.getAttribute('data-root')||'';
-  var $=function(id){return document.getElementById(id)};
+  var $=function(id){return document.getElementById(id)||{style:{},dataset:{}}};
   var AP=ROOT+(LANG==='ja'?'':LANG+'/')+'articles/';
   var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
   var L=function(o,k){return (LANG!=='ja'&&o[k+'_'+LANG]!=null)?o[k+'_'+LANG]:o[k]};
@@ -58,12 +58,27 @@
     if(fx&&fx.count!=null) $('f-x').textContent=fmt(fx.count);
     if(fn&&fn.count!=null) $('f-note').textContent=fmt(fn.count);
 
+    // 紙面型（2026-12-07）：日付・今日の3本・記事の先頭・数字の表
+    var now=new Date(Date.now()+9*3600e3), wd=LANG==='en'?['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][now.getUTCDay()]:LANG==='zh'?['日','一','二','三','四','五','六'][now.getUTCDay()]:['日','月','火','水','木','金','土'][now.getUTCDay()];
+    $('mh-date').textContent=LANG==='en'?wd+', '+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][now.getUTCMonth()]+' '+now.getUTCDate()+', '+now.getUTCFullYear():LANG==='zh'?now.getUTCFullYear()+'年'+(now.getUTCMonth()+1)+'月'+now.getUTCDate()+'日（周'+wd+'）':now.getUTCFullYear()+'年'+(now.getUTCMonth()+1)+'月'+now.getUTCDate()+'日（'+wd+'）';
+    var split=function(t){t=t||''; var i=t.indexOf('――'); if(i<0) i=t.indexOf('—'); return i>0?[t.slice(0,i),t.slice(i).replace(/^[―—\s]+/,'')]:[t,''];};
+    var mins=function(a){var n=Math.max(3,Math.round(((L(a,'lead')||'').length*9)/600)); return T.min_read.replace('{n}',n)};
+    var A0=d.articles||[], N0=d.note||[], DY=d.diary||{};
+    var t3=[];
+    if(A0[0]) t3.push([T.t3_site,split(L(A0[0],'title'))[0],AP+A0[0].slug+'/']);
+    if(N0[0]&&LANG==='ja') t3.push([T.t3_note,N0[0].title,N0[0].url]);
+    if(DY.title) t3.push([T.t3_x,L(DY,'title'),L(DY,'url')||d.links[xkey]]);
+    if(A0[1]&&t3.length<3) t3.push([T.t3_site,split(L(A0[1],'title'))[0],AP+A0[1].slug+'/']);
+    $('t3-list').innerHTML=t3.slice(0,3).map(function(x,i){return '<a class="t3" href="'+esc(x[2])+'"><span class="n">0'+(i+1)+'</span><span><span class="k">'+esc(x[0])+'</span><span class="t">'+esc(x[1])+'</span></span></a>'}).join('');
+    $('art-all').textContent=$('art-all2').textContent=T.art_all.replace('{n}',A0.length);
+    if(A0[0]){ var a0=A0[0], tt=split(L(a0,'title')), cat=L(a0,'category')||'';
+      $('art-lead').innerHTML='<a class="lead-art" href="'+AP+esc(a0.slug)+'/">'+(a0.image?'<img src="'+esc(ROOT+a0.image)+'" alt="" width="1200" height="675">':'')+'<div class="b"><div class="kick"><b>'+esc(cat)+'</b>　'+esc(a0.date.slice(5).replace('-','/'))+'</div><div class="ttl">'+esc(tt[0])+'</div>'+(tt[1]?'<p class="dek">'+esc(tt[1])+'</p>':'')+'</div></a>'; }
     var c=d.capital;
     $('c-label').textContent=L(c,'label');
-    $('c-diff').textContent=T.cap_diff+pct(c.diff_pct);
-    $('c-total').innerHTML=esc(yenShort(c.total))+'<small>'+esc(T.yen)+'</small>';
+    $('c-diff').textContent=pct(c.diff_pct); $('c-diff').className='num c-diff '+cls(c.diff_pct);
+    $('c-total').innerHTML=LANG==='ja'?esc(man(c.total))+'<small>円</small>':esc(fmt(c.total))+'<small>'+esc(T.yen)+'</small>';
     $('c-unreal').textContent=pct(c.unreal_pct);
-    $('c-cash').textContent=yenShort(c.cash);
+    $('c-cash').textContent=LANG==='ja'?man(c.cash)+'円':fmt(c.cash);
     $('c-trade').textContent=L(c,'trade');
     var s=c.series, vals=s.map(function(p){return p.total}), mn=Math.min.apply(null,vals), mx=Math.max.apply(null,vals), rg=(mx-mn)||1;
     var pts=s.map(function(p,i){var x=s.length>1?i/(s.length-1)*100:50; var y=2+(1-(p.total-mn)/rg)*36; return x.toFixed(1)+','+y.toFixed(1)});
@@ -77,34 +92,19 @@
     if(d.articles&&d.articles.length){ var a0=d.articles[0]; $('c-newest').hidden=false; $('c-newest-title').textContent=L(a0,'title'); $('c-newest').href=AP+a0.slug+'/'; }
 
     $('cond-list').innerHTML=d.conditions.map(function(x){return '<div class="row"><div class="t"><b>'+esc(L(x,'title'))+'</b><span>'+esc(L(x,'rule'))+'</span></div><div class="r">'+(x.now?'<span class="num v">'+esc(L(x,'now'))+'</span>':'')+'<span class="chip">'+esc(L(x,'status'))+'</span></div></div>'}).join('');
-    $('hold-n').textContent=d.holdings.length+T.hold_n;
+    $('hold-n').textContent=d.holdings.length+T.hold_n+'　'+d.holdings.slice(0,3).map(function(h){return String(L(h,'name')).replace(/\s*\d{4}$/,'')}).join('・')+T.etc;
+    var ny=String(L(d.conditions[0]||{},'status')||'').split(/[（(]/)[0].trim(), k1=d.conditions.filter(function(x){return String(L(x,'status')).indexOf(ny)===0}).length; $('cond-sum').textContent=d.conditions.length+T.cond_n+'　'+(k1===d.conditions.length?T.all_of+ny:ny+' '+k1+'・'+T.other+' '+(d.conditions.length-k1));
     $('hold-list').innerHTML=d.holdings.map(function(h){return '<div class="row"><span>'+esc(L(h,'name'))+'</span>'+mono(L(h,'qty'))+'</div>'}).join('');
 
     var A=d.articles||[]; var TG=d.tags||{}; var chips=function(a,n){return '<span class="chips">'+(a.tags||[]).slice(0,n||3).map(function(k){return '<span class="chip">'+esc(TG[k]?L(TG[k],'name'):k)+'</span>'}).join('')+'</span>'};
-    if(!A.length){
-      $('art-grid').innerHTML='<a class="card feature" href="'+ROOT+'articles/"><div class="img"><span class="chip dark">'+esc(T.art_soon)+'</span></div><div class="body"><span class="chip" style="align-self:flex-start">'+esc(T.art_h)+'</span><span class="title">'+esc(T.art_soon_title)+'</span><p>'+esc(T.art_soon_text)+'</p></div></a>';
-    } else {
-      var a0=A[0];
-      var feat='<a class="card feature" href="'+AP+esc(a0.slug)+'/"><div class="img" style="'+(a0.image?'background-image:url('+esc(ROOT+a0.image)+')':'')+'"><span class="chip dark">'+esc(T.art_latest)+'</span></div><div class="body">'+chips(a0,4)+'<span class="title">'+esc(L(a0,'title'))+'</span><p>'+esc(L(a0,'lead')||'')+'</p><span class="muted num" style="font-size:11px">'+esc(a0.date)+'</span><span class="btn-dark" style="margin-top:4px">'+esc(T.art_read)+'</span></div></a>';
-      var rest=A.slice(1,4).map(function(a){return '<a class="card mini" href="'+AP+esc(a.slug)+'/"><div class="img" style="'+(a.image?'background-image:url('+esc(ROOT+a.image)+')':'')+'"></div><div class="body">'+chips(a,2)+'<span class="title">'+esc(L(a,'title'))+'</span><span class="muted num" style="font-size:11px">'+esc(a.date)+'</span></div></a>'}).join('');
-      $('art-grid').innerHTML=feat+'<div class="minis">'+rest+'</div>';
-    }
+    $('art-grid').innerHTML=A.slice(1,4).map(function(a){var tt=split(L(a,'title')); return '<a class="art-row" href="'+AP+esc(a.slug)+'/"><div class="b"><div class="kick"><b>'+esc(L(a,'category')||'')+'</b>　'+esc(a.date.slice(5).replace('-','/'))+'</div><div class="ttl">'+esc(tt[0])+'</div></div>'+(a.image?'<img src="'+esc(ROOT+a.image)+'" alt="" loading="lazy" width="300" height="200">':'')+'</a>'}).join('');
     var used={}; A.forEach(function(a){(a.tags||[]).forEach(function(k){used[k]=(used[k]||0)+1})}); $('cats').innerHTML='<a class="chip dark" href="'+AP+'">'+esc(T.cats[0])+'</a>'+Object.keys(TG).filter(function(k){return used[k]}).map(function(k){return '<a class="chip ghost" href="'+AP+'?tag='+k+'">'+esc(L(TG[k],'name'))+' '+used[k]+'</a>'}).join('');
 
     var P=d.posts;
-    $('posts-sub').textContent=P.count+T.posts_sub+P.date.slice(5).replace('-','.');
-    $('posts-cta').textContent=T.posts_cta.replace('{n}',P.count);
-    $('stories').innerHTML=P.items.map(function(p,i){
-      var url=L(p,'url'); var imp=p.impressions==null?T.posts_imp:fmt(p.impressions);
-      if(p.image) return '<a class="story img" href="'+esc(url)+'"><img class="pic" src="'+esc(p.image)+'" alt=""><div class="body"><span class="chip" style="align-self:flex-start">'+esc(L(p,'kind'))+'</span><span class="title" style="font-size:14px">'+esc(L(p,'title'))+'</span></div></a>';
-      return '<a class="story'+(i===0?' blue':'')+'" href="'+esc(url)+'"><span class="chip" style="align-self:flex-start">'+esc(L(p,'kind'))+'</span><span class="title">'+esc(L(p,'title'))+'</span><span class="meta num">'+esc(imp)+' ・ '+esc(T.posts_read)+'</span></a>';
-    }).join('');
-    $('posts-list').innerHTML=P.items.map(function(p){
-      var imp=p.impressions==null?'<span class="num ph" style="font-size:13px">'+esc(T.posts_imp)+'</span>':mono(fmt(p.impressions));
-      return '<a class="row" href="'+esc(L(p,'url'))+'"><div class="t">'+(p.image?'<img class="thumb" src="'+esc(p.image)+'" alt="">':'')+'<div><div class="meta num">'+esc(p.time)+' ｜ '+esc(L(p,'kind'))+'</div><div class="title">'+esc(L(p,'title'))+'</div></div></div><div class="r">'+imp+'<span class="chip dark">'+esc(T.posts_read)+'</span></div></a>';
-    }).join('');
+    $('posts-sub').textContent=T.posts_more.replace('{n}',P.count);
+    $('posts-list').innerHTML=P.items.slice(0,5).map(function(p){return '<a class="lrow" href="'+esc(L(p,'url'))+'"><span class="k">'+esc(L(p,'kind'))+'</span><span class="t">'+esc(L(p,'title'))+'</span></a>'}).join('');
 
-    $('note-list').innerHTML=d.note.slice(0,7).map(function(n){return '<a class="card notecard" href="'+esc(n.url)+'">'+(n.image?'<img class="thumb" src="'+esc(n.image)+'" alt="">':'<div class="thumb"></div>')+'<div class="t"><span class="muted num" style="font-size:11px">'+esc(n.date.replace(/-/g,'.'))+(T.note_lang?' ｜ '+esc(T.note_lang):'')+'</span><span class="title">'+esc(n.title)+'</span><span class="read">'+esc(T.note_read)+'</span></div></a>'}).join('');
+    $('note-list').innerHTML=d.note.slice(0,4).map(function(n){return '<a class="lrow note-row" href="'+esc(n.url)+'"><span class="k num">'+esc(n.date.slice(5).replace('-','/'))+'</span><span class="t">'+esc(n.title)+'</span></a>'}).join('');
 
     var D=d.diary; var dc=$('diary-card'); dc.href=L(D,'url')||d.links[xkey];
     dc.innerHTML=(D.image?'<img class="pic" src="'+esc(D.image)+'" alt="">':'')+'<div class="body"><div class="head"><span class="muted num" style="font-size:11px">'+esc(L(D,'date'))+'</span>'+(D.place?'<span class="chip">'+esc(L(D,'place'))+'</span>':'')+'</div><span class="title">'+esc(L(D,'title'))+'</span><p>'+esc(L(D,'text'))+'</p></div>';
@@ -118,6 +118,10 @@
     var SN=siteNow(M);
     $('site-visits').textContent=SN?fmt(SN.v24)+(SN.asof?T.media_asof.replace('%s',SN.asof):''):T.media_counting;
     $('site-pv').innerHTML=SN?esc(T.media_pv+fmt(SN.pv24))+(SN.src.length?'<br>'+esc(T.media_src7+SN.src.slice(0,4).map(function(x){return (T['src_'+x.src]||x.src)+' '+fmt(x.visitors)}).join('／')):''):'';
+    var rw=function(n){return (M.impressions.rows||[]).filter(function(r){return r.name===n})[0]||{}};
+    $('m-x7').textContent=fmt(['X 日本語','X English','X 中文'].reduce(function(a,n){return a+(rw(n).d7||0)},0));
+    $('m-note7').textContent=fmt(rw('note').d7);
+    $('m-fol').textContent=fmt(M.followers.slice(0,3).reduce(function(a,f){return a+(f.count||0)},0));
     var I0=M.impressions||{rows:[]}, I={rows:I0.rows.map(function(r){ if(r.name!=='サイト') return r; var c={}; for(var k in r) c[k]=r[k]; c.d7=SN?SN.pv7:null; c.d28=SN?SN.pv28:null; c.na=!SN; return c; })};
     I.total_d7=I.rows.reduce(function(a,r){return a+(r.d7||0)},0); I.total_d28=I.rows.reduce(function(a,r){return a+(r.d28||0)},0);
     var mx=Math.max.apply(null,I.rows.map(function(r){return r.d28||0}).concat([1]));

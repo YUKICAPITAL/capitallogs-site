@@ -55,12 +55,23 @@ def put_related(fp, a, lg):
     s = s.replace('</article>', blk + '</article>', 1)
     fp.write_text(s, encoding='utf-8')
 
+def split_h1(fp):
+    # 紙面型（2026-12-07）：題の「――」以降を副題（.dek）にして見出しを短く見せる。何度実行しても同じ
+    s = fp.read_text(encoding='utf-8')
+    def f(m):
+        t = m.group(1)
+        if 'class="dek"' in t or '――' not in t: return m.group(0)
+        h, r = t.split('――', 1)
+        return f'<h1>{h}<span class="dek">{r}</span></h1>'
+    s2 = re.sub(r'<h1>(.*?)</h1>', f, s, count=1, flags=re.S)
+    if s2 != s: fp.write_text(s2, encoding='utf-8')
+
 nimg = 0; nrel = 0
 for a in ARTS:
     for lg, pre in LANGS.items():
         fp = ROOT / pre / 'articles' / a['slug'] / 'index.html'
         if not fp.exists(): continue
-        nimg += add_dims(fp); put_related(fp, a, lg); nrel += 1
+        nimg += add_dims(fp); put_related(fp, a, lg); split_h1(fp); nrel += 1
 
 # ---------- 3. データのページ ----------
 T = {
