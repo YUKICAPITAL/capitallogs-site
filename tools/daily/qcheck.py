@@ -8,6 +8,8 @@ SETTLED={
  '借入（借金で株を買わない）':r'借(入|金).*(株|理由|なぜ)',
  'Anthropic の口座（個人1,500株・法人0株）':r'(Anthropic|アンソロピック).*(口座|CSV|株数)',
  'テーマ株（追わない）':r'テーマ株',
+ '次男の目（書いてよい・病名は書かない｜12/7）':r'(次男|目).*(書いて(よ|い)|載せて|弱視)',
+ '為替介入（あまり気にしない｜12/6）':r'介入.*(気に|どう思|理由)',
 }
 t=open(sys.argv[1],encoding='utf-8').read()
 hit=[(k,m.group(0)) for k,p in SETTLED.items() for m in [re.search(p,t)] if m]
@@ -25,6 +27,20 @@ for b in blocks:
     lack=[k for k,p in (('概要',r'^概要'),('A',r'^A[：:）)]'),('B',r'^B[：:）)]'),('C',r'^C[：:）)]'),('D',r'^D[：:）)]')) if not re.search(p,body,re.M)]
     if lack: hit.append(('トレンド候補の要素不足（対策294）',b[0][:20]+' に '+'・'.join(lack)+' が無い'))
 if 'トレンド' in t and not blocks: hit.append(('トレンド候補（対策294）','「■トレンド」の節に ①〜 の候補が無い'))
+# 12/7 対策300：その日に答え済みの項目を聞き直さない（24 #513）。答えを受けたら work/answered.txt に1行1語で足す
+import os,datetime
+A='/home/claude/work/answered.txt'
+if os.path.exists(A):
+    for kw in [l.strip() for l in open(A,encoding='utf-8') if l.strip() and not l.startswith('#')]:
+        for line in t.split('\n'):
+            if kw in line and ('？' in line or '?' in line or 'ますか' in line or 'ですか' in line): hit.append(('答え済みの項目の聞き直し（対策300）',kw+' ← '+line.strip()[:30]))
+# 12/7 対策299：トレンド候補は、便1の直後にこの会話の Chrome で取った当日の X のトレンド（work/trend_x.txt・1行目に当日の日付）から作る（24 #511）
+if 'トレンド' in t:
+    today=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
+    if not os.path.exists('/home/claude/work/trend_x.txt') or today not in open('/home/claude/work/trend_x.txt',encoding='utf-8').readline():
+        hit.append(('X のトレンドを取っていない（対策299）','work/trend_x.txt の1行目に '+today+' と取得時刻、続けて Chrome で見たトレンドとニュースタブを書く'))
 for k,w in hit: print('NG',k,'←',w)
 if hit: sys.exit('STOP: 直してから送る（対策274・293・294）')
 print('qcheck OK 0件')
+# 対策300：OK の記録（ro.py q_ok はこれが無いと済にできない｜24 #514）
+open('/home/claude/work/qcheck.ok','a').write((datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d %H:%M')+' '+sys.argv[1]+'\n')

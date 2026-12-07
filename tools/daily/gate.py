@@ -29,8 +29,18 @@ if sys.argv[1]=='post':
         if c: ng.append(f'note_check {f}: '+o.split('\n')[-1])
     # 12/6 対策297：朝の確認（pre・prevcnt・reply）が済んでいなければ投稿に進めない
     ro=json.load(open(W+'ro.json')) if os.path.exists(W+'ro.json') else {}
-    miss=[k for k in ('pre','prevcnt','reply') if not ro.get(k)]
-    if miss: ng.append('朝の確認が済んでいない：'+'・'.join(miss)+'（便1の直後に Chrome で｜対策297）')
+    miss=[k for k in ('pre','prevcnt','reply','trend','q_ok','rate') if not ro.get(k)]
+    if miss: ng.append('朝の確認・便・レートが済んでいない：'+'・'.join(miss)+'（便1の直後に Chrome で｜対策297・299〜301）')
+    # 12/7 #516：その日のサイト記事は自作の図2枚以上（31 SITE｜画像3枚以上・自作の図表2枚以上）
+    try:
+        today=__import__('datetime').datetime.now(__import__('datetime').timezone(__import__('datetime').timedelta(hours=9))).strftime('%Y-%m-%d')
+        S='/home/claude/work/site/'
+        for a in json.load(open(S+'data/site.json'))['articles']:
+            if a.get('date')!=today: continue
+            h=open(S+'articles/'+a['slug']+'/index.html',encoding='utf-8').read()
+            ch=[x for x in re.findall(r'images/articles/'+re.escape(a['slug'])+r'/([^"]+)',h) if not x.startswith('hero')]
+            if len(ch)<2: ng.append(f"サイト記事 {a['slug']} の自作の図が {len(ch)} 枚（2枚以上｜31 SITE・#516）")
+    except Exception as e: ng.append('サイト記事の図を数えられない：'+str(e)[:60])
     # 対策295：設計表の関所（design_check.py が通っていなければ投稿に進めない）
     if not os.path.exists(W+'design.ok') or not os.path.exists(W+'design.md') or open(W+'design.ok').read()!=hashlib.sha256(open(W+'design.md',encoding='utf-8').read().encode()).hexdigest():
         ng.append('設計表の関所：design_check.py が通っていない（05 POST の形で work/design.md｜対策295）')

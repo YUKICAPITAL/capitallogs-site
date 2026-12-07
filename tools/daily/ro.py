@@ -5,6 +5,8 @@ TODAY=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9))
 F='/home/claude/work/ro.json'
 ITEMS=[
 ('pre','朝の前提の確認（note のマガジン3つが実在・Cloudflare にログイン済み・X の安全確認なし｜便1の直後に Chrome で。欠けは便1の直後に本人へ1行｜対策289）'),
+('trend','X のトレンド・ニュースタブを便1の直後に Chrome で取った（work/trend_x.txt｜対策299）'),
+('rate','レートを 01 WORKFLOW【1-Y】の出典で取った（work/rate.txt に値・出典・時刻。CSV の評価レートは不可｜対策301）'),
 ('design','設計表 design_check.py OK（05 POST の14列・表2枚・8点申告｜対策295）を承認①の前に'),
 ('q_ok','便2・便3を送る前に qcheck.py OK（コードブロック0・トレンド候補6要素｜対策293・294）'),
 ('note1','note 1本目 下書き保存・見出し画像・予約'),
@@ -41,6 +43,18 @@ elif c=='done':
     # 12/6 対策297：朝の確認は中身の証拠が無いと済にできない
     if k=='reply' and not re.search(r'to:|status/',ev): sys.exit('STOP: reply は to: 検索の結果（件数・時刻）か送った返信の status URL を書く')
     if k=='pre' and not re.search(r'マガジン|magazine',ev): sys.exit('STOP: pre は マガジン・Cloudflare・X の確認結果を書く')
+    # 12/7 対策299〜301
+    W='/home/claude/work/'
+    if k=='trend' and not ev.startswith('対象外（'):
+        today=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
+        if not os.path.exists(W+'trend_x.txt') or today not in open(W+'trend_x.txt',encoding='utf-8').readline(): sys.exit('STOP: work/trend_x.txt（1行目に当日の日付）が無い。便1の直後に Chrome で取る（#511）')
+    if k=='rate':
+        if not os.path.exists(W+'rate.txt'): sys.exit('STOP: work/rate.txt（USD/JPY・USD/CNY の値・出典・時刻）が無い（#515）')
+        if re.search(r'CSV|評価レート',open(W+'rate.txt',encoding='utf-8').read()+ev): sys.exit('STOP: CSV の評価レートは不可。【1-Y】の出典（株探・みんかぶ→財経新聞→外為どっとコム／新華社→中新網→新浪財経）で取る（#515）')
+    if k=='q_ok' and not ev.startswith('対象外（') and not os.path.exists(W+'qcheck.ok'): sys.exit('STOP: qcheck.py を通していない（work/qcheck.ok が無い｜#514）')
+    if k=='jcheck':
+        r=__import__('subprocess').run('python3 '+W+'tools/gate.py report',shell=True,capture_output=True,text=True)
+        if r.returncode: sys.exit('STOP: gate.py report が NG。jcheck だけで済にしない（12/7）\n'+r.stdout[-400:])
     if k=='x':
         r='/home/claude/work/runs_all.txt'; nr=sum(1 for l in open(r) if l.strip()) if os.path.exists(r) else 0
         if str(nr) not in ev: sys.exit(f'STOP: runs_all.txt は {nr} 行。証拠にその数を書く')
