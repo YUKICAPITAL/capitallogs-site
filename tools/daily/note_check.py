@@ -9,6 +9,8 @@ C=[('字数 2,500〜3,000',2500<=len(body)<=3000,len(body)),('見出し 5〜7',5
    ('タグ6（最終行）',len(re.findall(r'#\S+',lines[-1]))>=6,len(re.findall(r'#\S+',lines[-1]))),
    ('X への導線','x.com/capitallogs' in t or 'twitter.com/capitallogs' in t or '@capitallogs' in t,''),
    ('同じマガジンの記事 2本',len(re.findall(r'note\.com/\S+/n/n\w+',mag))>=2,len(re.findall(r'note\.com/\S+/n/n\w+',mag))),
-   ('時系列の書き出し 0',not re.search(r'^(\d+時|朝|その後|それから)',body,re.M),'')]
+   ('時系列の書き出し 0',not re.search(r'^(\d+時|朝|その後|それから)',body,re.M),''),
+   # 対策301：note も「だ・である」。敬体（です・ます）0件。免責の定型文だけは除く（24 #515・12/6 の note 2本が敬体だった）
+   ('敬体 0（だ・である）',not re.findall(r'(です|ます|でした|ました|ません|でしょう)[。」）]',body.replace('本記事は筆者自身の記録であり、投資助言ではありません。投資判断はご自身の責任で行ってください。','')),len(re.findall(r'(です|ます|でした|ました|ません|でしょう)[。」）]',body.replace('本記事は筆者自身の記録であり、投資助言ではありません。投資判断はご自身の責任で行ってください。',''))))]
 for k,ok,v in C: print(('OK ' if ok else 'NG ')+k,v)
 ng=sum(not ok for _,ok,_ in C); print('note_check NG',ng); sys.exit(1 if ng else 0)
