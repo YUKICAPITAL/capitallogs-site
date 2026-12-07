@@ -28,6 +28,7 @@ secs=[
  ('Sensitivity analysis',[
   'Assuming 2027\'s start-of-year sensitivity is about the same 5.5 billion yen, I varied the annual average Brent price five ways around a base of $83 and calculated the change in net profit.',
   'TABLE2',
+  'FIG2',
   'At $73, profit falls by about 55 billion yen; at $93, it rises by about 55 billion yen. Against fiscal 2025 net profit of 393.8 billion yen, a $10 move equals about 14% of profit.',
   'But if the yen moves at the same time, the picture changes. If the yen, now in the 160s per dollar, strengthens by 5 yen, that alone cuts profit by about 15 billion yen. Oil and the yen do not always move together.']),
  ('Discussion',[
@@ -53,5 +54,5 @@ tables={'TABLE1':(['Estimate date','Sensitivity for rest of year ($1 of oil)','B
   ['$83','±$0','±0','0%'],
   ['$93','+$10','about +55 bn yen ($342 mn)','about +14%'],
   ['$103','+$20','about +110 bn yen ($683 mn)','about +28%']])},
-figcap={'FIG1':'Figure 1. INPEX net-profit sensitivity per $1 of crude: remaining-year effect at each estimate date (data: INPEX first-half FY2026 results briefing data book)'},
+figcap={'FIG2':'Figure 2. Change in 2027 net profit by average Brent price (vs $83, at 5.5 bn yen per $1): sensitivity analysis (values from Table 2, converted to $ million)','FIG1':'Figure 1. INPEX net-profit sensitivity per $1 of crude: remaining-year effect at each estimate date (data: INPEX first-half FY2026 results briefing data book)'},
 credit='Charts and header image by YUKI CAPITAL. This is the author\'s own record, not investment advice. Rate: 1 USD = 160.94 JPY (as of Dec 7, 2026).')

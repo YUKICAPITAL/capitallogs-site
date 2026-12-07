@@ -61,7 +61,7 @@ def build(J,lang,tpl,img_rel):
         b.append(f'<h2>{html.escape(h)}</h2>')
         for p in ps:
             if p in T['tables']: b.append(table(*T['tables'][p]))
-            elif p in T['figcap']: b.append(f'<figure><img width="1500" height="840" src="{up}images/articles/{slug}/chart-{lang}.png" alt="chart"><figcaption>{html.escape(T["figcap"][p])}</figcaption></figure>')
+            elif p in T['figcap']: b.append(f'<figure><img width="1500" height="840" src="{up}images/articles/{slug}/chart{"" if p=="FIG1" else p[3:]}-{lang}.png" alt="chart"><figcaption>{html.escape(T["figcap"][p])}</figcaption></figure>')
             else: b.append(f'<p>{html.escape(p)}</p>')
     b.append(f'<h2>{L[2]}</h2><ol class="src">'+''.join(f'<li>{html.escape(t)} <a href="{u}" rel="noopener">{u}</a></li>' for t,u in J['sources'])+'</ol>')
     b.append(f'<p class="muted" style="font-size:12px">{html.escape(T["credit"])}</p>')

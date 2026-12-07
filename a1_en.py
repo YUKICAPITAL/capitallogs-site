@@ -28,6 +28,7 @@ secs=[
  ('Sensitivity analysis',[
   'How much a hike hits a household depends heavily on how much it owes. For a new 35-year equal-payment loan, I calculated how much the monthly payment rises when the rate goes up 0.25 points, varying both the loan size and the starting rate three ways.',
   'TABLE2',
+  'FIG2',
   'Someone borrowing 40 million yen at 1.0% would pay about 4,720 yen more per month after a 0.25-point rise. Someone holding 10 million yen in ordinary savings would earn 10,000 yen more per year (before tax) from a 0.10-point rise, about 833 yen a month.',
   'From the same 0.25-point hike, borrowers\' costs rise faster and by far more than savers\' income.',
   'On the deposit side, savers holding 3, 10 or 30 million yen in ordinary savings earn 3,000, 10,000 or 30,000 yen more a year before tax from a 0.10-point rise. After tax, it is about 80% of that.']),
@@ -52,5 +53,5 @@ tables={'TABLE1':(['BOJ decision (policy rate)','Ordinary savings rate (effectiv
  [['20 million yen ($124,000)','+2,300 yen/month','+2,360 yen/month','+2,420 yen/month'],
   ['40 million yen ($249,000)','+4,600 yen/month','+4,720 yen/month','+4,839 yen/month'],
   ['60 million yen ($373,000)','+6,901 yen/month','+7,080 yen/month','+7,259 yen/month']])},
-figcap={'FIG1':'Figure 1. Days from each BOJ hike to MUFG Bank\'s new ordinary savings rate and to the variable mortgage base-rate review (data: Bank of Japan, MUFG Bank)'},
+figcap={'FIG2':'Figure 2. Increase in monthly payment from a 0.25-point rate rise (35 years, equal payments): sensitivity across three loan sizes and three starting rates (values from Table 2)','FIG1':'Figure 1. Days from each BOJ hike to MUFG Bank\'s new ordinary savings rate and to the variable mortgage base-rate review (data: Bank of Japan, MUFG Bank)'},
 credit='Charts and header image by YUKI CAPITAL. This is the author\'s own record, not investment advice. Rate: 1 USD = 160.94 JPY (as of Dec 7, 2026).')
