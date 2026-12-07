@@ -107,6 +107,25 @@ def f_trend(_):
     f=W+'trend_x.txt'
     return [] if os.path.exists(f) and TODAY in open(f,encoding='utf-8').readline() else [('trend_x.txt','当日の X のトレンドが無い')]
 
+def f_daily_counts(_):
+    # 12/7 継続事項308：毎日 note 2本・サイト記事2本
+    import json as _j
+    sj='/home/claude/capitallogs-site/data/site.json'
+    if not os.path.exists(sj): return [('site.json','無い')]
+    d=_j.load(open(sj,encoding='utf-8')); out=[]
+    na=sum(1 for a in d.get('articles',[]) if a.get('date')==TODAY)
+    if na<2: out.append(('サイト記事',f'当日 {na} 本（2本）'))
+    nn=sum(1 for f in ('note1.md','note2.md') if os.path.exists(W+f))
+    if nn<2: out.append(('note',f'当日の原稿 {nn} 本（2本）'))
+    return out
+def f_weekday(_):
+    # 12/7 #524：曜日の作業が ro.json で済になっているか
+    import json as _j,datetime as _d
+    wd=(_d.datetime.now(_d.timezone.utc)+_d.timedelta(hours=9)).weekday()
+    need={0:['x_weekly','note_pv','profile'],4:['weekly_report']}.get(wd,[])
+    ro=_j.load(open(W+'ro.json')) if os.path.exists(W+'ro.json') else {}
+    return [(k,'曜日の作業が未済') for k in need if not ro.get(k)]
+
 RULES=[
  # 便・候補（q）
  ('#499','q','便・候補をコードブロックで送る',f_fence,x_fence),
@@ -124,6 +143,8 @@ RULES=[
  ('#475','posts','投稿の本文に note の URL・「noteに書いた」（告知 N を除く）',f_note_url_in_post,None),
  ('#515','posts','CSV の評価レートで換算',f_rate_csv,None),
  ('#516','posts','サイト記事の自作の図が2枚未満',f_site_charts,None),
+ ('#508・継続308','posts','note 2本・サイト記事2本が当日そろっていない',f_daily_counts,None),
+ ('#524','report','曜日の作業（月：X 上位下位・note PV・プロフィール／金：週報）が未済',f_weekday,None),
  ('#265・#326','posts','サイトの日々の更新（site.json の updated・毎日の記録）が当日でない',f_site_daily,None),
  # note
  ('#521','note','note の本文が敬体（です・ます）',f_keitai,None),
@@ -211,6 +232,8 @@ NO_TOOL={
  '#278':'容量の上限：size.py（対策234）',
  '#99':'監査前の共有：gate.py post（関所を通らないと投稿できない）',
  '#294':'待たせる言葉：selfcheck report・q',
+ '#510':'便1で「今日」を聞く：指示欄に便1の全文（12/7 本人が貼った）＋selfcheck q',
+ '#524':'月曜の作業の未実施：ro.py に曜日の項目・selfcheck report（#524）',
  '#523':'便2に返信案を入れない：selfcheck q（replies.txt）・ro.py reply（送った status URL か「返信なし」）',
 }
 
@@ -224,7 +247,10 @@ def run(kind,path=None,fix=False):
     for r in RULES:
         if r[1]!=kind: continue
         num,_,name,find,repair=r
-        if kind=='posts' and find in (f_rate_csv,f_site_charts,f_site_daily):
+        if find is f_weekday:
+            for h in find(None): print('NG',num,name,'←',h); bad+=1
+            continue
+        if kind=='posts' and find in (f_rate_csv,f_site_charts,f_site_daily,f_daily_counts):
             hits=find(None)
             for h in hits: print('NG',num,name,'←',h); bad+=1
             continue

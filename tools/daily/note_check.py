@@ -10,6 +10,8 @@ C=[('字数 2,500〜3,000',2500<=len(body)<=3000,len(body)),('見出し 5〜7',5
    ('X への導線','x.com/capitallogs' in t or 'twitter.com/capitallogs' in t or '@capitallogs' in t,''),
    ('同じマガジンの記事 2本',len(re.findall(r'note\.com/\S+/n/n\w+',mag))>=2,len(re.findall(r'note\.com/\S+/n/n\w+',mag))),
    ('時系列の書き出し 0',not re.search(r'^(\d+時|朝|その後|それから)',body,re.M),''),
+   # 12/7 継続事項311：株価チャートの埋め込み（$TICKER か ^コード の単独行）1〜2個
+   ('株価チャート 1〜2',1<=len(re.findall(r'^(\$[A-Z.]{1,6}|\^[0-9A-Z]{3,5})\s*$',t,re.M))<=2,len(re.findall(r'^(\$[A-Z.]{1,6}|\^[0-9A-Z]{3,5})\s*$',t,re.M))),
    # 対策303：note も「だ・である」。敬体（です・ます）0件。免責の定型文だけは除く（24 #521・12/6 の note 2本が敬体だった）
    ('敬体 0（だ・である）',not re.findall(r'(です|ます|でした|ました|ません|でしょう)[。」）]',body.replace('本記事は筆者自身の記録であり、投資助言ではありません。投資判断はご自身の責任で行ってください。','')),len(re.findall(r'(です|ます|でした|ました|ません|でしょう)[。」）]',body.replace('本記事は筆者自身の記録であり、投資助言ではありません。投資判断はご自身の責任で行ってください。',''))))]
 for k,ok,v in C: print(('OK ' if ok else 'NG ')+k,v)

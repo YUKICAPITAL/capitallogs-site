@@ -30,10 +30,15 @@ ITEMS=[
 ('n1','note告知 N1（公開確認の後）'),('n2','note告知 N2 予約 20:05'),
 ('p7','フェーズ7 プロジェクトと archive の両方'),
 ]
+# 12/7 #524：曜日の作業（継続事項294・314・26 PRODUCT 0章(d)）を ITEMS に足す。済にしないと gate.py report が「できなかったこと」に書かせる
+_WD=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).weekday()
+if _WD==0: ITEMS+=[('x_weekly','月曜：X の先週の上位・下位の比較（継続事項314）'),('note_pv','月曜：note の週の PV 上位3本を 23 FORECAST LOG へ（26 PRODUCT 0章(d)）'),('profile','月曜：プロフィール P1〜P3 の確認')]
+if _WD==4: ITEMS+=[('weekly_report','金曜：週報（継続事項294）')]
 d=json.load(open(F)) if os.path.exists(F) else {}
 c=sys.argv[1] if len(sys.argv)>1 else 'check'
 if c=='init':
-    if not d or d.get('_date')!=TODAY: d={k:None for k,_ in ITEMS}; d['_date']=TODAY; json.dump(d,open(F,'w'),ensure_ascii=False)
+    if not d or d.get('_date')!=TODAY: d={k:None for k,_ in ITEMS}
+    for k,_ in ITEMS: d.setdefault(k,None); d['_date']=TODAY; json.dump(d,open(F,'w'),ensure_ascii=False)
     print('ro init',d['_date'],len(ITEMS),'項目')
 elif c=='done':
     k,ev=sys.argv[2],' '.join(sys.argv[3:])
