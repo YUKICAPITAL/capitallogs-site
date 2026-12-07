@@ -1009,7 +1009,8 @@
     "site": {
       "visits_24h": 6,
       "pv_24h": 12,
-      "visits_7d": null
+      "visits_7d": null,
+      "at": "2026-11-24"
     },
     "daily": {
       "dates": [

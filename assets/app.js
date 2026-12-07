@@ -37,8 +37,10 @@
   var loadLive=function(){ if(!$('site-visits')) return; fetch(API+'/s',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){ if(j&&j.generated_at){LIVE=j; if(LAST) render(LAST);} }).catch(function(){}) };
   var siteNow=function(M){
     if(LIVE&&Date.now()-Date.parse(LIVE.generated_at)<FRESH) return {v24:LIVE.h24.visitors,pv24:LIVE.h24.pv,pv7:LIVE.d7.pv,pv28:LIVE.d28.pv,src:LIVE.sources_7d||[]};
-    var S=M.site||{}, at=S.at?Date.parse(String(S.at).replace(' ','T')+'+09:00'):NaN;
-    if(S.visits_24h!=null&&Date.now()-at<FRESH){ var r=(M.impressions.rows||[]).filter(function(x){return x.name==='サイト'})[0]||{}; return {v24:S.visits_24h,pv24:S.pv_24h,pv7:r.d7,pv28:r.d28,src:[]}; }
+    // 記録係が読めないときも空欄にしない：最後に取れた値を「M/D 時点」付きで出す（2026-12-07 本人指摘）
+    var S=M.site||{}, at=S.at?Date.parse(String(S.at).replace(' ','T')+(String(S.at).length>10?'':'T00:00')+'+09:00'):NaN;
+    if(S.visits_24h!=null){ var r=(M.impressions.rows||[]).filter(function(x){return x.name==='サイト'})[0]||{}; var old=!(Date.now()-at<FRESH), dt=isNaN(at)?null:new Date(at+9*3600e3);
+      return {v24:S.visits_24h,pv24:S.pv_24h,pv7:r.d7,pv28:r.d28,src:[],asof:old&&dt?(dt.getUTCMonth()+1)+'/'+dt.getUTCDate():null}; }
     return null;
   };
   fetch(ROOT+'data/site.json',{cache:'no-store'}).then(function(r){return r.json()}).then(render).then(ready).catch(function(e){console.error(e);ready()});
@@ -114,7 +116,7 @@
     var M=d.media;
     $('media-upd').textContent=M.updated?T.media_upd+M.updated:T.media_upd_na;
     var SN=siteNow(M);
-    $('site-visits').textContent=SN?fmt(SN.v24):T.media_counting;
+    $('site-visits').textContent=SN?fmt(SN.v24)+(SN.asof?T.media_asof.replace('%s',SN.asof):''):T.media_counting;
     $('site-pv').innerHTML=SN?esc(T.media_pv+fmt(SN.pv24))+(SN.src.length?'<br>'+esc(T.media_src7+SN.src.slice(0,4).map(function(x){return (T['src_'+x.src]||x.src)+' '+fmt(x.visitors)}).join('／')):''):'';
     var I0=M.impressions||{rows:[]}, I={rows:I0.rows.map(function(r){ if(r.name!=='サイト') return r; var c={}; for(var k in r) c[k]=r[k]; c.d7=SN?SN.pv7:null; c.d28=SN?SN.pv28:null; c.na=!SN; return c; })};
     I.total_d7=I.rows.reduce(function(a,r){return a+(r.d7||0)},0); I.total_d28=I.rows.reduce(function(a,r){return a+(r.d28||0)},0);
