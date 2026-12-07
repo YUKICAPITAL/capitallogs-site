@@ -44,6 +44,30 @@ def f_overlap(t):
             sh=a & toks(p)
             if len(sh)>=2: out.append((i,l[:30]+' ／過去「'+p[:24]+'」と '+'・'.join(sorted(sh)[:3]))); break
     return out
+def f_reply_in_b2(t):
+    # 12/7 #523：便1の直後に to: で見つけた返信（work/replies.txt）を、便2で全部（相手・原文・訳・元の投稿の URL つき）聞く
+    if '便2' not in t: return []
+    f=W+'replies.txt'
+    if not os.path.exists(f): return [('replies.txt','便1の直後の to: 検索の結果が無い（返信が無い日は「返信なし」と1行）')]
+    rows=[l.strip() for l in open(f,encoding='utf-8') if l.strip() and not l.startswith('#')]
+    if rows and rows[0].startswith('返信なし'): return []
+    out=[]
+    for r in rows:
+        h=re.search(r'@\w+',r)
+        if h and h.group(0) not in t: out.append(('返信案',h.group(0)+' を便2に入れていない'))
+    if rows and not re.search(r'原文',t): out.append(('返信案','相手の原文が無い'))
+    if rows and not re.search(r'訳',t): out.append(('返信案','日本語訳が無い'))
+    return out
+def f_wait_words(t): return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'少しお時間|お時間をいただ|少々お待ち|[0-9０-９]+分ほど|[0-9０-９]+分で|早めに|しばらく|これから作業|作業を開始します|準備ができ次第|作成に入ります',l)]
+def f_site_daily(_):
+    out=[]
+    try:
+        d=json.load(open(S+'data/site.json'))
+        if not str(d.get('updated','')).startswith(TODAY): out.append(('site.json','updated が当日でない：'+str(d.get('updated'))))
+        a=d.get('archive') or []
+        if a and a[0].get('date')!=TODAY and datetime.datetime.strptime(TODAY,'%Y-%m-%d').weekday()<5: out.append(('site.json','毎日の記録（archive）の先頭が当日でない'))
+    except Exception as e: out.append(('site.json',str(e)[:40]))
+    return out
 def f_cn_date(t): return re.findall(r'\d{4}年12月0\d日|(?<!\d)\d+月0\d日',t)
 def x_cn_date(t): return re.sub(r'(\d+)月0(\d)日',r'\1月\2日',t)
 def f_yueyue(t): return re.findall(r'约[为合]?约|超过约|约为约',t)
@@ -91,6 +115,7 @@ RULES=[
  ('#495・#510','q','便1で「今日」を聞く',f_today,None),
  ('#494','q','土日祝に CSV を求める',f_csv_weekend,None),
  ('#378・#399','q','note・サイトの候補が過去の題と主題が重なる',f_overlap,None),
+ ('#523','q','便2に返信案を入れない（replies.txt の全件・原文・訳）',f_reply_in_b2,None),
  ('#511','q','X のトレンドを取らずにトレンドの便を出す',lambda t: f_trend(t) if 'トレンド' in t else [],None),
  # 投稿（posts：英中の json）
  ('#519','posts','中国語の日付の0埋め（12月07日）',f_cn_date,x_cn_date),
@@ -99,6 +124,7 @@ RULES=[
  ('#475','posts','投稿の本文に note の URL・「noteに書いた」（告知 N を除く）',f_note_url_in_post,None),
  ('#515','posts','CSV の評価レートで換算',f_rate_csv,None),
  ('#516','posts','サイト記事の自作の図が2枚未満',f_site_charts,None),
+ ('#265・#326','posts','サイトの日々の更新（site.json の updated・毎日の記録）が当日でない',f_site_daily,None),
  # note
  ('#521','note','note の本文が敬体（です・ます）',f_keitai,None),
  ('#521','note','note の末尾が「よければ…ご覧ください」',f_note_footer,x_note_footer),
@@ -109,6 +135,8 @@ RULES=[
  ('#458','report','返信案に文脈（原文・訳・元の投稿の URL）が無い',f_reply_ctx,None),
  ('#481','report','残りがあるのに「すべて終わった」',f_allok,None),
  ('#522','report','最終行が「？」で終わらない',f_lastq,None),
+ ('#60・#294','report','待たせる言葉・所要時間（少々お待ち・N分ほど ほか）',f_wait_words,None),
+ ('#60・#294','q','待たせる言葉・所要時間（少々お待ち・N分ほど ほか）',f_wait_words,None),
 ]
 # 道具では止められず、手順と本人の設定で止めるもの（番号と理由。coverage はここにある番号も「対策あり」と数える）
 NO_TOOL={
@@ -154,6 +182,36 @@ NO_TOOL={
  '#436':'後回し：selfcheck report',
  '#447':'返信の英語：selfcheck report・jcheck.py',
  '#458':'返信案の文脈：selfcheck report',
+ # 24 の再発系列（各系列の最新の番号）。12/7 の点検で系列ごとに止めを確かめた
+ '#156':'ファイル名のアンダースコア：本体は project_write の path（実名）で書く。納品ファイルを作らない（対策122・163）',
+ '#368':'投稿の引数の手入力：arg.py の出力だけ（対策225・254）＋投稿後の照合（対策302）',
+ '#169':'メッセージの閉じ方：selfcheck report（最終行「？」）',
+ '#171':'数値・文意の検算：fix.py・conv.py（対策173・251）',
+ '#138':'反転構文：p_core の add()（対策136）',
+ '#198':'採番の衝突：00 起動パック 12章（24 本体と最新の記録の両方の最大値）',
+ '#263':'旧手順の残存：stale.py（対策227）',
+ '#356':'外国語の判定：scan.py・scan_extra.py・gate post（対策259）＋selfcheck posts（约・指针・日付）',
+ '#184':'投稿の分割：対策175（1返信1本・nx.sh）',
+ '#158':'投稿番号と種別の表示：05 POST 出力形式（本文は会話に出さない）',
+ '#335':'工程を止める・省く：ro.py・gate.py report（残りは「できなかったこと」）',
+ '#321':'工程の順番：ro.py の順・gate.py post（サイトの図・日々の更新を投稿の前に確かめる）',
+ '#357':'返信の言語：selfcheck report・jcheck.py',
+ '#227':'返信が長い：00 起動パック 9章（原則5行）',
+ '#233':'ニュースのプール不足：04 NEWS 1-1 の7（未達と明記）',
+ '#281':'前日の記録の欠落：00 起動パック 2′（本体へ写していない記録を先に写す）',
+ '#255':'成果物が画面に届かない：SendUserMessage（対策222）',
+ '#252':'サブエージェントに材料が届かない：対策219',
+ '#260':'料理名：p_core・scan.py（対策226）',
+ '#360':'note の公開設定：build.py（note の画像が空なら止まる｜対策252）・API の eyecatch（対策250）',
+ '#245':'日記の写真：x-images へ git push（10/19 解消）',
+ '#264':'聞き間違い：対策229（決め台詞は復唱）',
+ '#363':'getproj が使えない：start.sh（tools）・00 起動パック 2（mirror）',
+ '#325':'サイトのフリー素材の再利用：31 SITE 3章（記録）',
+ '#311':'note の質：ov.py・note_check.py・claude/39（対策233・236・242）',
+ '#278':'容量の上限：size.py（対策234）',
+ '#99':'監査前の共有：gate.py post（関所を通らないと投稿できない）',
+ '#294':'待たせる言葉：selfcheck report・q',
+ '#523':'便2に返信案を入れない：selfcheck q（replies.txt）・ro.py reply（送った status URL か「返信なし」）',
 }
 
 def run(kind,path=None,fix=False):
@@ -166,7 +224,7 @@ def run(kind,path=None,fix=False):
     for r in RULES:
         if r[1]!=kind: continue
         num,_,name,find,repair=r
-        if kind=='posts' and find in (f_rate_csv,f_site_charts):
+        if kind=='posts' and find in (f_rate_csv,f_site_charts,f_site_daily):
             hits=find(None)
             for h in hits: print('NG',num,name,'←',h); bad+=1
             continue

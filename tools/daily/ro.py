@@ -42,6 +42,9 @@ elif c=='done':
     if k=='img1' and not ev.startswith('対象外（') and not os.path.exists('/home/claude/work/img_1.txt'): sys.exit('STOP: img_1.txt が無い。graph.py を先に（土日祝・お休みの日は「対象外（土日祝の資本枠）」）')
     # 12/6 対策297：朝の確認は中身の証拠が無いと済にできない
     if k=='reply' and not re.search(r'to:|status/',ev): sys.exit('STOP: reply は to: 検索の結果（件数・時刻）か送った返信の status URL を書く')
+    # 12/7 #523：返信は「送った」か「返信なし」でなければ済にしない（承認待ちのまま投稿に進まない）
+    if k=='reply' and not re.search(r'(YUKICAPITAL\w*|capitallogs)/status/\d+|返信なし',ev): sys.exit('STOP: reply は送った返信の status URL（自分のアカウント）か「返信なし」。案を便2で聞き、OK を受けたら投稿の前に送る（#523）')
+    if k=='reply' and re.search(r'承認待ち|未送信',ev): sys.exit('STOP: 承認待ち・未送信の返信があるうちは済にしない（#523）')
     if k=='pre' and not re.search(r'マガジン|magazine',ev): sys.exit('STOP: pre は マガジン・Cloudflare・X の確認結果を書く')
     # 12/7 対策299〜301
     W='/home/claude/work/'
