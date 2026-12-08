@@ -27,6 +27,7 @@ else: t=json.load(open('/home/claude/work/'+('en.json' if l=='en' else 'cn.json'
 # 対策259：中国語の「约」の重なりを止める（24 #474）
 import re
 if l=='zh' and re.search(r'约[为合]?约|超过约|约为约',t): sys.exit('STOP: 约の重なり（#474）')
+if l in('en','zh') and re.search(r'yuki-capital\.com/articles/',t): sys.exit('STOP: 英中のサイト告知が日本語版の記事を指している。/'+('en' if l=='en' else 'zh')+'/articles/ に直して gate.py post から（#534）')
 # 対策281：中国語の固定訳（24 #480）
 for bad,good in (('指针','指南'),):
     if l=='zh' and bad in t: sys.exit('STOP: 中国語「'+bad+'」は「'+good+'」（対策281・#480）')
