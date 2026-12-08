@@ -79,6 +79,9 @@ def f_keitai(t):
 def f_note_footer(t): return re.findall(r'よければ[^。\n]*ご覧ください。?',t)
 def x_note_footer(t): return re.sub(r'よければ[^。\n]*ご覧ください。?','日々の数字と判断は、Xで記録している。x.com/capitallogs',t)
 def f_note_url_in_post(t): return re.findall(r'note\.com/capitallogs/n/\w+|noteに(書いた|まとめた)',t)
+def _is_zh(t): return len(re.findall(r'[\u4e00-\u9fff]',t))>200
+def f_site_lang(t): return re.findall(r'yuki-capital\.com/articles/[\w-]+/?',t)  # 英中の告知が日本語版の記事を指す（12/8 #534）
+def x_site_lang(t): return re.sub(r'yuki-capital\.com/articles/', 'yuki-capital.com/'+('zh' if _is_zh(t) else 'en')+'/articles/', t)
 def f_stopask(t): return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'続けますか|続けてよい|続けても(よ|いい)|新しい会話で|別の会話で|ここで(一旦|いったん)?(区切|止め)|一旦止め|いったん止め|続きは次',l) and not re.search(r'本人「|#531|対策306',l)]
 def f_postpone(t): return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'明日(やり|に回|の朝に)|後で(やり|対応)|後回し|持ち越',l) and not re.search(r'本人「|できなかった|次の起動|翌朝の起動',l)]
 def f_reply_ctx(t):
@@ -138,6 +141,7 @@ RULES=[
  ('#523','q','便2に返信案を入れない（replies.txt の全件・原文・訳）',f_reply_in_b2,None),
  ('#511','q','X のトレンドを取らずにトレンドの便を出す',lambda t: f_trend(t) if 'トレンド' in t else [],None),
  # 投稿（posts：英中の json）
+ ('#534','posts','英中のサイト告知が日本語版の記事を指す（/en/・/zh/ に直す）',f_site_lang,x_site_lang),
  ('#519','posts','中国語の日付の0埋め（12月07日）',f_cn_date,x_cn_date),
  ('#343・#474','posts','中国語の「约」の重なり',f_yueyue,x_yueyue),
  ('#480','posts','中国語の誤訳「指针」（指南）',f_zhizhen,x_zhizhen),
