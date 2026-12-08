@@ -29,7 +29,7 @@ ITEMS=[
 ('x','X 3言語 全本（runs_all.txt の本数）'),
 ('n1','note告知 N1（公開確認の後）'),('n2','note告知 N2 予約 20:05'),
 ('p7','フェーズ7 プロジェクトと archive の両方'),
-('wake','翌朝 8:16 にこの会話を起こす予約（send_later）を入れた。証拠は trig_… と翌日の日付（12/8 本人「クロム見れば良くない？」・claude/61）'),
+('wake','翌朝 8:16 の朝の準備（Chrome）が予約済み（list_triggers で確認。無ければこの会話から入れる）。証拠は trig_… と翌日の日付（12/8 本人「クロム見れば良くない？」・claude/61）'),
 ]
 # 12/7 #524：曜日の作業（継続事項294・314・26 PRODUCT 0章(d)）を ITEMS に足す。済にしないと gate.py report が「できなかったこと」に書かせる
 _WD=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).weekday()
