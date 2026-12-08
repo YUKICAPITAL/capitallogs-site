@@ -46,7 +46,7 @@ def build(J,lang,tpl,img_rel):
     head=re.sub(r'<script type="application/ld\+json">.*?</script>','',head,flags=re.S)
     cats=J['cats']; nm={'ja':'name','en':'name_en','zh':'name_zh'}[lang]
     chips=''.join(f'<span class="chip">{TAGS[c][nm]}</span>' for c in cats)
-    dlabel={'ja':'2026年12月7日','en':'December 7, 2026','zh':'2026年12月7日'}[lang]
+    dlabel={'ja':'2026年12月8日','en':'December 8, 2026','zh':'2026年12月8日'}[lang]
     sw=f'<span class="langsw" style="margin-left:auto"><a href="{up}articles/{slug}/" data-setlang="ja"{" class=\"on\"" if lang=="ja" else ""}>日本語</a><a href="{up}en/articles/{slug}/" data-setlang="en"{" class=\"on\"" if lang=="en" else ""}>EN</a><a href="{up}zh/articles/{slug}/" data-setlang="zh"{" class=\"on\"" if lang=="zh" else ""}>中文</a></span>'
     L={'ja':('結論','最新の判断は X で毎日 → ','参考文献','日々の数字と判断は X で、経営者としての実感は note で書いている。','Xで毎日の数字を見る','写真・図：YUKI CAPITAL'),
        'en':('Key points','Daily decisions on X → ','References','Daily numbers and decisions are on X; my sense as a business owner is on note.','See the daily numbers on X','Image: YUKI CAPITAL'),
@@ -71,7 +71,7 @@ def build(J,lang,tpl,img_rel):
     d=f'{SITE}/{pre}articles/{slug}'; os.makedirs(d,exist_ok=True)
     open(f'{d}/index.html','w',encoding='utf-8').write(out)
     return len(re.sub(r'\s','',re.sub(r'<[^>]+>','',out[out.index('<h1>'):out.index(L[2]) ])))
-for n in ('a1','a2'):
+for n in ('b1','b2'):
     J=load(f'{n}_ja.py'); 
     for lang in ('ja','en','zh'):
         T=load(f'{n}_{lang}.py'); 
