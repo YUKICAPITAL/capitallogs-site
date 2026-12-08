@@ -60,7 +60,7 @@ elif sys.argv[1]=='report':
     if c: ng.append('selfcheck report：直せないミスが残っている')
     rep=open(R,encoding='utf-8').read()
     c,o=sh(f'python3 {T}ro.py check')
-    rest=[l[4:].split(' ',1) for l in o.split('\n') if l.startswith('[ ] ')]
+    rest=[l[4:].split(' ',1) for l in o.split('\n') if l.startswith('[ ] ') and not l.startswith('[ ] jcheck')]  # jcheck は gate report の OK で済にするので数えない（12/8 循環の修正）
     miss=[k for k,t in rest if t.split('（')[0][:8] not in rep and k not in rep]
     if rest and 'できなかったこと' not in rep: ng.append('残りがあるのに「できなかったこと」が無い')
     if miss: ng.append('「できなかったこと」に書いていない残り：'+'・'.join(miss))
