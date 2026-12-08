@@ -79,6 +79,7 @@ def f_keitai(t):
 def f_note_footer(t): return re.findall(r'よければ[^。\n]*ご覧ください。?',t)
 def x_note_footer(t): return re.sub(r'よければ[^。\n]*ご覧ください。?','日々の数字と判断は、Xで記録している。x.com/capitallogs',t)
 def f_note_url_in_post(t): return re.findall(r'note\.com/capitallogs/n/\w+|noteに(書いた|まとめた)',t)
+def f_stopask(t): return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'続けますか|続けてよい|続けても(よ|いい)|新しい会話で|別の会話で|ここで(一旦|いったん)?(区切|止め)|一旦止め|いったん止め|続きは次',l) and not re.search(r'本人「|#531|対策306',l)]
 def f_postpone(t): return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'明日(やり|に回|の朝に)|後で(やり|対応)|後回し|持ち越',l) and not re.search(r'本人「|できなかった|次の起動|翌朝の起動',l)]
 def f_reply_ctx(t):
     if not re.search(r'返信案',t): return []
@@ -153,6 +154,8 @@ RULES=[
  ('#395・#447','report','報告に英語の文',f_english,None),
  ('#512','report','会社の Mac・デスクトップアプリの提案',f_desk,x_desk),
  ('#436','report','承認①の範囲を明日・後回しにする',f_postpone,None),
+ ('#531','report','承認①の後に手を止めて続けるかを聞く・新しい会話を提案する',f_stopask,None),
+ ('#531','q','承認①の後に手を止めて続けるかを聞く・新しい会話を提案する',f_stopask,None),
  ('#458','report','返信案に文脈（原文・訳・元の投稿の URL）が無い',f_reply_ctx,None),
  ('#481','report','残りがあるのに「すべて終わった」',f_allok,None),
  ('#522','report','最終行が「？」で終わらない',f_lastq,None),
@@ -201,6 +204,14 @@ NO_TOOL={
  '#378':'候補の主題の重なり：selfcheck q（過去の題と照合）',
  '#395':'報告の英語：selfcheck report・jcheck.py',
  '#436':'後回し：selfcheck report',
+ '#525':'便1の直後の Chrome の取得：ro.py trend・pre・prevcnt・reply が済でないと gate.py post が止まる（対策297・305）',
+ '#526':'便2の遅さ：00 起動パック 0章 0′・対策305（便2の下書きを便1の返信の中で qcheck に通す）',
+ '#527':'答え済みの聞き直し：answered.txt＋qcheck.py（対策300）',
+ '#528':'返信案の言い方：継続事項340（敬語・押し売りの締めなし）。selfcheck は定型の締めの語を数えない＝手順',
+ '#529':'前日比の要因：fix.py の内訳と CSV の基準日（手順）',
+ '#530':'返信の往復：from:capitallogs to:相手 の検索（手順・00 起動パック 0′）',
+ '#532':'継続事項の採番の衝突：00 起動パック 12章（12 本体と最新の記録の両方の最大値）',
+ '#533':'IFTTT の一時的な失敗（環境）：Chrome で未投稿を確かめて再送（対策216）',
  '#447':'返信の英語：selfcheck report・jcheck.py',
  '#458':'返信案の文脈：selfcheck report',
  # 24 の再発系列（各系列の最新の番号）。12/7 の点検で系列ごとに止めを確かめた
