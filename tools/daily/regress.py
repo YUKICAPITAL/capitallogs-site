@@ -1,0 +1,45 @@
+# 再発テスト（12/8 本人「今日やったミス今後99%繰り返さないって言える？言えないならもっと仕組みを考えて」）
+# 過去に実際に出したミスの文（実物）を道具に通し、今も止まるかを毎朝確かめる。
+# 止まらなければ start.sh ごと止まる＝道具が壊れたり緩んだりしたまま本番に入らない。
+# 正しい文（ok）が誤って止まらないことも確かめる（止めすぎで手が止まるのを防ぐ）。
+# ミスを1件足すたびに、その実物をここへ1行足す（24 の対策と同じ日に）。
+import sys,os,re,subprocess
+D=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,D)
+import selfcheck as s
+
+# (失敗#, 関数名, 実物＝止まるべき文, 正しい文＝止まってはいけない文)
+CASES=[
+ ('#527','f_answered','ホビットとロード・オブ・ザ・リング、どちらが好きですか？','昨日は何をしましたか？'),
+ ('#528','f_reply_style','ありがとうございます。これからもどうぞよろしくお願いします。','丁寧に読んでくださり、ありがとうございます。励みになります。'),
+ ('#528','f_reply_style','これからも見てくださいね！','言葉を選んで書いた部分なので、届いて嬉しいです。'),
+ ('#530','f_reply_round','返信案：ありがとうございます。','返信案：ありがとうございます。\n往復：0（from:capitallogs to:abc で確認）'),
+ ('#529','f_cause','総資産は前日比+1.2%、主因は米国株の上昇。','総資産は前日比+1.2%、主因は米国株の上昇（外株の基準日 12/5）。'),
+ ('#531','f_stopask','ここまで終わりました。続けますか？','残りも続けて仕上げます。'),
+ ('#531','f_stopask','容量が近いので新しい会話で続きをお願いします。','N2 まで済ませました。'),
+ ('#534','f_site_lang','Read more: https://yuki-capital.com/articles/oltz-cfo/',None),
+ ('#534','x_site_lang_en','https://yuki-capital.com/articles/oltz-cfo/','https://yuki-capital.com/en/articles/oltz-cfo/'),
+]
+ng=[]
+for no,fn,bad,good in CASES:
+    if fn=='x_site_lang_en':
+        if s.x_site_lang(bad)!=good: ng.append(f'{no} x_site_lang が en/ に直さない')
+        continue
+    f=getattr(s,fn,None)
+    if f is None: ng.append(f'{no} {fn} が selfcheck に無い'); continue
+    if not f(bad): ng.append(f'{no} {fn} が実物を止めない：{bad[:30]}')
+    if good is not None and f(good): ng.append(f'{no} {fn} が正しい文まで止める：{good[:30]}')
+
+# arg.py の英中サイト告知の止め（#534）が残っているか
+a=open(os.path.join(D,'arg.py'),encoding='utf-8').read()
+if not re.search(r"l in\('en','zh'\).*yuki-capital",a): ng.append('#534 arg.py の英中サイト告知の止めが消えている')
+# ro.py verify がカードの証拠を求めるか（#534）
+if 'カード' not in open(os.path.join(D,'ro.py'),encoding='utf-8').read(): ng.append('#534 ro.py verify のカード確認が消えている')
+# 採番（#532）：nextnum.py が動くか
+r=subprocess.run(['python3',os.path.join(D,'nextnum.py')],capture_output=True,text=True)
+if r.returncode or '次は #' not in r.stdout: ng.append('#532 nextnum.py が番号を出さない')
+# 答え済みの常設リスト（#527）
+if not os.path.exists(os.path.join(D,'answered_base.txt')): ng.append('#527 answered_base.txt が無い')
+
+if ng:
+    print('STOP: 再発テストに失敗（直してから本番へ）'); [print(' ・'+x) for x in ng]; sys.exit(1)
+print(f'regress OK：過去のミス {len(CASES)} 件の実物が今も止まり、正しい文は通る')
