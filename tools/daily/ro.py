@@ -29,6 +29,7 @@ ITEMS=[
 ('x','X 3言語 全本（runs_all.txt の本数）'),
 ('n1','note告知 N1（公開確認の後）'),('n2','note告知 N2 予約 20:05'),
 ('p7','フェーズ7 プロジェクトと archive の両方'),
+('wake','翌朝 8:16 にこの会話を起こす予約（send_later）を入れた。証拠は trig_… と翌日の日付（12/8 本人「クロム見れば良くない？」・claude/61）'),
 ]
 # 12/7 #524：曜日の作業（継続事項294・314・26 PRODUCT 0章(d)）を ITEMS に足す。済にしないと gate.py report が「できなかったこと」に書かせる
 _WD=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).weekday()
@@ -51,6 +52,7 @@ elif c=='done':
     if k=='reply' and not re.search(r'(YUKICAPITAL\w*|capitallogs)/status/\d+|返信なし',ev): sys.exit('STOP: reply は送った返信の status URL（自分のアカウント）か「返信なし」。案を便2で聞き、OK を受けたら投稿の前に送る（#523）')
     if k=='reply' and re.search(r'承認待ち|未送信',ev): sys.exit('STOP: 承認待ち・未送信の返信があるうちは済にしない（#523）')
     if k=='verify' and not re.search(r'カード',ev): sys.exit('STOP: verify は告知のカード（英中は /en/・/zh/ の記事の題）を Chrome で見た結果も書く（#534）')
+    if k=='wake' and not re.search(r'trig_\w+.*\d{4}-\d{2}-\d{2}|\d{4}-\d{2}-\d{2}.*trig_\w+',ev): sys.exit('STOP: wake は send_later の trigger_id（trig_…）と翌朝の日付を書く（claude/61）')
     if k=='pre' and not re.search(r'マガジン|magazine',ev): sys.exit('STOP: pre は マガジン・Cloudflare・X の確認結果を書く')
     # 12/7 対策299〜301
     W='/home/claude/work/'
