@@ -13,8 +13,10 @@ W='/home/claude/work/'; S=W+'site/'
 TODAY=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
 DISCL='本記事は筆者自身の記録であり、投資助言ではありません。投資判断はご自身の責任で行ってください。'
 def kw_answered():
-    f=W+'answered.txt'
-    return [l.strip() for l in open(f,encoding='utf-8') if l.strip() and not l.startswith('#')] if os.path.exists(f) else []
+    out=[]
+    for f in (W+'answered.txt', os.path.join(os.path.dirname(os.path.abspath(__file__)),'answered_base.txt'), W+'tools/answered_base.txt'):
+        if os.path.exists(f): out+=[l.strip() for l in open(f,encoding='utf-8') if l.strip() and not l.startswith('#')]
+    return sorted(set(out))
 def toks(s): return set(re.findall(r'[ァ-ヴー]{3,}|[一-龥]{2,}|[A-Za-z][A-Za-z0-9&.\-]{2,}',s))-{'する','理由','日本','円安','銀行','投資','会社','年間','今年','来年'}
 def past_titles():
     try:
@@ -82,6 +84,16 @@ def f_note_url_in_post(t): return re.findall(r'note\.com/capitallogs/n/\w+|note�
 def _is_zh(t): return len(re.findall(r'[\u4e00-\u9fff]',t))>200
 def f_site_lang(t): return re.findall(r'yuki-capital\.com/articles/[\w-]+/?',t)  # 英中の告知が日本語版の記事を指す（12/8 #534）
 def x_site_lang(t): return re.sub(r'yuki-capital\.com/articles/', 'yuki-capital.com/'+('zh' if _is_zh(t) else 'en')+'/articles/', t)
+def f_reply_style(t):
+    # 12/8 #528：返信案に押し売りの締め・定型の挨拶を入れない（継続事項340）
+    return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'これからも(どうぞ)?よろしく|これからも見て|見てくださいね|ぜひフォロー|フォローお願い|お待ちしております',l)]
+def f_reply_round(t):
+    # 12/8 #530：返信案には from:capitallogs to:相手 で数えた往復の回数を書く
+    if not re.search(r'返信案',t): return []
+    return [] if re.search(r'往復[：:]\s*(\d|なし（from)|from:\S+ to:',t) else [('返信案','往復の回数（from: to: で数えた結果）が無い')]
+def f_cause(t):
+    # 12/8 #529：前日比の要因を書くときは CSV の外株の基準日を添える
+    return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'前日比.*(主因|要因|の多くは|が効いた)',l) and '基準日' not in t]
 def f_stopask(t): return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'続けますか|続けてよい|続けても(よ|いい)|新しい会話で|別の会話で|ここで(一旦|いったん)?(区切|止め)|一旦止め|いったん止め|続きは次',l) and not re.search(r'本人「|#531|対策306',l)]
 def f_postpone(t): return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'明日(やり|に回|の朝に)|後で(やり|対応)|後回し|持ち越',l) and not re.search(r'本人「|できなかった|次の起動|翌朝の起動',l)]
 def f_reply_ctx(t):
@@ -139,6 +151,9 @@ RULES=[
  ('#494','q','土日祝に CSV を求める',f_csv_weekend,None),
  ('#378・#399','q','note・サイトの候補が過去の題と主題が重なる',f_overlap,None),
  ('#523','q','便2に返信案を入れない（replies.txt の全件・原文・訳）',f_reply_in_b2,None),
+ ('#528','q','返信案に押し売りの締め（これからもよろしく ほか）',f_reply_style,None),
+ ('#530','q','返信案に往復の回数（from: to:）が無い',f_reply_round,None),
+ ('#529','q','前日比の要因を書くのに CSV の基準日が無い',f_cause,None),
  ('#511','q','X のトレンドを取らずにトレンドの便を出す',lambda t: f_trend(t) if 'トレンド' in t else [],None),
  # 投稿（posts：英中の json）
  ('#534','posts','英中のサイト告知が日本語版の記事を指す（/en/・/zh/ に直す）',f_site_lang,x_site_lang),
@@ -211,9 +226,6 @@ NO_TOOL={
  '#525':'便1の直後の Chrome の取得：ro.py trend・pre・prevcnt・reply が済でないと gate.py post が止まる（対策297・305）',
  '#526':'便2の遅さ：00 起動パック 0章 0′・対策305（便2の下書きを便1の返信の中で qcheck に通す）',
  '#527':'答え済みの聞き直し：answered.txt＋qcheck.py（対策300）',
- '#528':'返信案の言い方：継続事項340（敬語・押し売りの締めなし）。selfcheck は定型の締めの語を数えない＝手順',
- '#529':'前日比の要因：fix.py の内訳と CSV の基準日（手順）',
- '#530':'返信の往復：from:capitallogs to:相手 の検索（手順・00 起動パック 0′）',
  '#532':'継続事項の採番の衝突：00 起動パック 12章（12 本体と最新の記録の両方の最大値）',
  '#533':'IFTTT の一時的な失敗（環境）：Chrome で未投稿を確かめて再送（対策216）',
  '#447':'返信の英語：selfcheck report・jcheck.py',

@@ -33,8 +33,11 @@ if 'トレンド' in t and not blocks: hit.append(('トレンド候補（対策2
 # 12/7 対策300：その日に答え済みの項目を聞き直さない（24 #513）。答えを受けたら work/answered.txt に1行1語で足す
 import os,datetime
 A='/home/claude/work/answered.txt'
-if os.path.exists(A):
-    for kw in [l.strip() for l in open(A,encoding='utf-8') if l.strip() and not l.startswith('#')]:
+_AK=[]
+for _f in (A, os.path.join(os.path.dirname(os.path.abspath(__file__)),'answered_base.txt')):
+    if os.path.exists(_f): _AK+=[l.strip() for l in open(_f,encoding='utf-8') if l.strip() and not l.startswith('#')]
+if _AK:
+    for kw in sorted(set(_AK)):
         for line in t.split('\n'):
             if kw in line and ('？' in line or '?' in line or 'ますか' in line or 'ですか' in line): hit.append(('答え済みの項目の聞き直し（対策300）',kw+' ← '+line.strip()[:30]))
 # 12/7 対策299：トレンド候補は、便1の直後にこの会話の Chrome で取った当日の X のトレンド（work/trend_x.txt・1行目に当日の日付）から作る（24 #511）
