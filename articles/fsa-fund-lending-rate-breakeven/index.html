@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>金融庁がファンドの貸金業参入を緩和へ。銀行以外の貸し手は、中小企業に何%で貸せば成り立つのか――利息制限法の上限15%と調達・貸倒れ・経費の3つで試算</title>
+<meta name="description" content="調達の費用4%・貸倒れ2%・経費2%・目標の利益3%を足すと、成り立つ金利は約11%になる。利息制限法の上限（元本100万円以上で年15%）の内側に収まる。 前提を3通りずつ動かすと、成り立つ金利は約7.5%から約16%まで広がる。最も厳し…">
+<meta property="og:title" content="金融庁がファンドの貸金業参入を緩和へ。銀行以外の貸し手は、中小企業に何%で貸せば成り立つのか――利息制限法の上限15%と調達・貸倒れ・経費の3つで試算">
+<meta property="og:description" content="調達の費用4%・貸倒れ2%・経費2%・目標の利益3%を足すと、成り立つ金利は約11%になる。利息制限法の上限（元本100万円以上で年15%）の内側に収まる。 前提を3通りずつ動かすと、成り立つ金利は約7.5%から約16%まで広がる。最も厳しい組み合わせでは、上限の15%を約1ポイント超え、事業として成り立たない。">
+<meta property="og:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/fsa-fund-lending-rate-breakeven/hero.jpg">
+<meta property="og:url" content="https://yuki-capital.com/articles/fsa-fund-lending-rate-breakeven/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@capitallogs">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/fsa-fund-lending-rate-breakeven/hero.jpg">
+<meta property="og:type" content="article">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+.art{max-width:760px;margin:0 auto;padding:24px 0 48px}
+.art .meta{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--muted)}
+.art h1{font-size:26px;line-height:1.45;margin:12px 0 16px}
+.art .lead{font-size:15px;line-height:1.9;color:var(--ink2);border-left:3px solid var(--accent);padding-left:14px;margin:0 0 20px}
+.art .lead p{margin:0}
+.art .card{padding:24px}
+.art h2{font-size:19px;margin:32px 0 12px;padding-top:4px}
+.art h2:first-child{margin-top:0}
+.art p{font-size:15.5px;line-height:2;margin:0 0 14px}
+.art figure{margin:20px 0;}
+.art figure img{width:100%;border-radius:12px;background:#fff}
+.art figcaption{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.6}
+.art .hero img{border-radius:18px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.art .tbl{overflow-x:auto;margin:12px 0 16px}
+.art table{border-collapse:collapse;font-size:13px;min-width:640px;width:100%}
+.art th,.art td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.art th{background:var(--accent-soft);font-weight:700}
+.art ol.src{font-size:12.5px;line-height:1.8;padding-left:18px;word-break:break-all}
+.art ol.src a{color:var(--accent)}
+.art .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.langsw{display:flex;gap:8px;font-size:12px}.langsw a{padding:4px 10px;border-radius:999px;background:var(--card)}.langsw a.on{background:var(--dark);color:#fff}
+@media(max-width:600px){.art h1{font-size:21px}.art .card{padding:18px}}
+</style>
+
+<!--seo-->
+<link rel="canonical" href="https://yuki-capital.com/articles/fsa-fund-lending-rate-breakeven/">
+<link rel="alternate" hreflang="ja" href="https://yuki-capital.com/articles/fsa-fund-lending-rate-breakeven/">
+<link rel="alternate" hreflang="en" href="https://yuki-capital.com/en/articles/fsa-fund-lending-rate-breakeven/">
+<link rel="alternate" hreflang="zh-Hans" href="https://yuki-capital.com/zh/articles/fsa-fund-lending-rate-breakeven/">
+<link rel="alternate" hreflang="x-default" href="https://yuki-capital.com/articles/fsa-fund-lending-rate-breakeven/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="YUKI CAPITAL">
+<meta property="article:published_time" content="2026-12-08">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "金融庁がファンドの貸金業参入を緩和へ。銀行以外の貸し手は、中小企業に何%で貸せば成り立つのか――利息制限法の上限15%と調達・貸倒れ・経費の3つで試算", "description": "金融庁が、ファンドなど銀行以外の担い手が貸金業に参入する条件を緩和する方針だと、NHKが伝えた。金融審議会の成長資金の作業部会で議論してきた内容である。 米国では、銀行ではないファンドが会社にお金を貸す「プライベートクレジット」が大きく育った。日本でも、銀行の審査に乗りにくい中小企業やスタートアップに、新しい出し手が現れるかもしれない。 本稿の問いは、銀行以外の貸し手が中小企業に貸すとき、何%の金", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "ja", "image": ["https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/fsa-fund-lending-rate-breakeven/hero.jpg"], "author": {"@type": "Person", "name": "YUKI CAPITAL", "url": "https://yuki-capital.com/"}, "publisher": {"@type": "Organization", "name": "YUKI CAPITAL", "logo": {"@type": "ImageObject", "url": "https://yuki-capital.com/images/icon.png"}}, "mainEntityOfPage": "https://yuki-capital.com/articles/fsa-fund-lending-rate-breakeven/", "keywords": ["金融・銀行", "実業"]}</script>
+<!--/seo-->
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a href="../../" class="brand"><img class="avatar" src="../../images/icon.png" alt=""><span>YUKI CAPITAL</span></a>
+<nav class="nav"><a href="../../articles/" class="primary">記事</a><a href="../../#capital">今日の資本</a><a href="../../archive/">毎日の記録</a><a href="../../#diary">日記</a><a href="../../about/">プロフィール</a></nav>
+<div class="hdr-actions"><a class="x" href="https://x.com/capitallogs" aria-label="X"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3l-7.3 8.3L21.8 21h-6.6l-4.6-6-5.3 6H2.3l7.8-8.9L2 3h6.7l4.2 5.5L17.5 3zm-1.1 16.2h1.8L7.7 4.7H5.8l10.6 14.5z"/></svg></a><a class="note" href="https://note.com/capitallogs">note</a></div>
+</div></header>
+<main class="wrap"><article class="art">
+<div class="meta"><span class="chip">金融・銀行</span><span class="chip">実業</span><span class="num">2026年12月8日</span><span class="langsw" style="margin-left:auto"><a href="../../articles/fsa-fund-lending-rate-breakeven/" data-setlang="ja" class="on">日本語</a><a href="../../en/articles/fsa-fund-lending-rate-breakeven/" data-setlang="en">EN</a><a href="../../zh/articles/fsa-fund-lending-rate-breakeven/" data-setlang="zh">中文</a></span></div>
+<h1>金融庁がファンドの貸金業参入を緩和へ。銀行以外の貸し手は、中小企業に何%で貸せば成り立つのか<span class="dek">利息制限法の上限15%と調達・貸倒れ・経費の3つで試算</span></h1>
+<div class="lead"><p>金融庁が、ファンドなど銀行以外の担い手が貸金業に参入する条件を緩和する方針だと、NHKが伝えた。金融審議会の成長資金の作業部会で議論してきた内容である。</p><p>米国では、銀行ではないファンドが会社にお金を貸す「プライベートクレジット」が大きく育った。日本でも、銀行の審査に乗りにくい中小企業やスタートアップに、新しい出し手が現れるかもしれない。</p><p>本稿の問いは、銀行以外の貸し手が中小企業に貸すとき、何%の金利なら事業として成り立つのか、である。資金の調達の費用・貸倒れ・経費・目標の利益の4つに分け、法律の上限金利と並べて試算する。</p></div>
+<div class="tldr"><b>結論</b><ol><li>調達の費用4%・貸倒れ2%・経費2%・目標の利益3%を足すと、成り立つ金利は約11%になる。利息制限法の上限（元本100万円以上で年15%）の内側に収まる。</li><li>前提を3通りずつ動かすと、成り立つ金利は約7.5%から約16%まで広がる。最も厳しい組み合わせでは、上限の15%を約1ポイント超え、事業として成り立たない。</li><li>銀行より高い金利になるのは避けられない。借りる側は、金利の数字と一緒に、返済の条件や貸し手の姿勢を比べて選ぶことになる。</li></ol></div>
+<div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 20px;font-size:13.5px">最新の判断は X で毎日 → <a href="https://x.com/capitallogs">@capitallogs</a></div>
+<figure class="hero"><img width="1600" height="900" src="../../images/articles/fsa-fund-lending-rate-breakeven/hero.jpg" alt="image"><figcaption>写真・図：YUKI CAPITAL</figcaption></figure>
+<div class="card">
+<h2>問いと背景</h2>
+<p>貸金業とは、銀行以外の事業者が、業としてお金を貸すことである。貸金業法にもとづき、財務局か都道府県への登録が必要になる。</p>
+<p>プライベートクレジットとは、銀行を通さず、ファンドが会社に直接お金を貸す仕組みである。国際通貨基金（IMF）は、2024年の国際金融安定性報告書で、世界のプライベートクレジットの資産が約2.1兆ドルに育ったと示した。</p>
+<p>日本では、中小企業への貸し出しの大半を銀行と信用金庫が担ってきた。銀行の審査では、担保や過去の決算が重く見られる。創業から日が浅い会社や、赤字から立て直す途中の会社は、そこで止まりやすい。</p>
+<p>金融庁は、金融審議会の成長資金の作業部会で、こうした会社に資金が届く道を議論してきた。銀行以外の出し手を増やすことは、その答えの1つである。</p>
+<p>中小企業の側にも事情がある。売上が伸びている途中の会社ほど、仕入れや人の採用に先にお金が要る。入金が後から来る商売では、手元の資金が足りなくなる時期が必ずある。その時期に借りられるかどうかが、会社の成長の速さを決める。</p>
+<p>銀行の融資は、過去の決算を土台に審査する。これから伸びる会社の見込みは、数字になりにくい。ファンドは、その見込みに値段をつけて貸すことができる。</p>
+<p>ただし、銀行以外の貸し手は、預金という安い資金を持っていない。投資家から集めたお金で貸すので、調達の費用が高くなる。その分、貸す金利も高くなる。</p>
+<h2>データと方法</h2>
+<p>貸し手が成り立つ金利を、4つの部分の足し算で表した。成り立つ金利＝調達の費用＋貸倒れの費用＋経費＋目標の利益、である。</p>
+<p>調達の費用は、ファンドが投資家に約束する利回りである。貸倒れの費用は、貸したお金のうち返ってこない割合の年平均である。経費は、審査や管理にかかる費用を貸したお金に対する割合で表した。目標の利益は、ファンドの運営者が受け取る分である。</p>
+<p>基本の前提は、調達の費用4%、貸倒れ2%、経費2%、目標の利益3%とした。それぞれを低い・基本・高いの3通りで動かし、成り立つ金利の幅を見た。</p>
+<p>上限の金利は、利息制限法の定めを使った。元本が10万円未満は年20%、10万円以上100万円未満は年18%、100万円以上は年15%である。中小企業への貸し出しは多くが100万円以上なので、15%を線として置いた。</p>
+<div class="tbl"><table><tr><th>部分</th><th>低い</th><th>基本</th><th>高い</th></tr><tr><td>調達の費用</td><td>3%</td><td>4%</td><td>5%</td></tr><tr><td>貸倒れの費用</td><td>1%</td><td>2%</td><td>4%</td></tr><tr><td>経費</td><td>1.5%</td><td>2%</td><td>3%</td></tr><tr><td>目標の利益</td><td>2%</td><td>3%</td><td>4%</td></tr><tr><td>成り立つ金利（合計）</td><td>約7.5%</td><td>約11%</td><td>約16%</td></tr></table></div>
+<h2>結果</h2>
+<p>基本の前提では、成り立つ金利は約11%になる。利息制限法の上限15%との間に、約4ポイントの余裕がある。</p>
+<figure><img width="1500" height="840" src="../../images/articles/fsa-fund-lending-rate-breakeven/chart-ja.png" alt="chart"><figcaption>図1 基本の前提での、成り立つ金利の内訳（調達4%・貸倒れ2%・経費2%・利益3%）と利息制限法の上限15%</figcaption></figure>
+<p>4つの部分のうち、最も大きいのは調達の費用である。銀行が預金にほとんど金利を払わずに資金を集めるのと比べ、ファンドは投資家に4%前後を払う必要がある。この差が、銀行との金利の差の土台になる。</p>
+<p>銀行の貸出金利と比べると、差の大きさが分かる。日本銀行が公表する貸出約定平均金利では、銀行の貸し出しの金利は長く1〜2%台にとどまってきた。約11%という試算は、その数倍にあたる。銀行で借りられる会社が、わざわざファンドから借りる理由は小さい。</p>
+<p>貸倒れの費用は、貸す相手によって大きく変わる。銀行の審査に乗りにくい会社に貸すほど、貸倒れは増えやすい。ファンドが取る分の多くは、このリスクへの対価である。</p>
+<p>目標の利益の3%は、ファンドの運営者の報酬と、投資家への上乗せを合わせた分である。ここを削れば金利は下がるが、運営者が続けられなくなる。続かない貸し手は、借りる側にとっても困る。</p>
+<p>経費は、1件あたりの貸し出しが小さいほど重くなる。審査の手間は、1,000万円を貸すときも1億円を貸すときも大きくは変わらない。小さな会社への小口の貸し出しほど、金利は上がりやすい。</p>
+<h2>感度分析</h2>
+<p>4つの部分をそれぞれ3通りに動かし、成り立つ金利の幅を計算した。</p>
+<div class="tbl"><table><tr><th>組み合わせ</th><th>成り立つ金利</th><th>上限15%との差</th></tr><tr><td>すべて低い</td><td>約7.5%</td><td>7.5ポイントの余裕</td></tr><tr><td>基本</td><td>約11%</td><td>4ポイントの余裕</td></tr><tr><td>貸倒れだけ高い（4%）</td><td>約13%</td><td>2ポイントの余裕</td></tr><tr><td>調達と貸倒れが高い</td><td>約14%</td><td>1ポイントの余裕</td></tr><tr><td>すべて高い</td><td>約16%</td><td>1ポイント超える</td></tr></table></div>
+<figure><img width="1500" height="840" src="../../images/articles/fsa-fund-lending-rate-breakeven/chart2-ja.png" alt="chart"><figcaption>図2 前提の組み合わせごとの成り立つ金利と、上限15%の線（感度分析｜表2の値）</figcaption></figure>
+<p>すべてが低い組み合わせでは約7.5%、すべてが高い組み合わせでは約16%になる。高い組み合わせは、上限の15%を約1ポイント超える。</p>
+<p>上限を超えるのは、貸倒れが4%まで上がる場合が中心である。貸倒れが4%でも、調達の費用と経費が基本の水準なら、成り立つ金利は約13%で上限の内側に収まる。</p>
+<p>逆に、調達の費用が下がる場合もある。年金や保険会社のような長い期間の資金が入れば、ファンドは投資家に払う利回りを下げられる。調達の費用が3%なら、基本の前提でも成り立つ金利は約10%に下がる。</p>
+<p>目標の利益を2%まで削っても、すべてが高い組み合わせは約15%で、上限ぎりぎりになる。利益の削り方より、貸倒れの抑え方のほうが効く。</p>
+<p>言いかえると、銀行以外の貸し手が日本で成り立つかどうかは、貸倒れを年3%程度までに抑えられるかで決まる。審査の質が、事業そのものの生命線になる。</p>
+<h2>考察</h2>
+<p>反対の見方もある。中小企業にとって、年10%を超える金利は重すぎるという見方である。売上に対する利益の割合が数%の会社なら、10%の金利を払うと利益の多くが消える。</p>
+<p>もう1つの見方は、借りる側の選択肢が増えること自体に価値があるというものである。銀行で断られた会社にとって、11%で借りられることは、借りられないことより良い。必要な時期に資金が届けば、その間に会社を立て直せる。</p>
+<p>海外の例も参考になる。米国のプライベートクレジットは、銀行が貸しにくくなった2008年の金融危機の後に大きく育った。規制で銀行の貸し出しが絞られた分を、ファンドが埋めた形である。日本で同じ流れが起きるかは、銀行がどこまで貸し続けるかにかかっている。</p>
+<p>リスクも残る。ファンドからの借り入れは、銀行より返済の条件が厳しいことがある。業績が少し悪化しただけで、金利が上がったり、早い返済を求められたりする契約もある。借りる前に、金利の数字と同じくらい契約の中身を読む必要がある。</p>
+<p>本稿の限界は、4つの部分の数字を仮定で置いている点である。実際のファンドの調達の費用や貸倒れの実績は、公表されていないことが多い。金融庁の制度の中身も、まだ細部が決まっていない。</p>
+<p>答え合わせの基準は、制度が決まった後に参入するファンドの貸出金利である。多くが10〜12%の範囲で貸し始めれば、本稿の基本の前提は近い。15%近くでしか貸せないなら、貸倒れか経費の見込みが本稿より重いことになる。</p>
+<p>貸し手が増えると、借りる側は出し手を比べられるようになる。金利だけでなく、返済の柔軟さや、相手の姿勢まで選べることが、制度の変更のもう1つの意味だと思う。</p>
+<h2>結論</h2>
+<p>銀行以外の貸し手が中小企業に貸すとき、成り立つ金利は基本の前提で約11%、幅で約7.5〜16%と試算できる。利息制限法の上限15%の内側に収まる場合が多い。</p>
+<p>成否を分けるのは貸倒れである。年3%程度までに抑えられれば、上限の内側で事業が成り立つ。</p>
+<p>借りる側にとっては、銀行より高い金利と引き換えに、銀行で届かなかった資金に手が届く。その金利を払う価値があるかは、借りたお金で何を立て直すかで決まる。</p>
+<h2>僕はこう見ている</h2>
+<p>僕は今、シェアオフィスの事業で、VC向けに資金調達をしている。銀行以外からお金を出してもらう話を、ちょうど進めている最中である。</p>
+<p>昨日の面談では、相手の態度がとても横柄だった。出し手が増えれば、借りる側も出し手を選べるようになる。金利の数字と同じくらい、相手が経営者に敬意を持っているかを見て決めたい。</p>
+<h2>参考文献</h2><ol class="src"><li>金融庁 金融審議会「成長資金の供給のあり方に関するワーキング・グループ」資料 2026年11月9日 <a href="https://www.fsa.go.jp/singi/singi_kinyu/seityousikin_wg/gijishidai/20261109/02.pdf" rel="noopener">https://www.fsa.go.jp/singi/singi_kinyu/seityousikin_wg/gijishidai/20261109/02.pdf</a></li><li>e-Gov法令検索「利息制限法」 <a href="https://laws.e-gov.go.jp/law/329AC0000000100" rel="noopener">https://laws.e-gov.go.jp/law/329AC0000000100</a></li><li>e-Gov法令検索「貸金業法」 <a href="https://laws.e-gov.go.jp/law/358AC1000000032" rel="noopener">https://laws.e-gov.go.jp/law/358AC1000000032</a></li><li>International Monetary Fund &quot;Global Financial Stability Report&quot; 2024年4月 第2章 <a href="https://www.imf.org/en/Publications/GFSR/Issues/2024/04/16/global-financial-stability-report-april-2024" rel="noopener">https://www.imf.org/en/Publications/GFSR/Issues/2024/04/16/global-financial-stability-report-april-2024</a></li><li>中小企業庁「中小企業白書」 <a href="https://www.chusho.meti.go.jp/pamflet/hakusyo/index.html" rel="noopener">https://www.chusho.meti.go.jp/pamflet/hakusyo/index.html</a></li><li>日本銀行「貸出約定平均金利」 <a href="https://www.boj.or.jp/statistics/dl/kashi/yakujo/index.htm" rel="noopener">https://www.boj.or.jp/statistics/dl/kashi/yakujo/index.htm</a></li><li>NHK「金融庁 銀行以外のファンドなどの貸金業参入条件を緩和へ」2026年12月8日 <a href="https://news.web.nhk/newsweb" rel="noopener">https://news.web.nhk/newsweb</a></li></ol>
+<p class="muted" style="font-size:12px">図とトップの画像はYUKI CAPITALが作成。本記事は筆者自身の記録であり、投資助言ではない。</p>
+<p>日々の数字と判断は X で、経営者としての実感は note で書いている。</p><div class="cta"><a class="btn-dark" href="https://x.com/capitallogs">Xで毎日の数字を見る</a><a class="btn-light" href="https://note.com/capitallogs" style="border:1px solid var(--line)">note</a></div></div>
+<!--related--><section class="related"><h2>関連する記事</h2><ul><li><a href="../vc-fee-performance-link/">60億円のVCファンドで、管理報酬は運用成績とどれだけ連動するのか――ANOBAKA・経産省モデルLPA・Metrick＝Yasuda論文で検証</a><span class="num">2026-11-24</span></li><li><a href="../nota-ipo-valuation/">NOTA（旧NOT A HOTEL）の想定時価総額1,110億円は、何を織り込んだ値段なのか</a><span class="num">2026-11-08</span></li><li><a href="../boj-rate-hike-deposit-mortgage-lag/">政策金利1.5%は1995年以来。日銀が上げてから、三菱UFJ銀行の普通預金と変動型住宅ローンは何日後に動いたのか――2025年12月・2026年6月・9月の3回の利上げで検証</a><span class="num">2026-12-07</span></li></ul></section><!--/related-->
+</article>
+<footer class="site-footer" style="padding-bottom:48px"><span>© 2026 YUKI CAPITAL</span><span><a href="../../">トップへ</a></span></footer>
+</main>
+<script>document.querySelectorAll('[data-setlang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.getAttribute('data-setlang'))}catch(e){}})});</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "abf23c1820ac43539efd93c2112996da"}'></script><!-- End Cloudflare Web Analytics -->
+<script defer src="/assets/s.js"></script>
+</body>
+</html>
