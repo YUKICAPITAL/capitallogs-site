@@ -55,6 +55,8 @@ def add(n,kind,title,paras,close,url=None,tags=None,take=None,mine=None,allow=()
     text='\n\n'.join(parts); count=len((title+(listblock or '')+body).replace('\n','')); err=[]
     lo,hi=RANGE[k]
     if not lo<=count<=hi: err.append(f'字数{count}({lo}-{hi})')
+    tg=lo if k=='告知' else (lo+hi)//2  # 12/9 本人「規定よりなんとなく短い」→ 目標は規定の真ん中（対策312）
+    if lo<=count<tg: err.append(f'字数{count}<目標{tg}（規定の真ん中まで素材を足す・言い換えで水増ししない）')
     if k in PARAS and len(paras)!=PARAS[k]: err.append(f'段落{len(paras)}≠{PARAS[k]}')
     for i,p in enumerate(paras):
         c=len(sents(p))
