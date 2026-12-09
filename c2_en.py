@@ -23,6 +23,7 @@ secs=[
  ('Sensitivity analysis',[
   'Varying Google\'s share and the size of the cut three ways each gives the following impact on total revenue.',
   'TABLE2',
+  'FIG2',
   'With Google at 30% and a 10% cut, the impact is about 1.9% of total revenue. Even in a harsh case of 40% and a 30% cut, it stays at about 7.4%.']),
  ('Discussion',[
   'There is an opposing view. If one customer trims orders, others may follow. Stock prices move on such future chains, not on current revenue.',
@@ -41,5 +42,5 @@ tables={'TABLE1':(['Period','Revenue','AI semiconductors','AI share'],
   ['Fiscal Q4 2026 (guidance)','about $34.8B','$21.7B','about 62%']]),
  'TABLE2':(['Google share of AI revenue','10% cut','20% cut','30% cut'],
  [['30%','about 1.9%','about 3.7%','about 5.6%'],['40%','about 2.5%','about 5.0%','about 7.4%'],['50%','about 3.1%','about 6.2%','about 9.3%']])},
-figcap={'FIG1':'Figure 1: Broadcom AI semiconductor revenue ($ billion; fiscal Q3 2025 and Q2 2026 back-calculated from published growth rates, Q4 is company guidance)'},
+figcap={'FIG2':'Figure 2: Impact on total revenue by size of order cut, if Google is 40% of AI revenue (%; middle row of Table 2)','FIG1':'Figure 1: Broadcom AI semiconductor revenue ($ billion; fiscal Q3 2025 and Q2 2026 back-calculated from published growth rates, Q4 is company guidance)'},
 credit='Charts and the top image by YUKI CAPITAL. This article is the author\'s own record and is not investment advice.')

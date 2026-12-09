@@ -23,6 +23,7 @@ secs=[
  ('感度分析',[
   'Google向けの比率と減る割合を3通りずつ動かすと、売上全体への影響は次のとおりになる。',
   'TABLE2',
+  'FIG2',
   'Google向けが3割で1割減なら、影響は売上全体の約1.9%である。4割で3割減という厳しい場合でも、約7.4%にとどまる。']),
  ('考察',[
   '反対の見方もある。1社が注文を減らすと、ほかの客も同じ動きをするかもしれない。株価は、今の売上ではなく、こうした先の連鎖を織り込んで動く。',
@@ -41,7 +42,7 @@ tables={'TABLE1':(['期間','売上','AI向け半導体','AIの比率'],
   ['2026年度第4四半期（見通し）','約348億ドル','217億ドル','約62%']]),
  'TABLE2':(['Google向けの比率（AI売上に対して）','1割減','2割減','3割減'],
  [['3割','約1.9%','約3.7%','約5.6%'],['4割','約2.5%','約5.0%','約7.4%'],['5割','約3.1%','約6.2%','約9.3%']])},
-figcap={'FIG1':'図1 ブロードコムのAI向け半導体の売上（単位：億ドル。2025年度第3四半期と2026年度第2四半期は公表の伸び率からの逆算、第4四半期は会社の見通し）'},
+figcap={'FIG2':'図2 Google向けがAI売上の4割のとき、発注の減り方ごとの売上全体への影響（%｜表2の中段）','FIG1':'図1 ブロードコムのAI向け半導体の売上（単位：億ドル。2025年度第3四半期と2026年度第2四半期は公表の伸び率からの逆算、第4四半期は会社の見通し）'},
 sources=[('TIKR「Broadcom promised $21.7 billion in AI sales」2026年12月3日','https://www.tikr.com/ja/blog/broadcom-promised-21-7-billion-in-ai-sales-december-9-will-show-if-google-worries-were-overdone'),
  ('Broadcom Investor Relations「Financial Results」','https://investors.broadcom.com/financial-information/quarterly-results'),
  ('SEC EDGAR「Broadcom Inc. filings」','https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001730168'),

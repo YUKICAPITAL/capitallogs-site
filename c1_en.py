@@ -23,6 +23,7 @@ secs=[
  ('Sensitivity analysis',[
   'Changing the window changes the picture. Returns from six months before the final hike to the day itself ranged from −9.3% in 2018 to +12.5% in 2023.',
   'TABLE2',
+  'FIG2',
   'With only five observations, the average is pulled by a single large value. Excluding 1995\'s +35.7%, the one-year average falls to +13.3%.']),
  ('Discussion',[
   'There is an opposing view. As in 2000, if a recession or a bursting asset bubble overlaps the end of hikes, stocks fall. The last hike is not in itself a signal for higher stocks.',
@@ -42,5 +43,5 @@ tables={'TABLE1':(['Final hike (level reached)','S&P 500 that day','6 months lat
   ['Jul 26, 2023 (5.25–5.50%)','4,566.75','4,890.97 (+7.1%)','5,459.10 (+19.5%)','3.85% → 4.20%']]),
  'TABLE2':(['Final hike','6 months before → day','Day → 6 months','Day → 1 year'],
  [['1995','+2.0%','+19.0%','+35.7%'],['2000','+3.2%','−6.4%','−12.3%'],['2006','+1.5%','+11.4%','+18.1%'],['2018','−9.3%','+16.7%','+27.9%'],['2023','+12.5%','+7.1%','+19.5%']])},
-figcap={'FIG1':'Figure 1: S&P 500 return one year after the final Fed hike (data: S&P 500 daily closes, Yahoo Finance)'},
+figcap={'FIG2':'Figure 2: Change in the US 10-year yield from the final hike to one year later (points; data: Yahoo Finance)','FIG1':'Figure 1: S&P 500 return one year after the final Fed hike (data: S&P 500 daily closes, Yahoo Finance)'},
 credit='Charts and the top image by YUKI CAPITAL. This article is the author\'s own record and is not investment advice.')
