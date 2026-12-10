@@ -1,0 +1,56 @@
+A=dict(
+title='3D Investment raises its J. Front stake to 17.17%. How much of a Japanese department store\'s market value is property gains that never reach the books? Comparing J. Front, Takashimaya and Isetan Mitsukoshi',
+lead=['3D Investment Partners, a Singapore-based fund, has raised its stake in J. Front Retailing to 17.17%. A filing on December 8 shows more than 46.457 million shares, bought for more than ¥119.6 billion (about $740 million).',
+ 'J. Front runs the Daimaru and Matsuzakaya department stores in Japan, along with the Parco shopping buildings. It owns a lot of land near stations and in city centers, and some have long argued that the share price does not reflect it.',
+ 'This article asks what share of market value the unbooked rise in property values represents. Using annual reports and similar filings, I compare J. Front, Takashimaya and Isetan Mitsukoshi.'],
+tldr=['The gap between the disclosed market value of property and its book value is about ¥137.2 billion ($850 million) at J. Front, ¥153.2 billion ($950 million) at Takashimaya and ¥117.8 billion ($730 million) at Isetan Mitsukoshi.',
+ 'As a share of market value, that is about 16% at J. Front, 24% at Takashimaya and 9% at Isetan Mitsukoshi. The largest ratio belongs to Takashimaya, not to J. Front, the one 3D bought.',
+ 'J. Front\'s gap grew about 13% in a year, from about ¥121.3 billion to ¥137.2 billion. But the disclosure mainly covers rented property. Most of the land under the stores is not in this number.'],
+secs=[
+ ('Question and background',[
+  'On a Japanese company\'s books, land basically stays at the price paid for it. A prime site bought decades ago is recorded at far less than it is worth today. The difference does not show up as profit until the land is sold.',
+  'Department stores tend to have a large gap. They opened in the middle of cities long ago and have held the land ever since.',
+  '3D\'s purchase price can be worked out from the disclosed numbers. Dividing ¥119.6 billion by 46.457 million shares gives about ¥2,574 a share. The December 10 close of ¥3,178 is about 23% above that, and the stake is worth about ¥147.6 billion.',
+  'When activist shareholders buy a department store, property is often the story. Sell the land, or move it to another company and collect rent, and the sleeping value comes out. This filing does not make a new proposal. Still, the voice of a holder with more than a sixth of the votes carries weight.']),
+ ('Data and method',[
+  'Japanese companies disclose the book value and market value of rented property in the notes to their annual reports. I call the difference the unrealized gain.',
+  'I use end-February 2026 figures for J. Front and Takashimaya, and end-March 2026 for Isetan Mitsukoshi. Market value is based on the December 10 close. For Isetan Mitsukoshi I use the market value shown on Yahoo! Finance Japan.',
+  'Takashimaya alone also discloses the value of buildings it partly uses itself. Their book value is about ¥516.4 billion and their market value about ¥665.4 billion, and I include them. I come back to this difference in scope below.',
+  'TABLE1']),
+ ('Results',[
+  'In yen, the gains are similar: roughly ¥120 billion to ¥150 billion at each company. The difference appears when they are set against the price of the company.',
+  'FIG1',
+  'Per share, the gain is about ¥507 at J. Front, ¥502 at Takashimaya and ¥160 at Isetan Mitsukoshi. J. Front and Takashimaya hold almost the same amount inside each share. But the shares trade at ¥3,178 and ¥2,114, so the same ¥500 weighs differently.',
+  'Against market value, the gain is about 24% at Takashimaya, 16% at J. Front and 9% at Isetan Mitsukoshi. Isetan Mitsukoshi earns the most from its main business, and its market value has grown to about ¥1.368 trillion ($8.5 billion), so property looks small.',
+  'I also looked at the price-to-book ratio, which shows how many times net assets the market pays. It is about 2.0 at J. Front, 1.4 at Takashimaya and 2.2 at Isetan Mitsukoshi. Adding the gains to net assets brings these down to about 1.5, 1.1 and 1.9.',
+  'FIG2',
+  'Gains are rising at the two companies I could compare over a year. J. Front is up about 13%, and Takashimaya is up about 21% from about ¥126.9 billion. Book values barely moved while market values rose.',
+  'With the gains added, Takashimaya trades at nearly its net assets. If property were the only reason to pick a cheap company, Takashimaya would come first among the three.']),
+ ('Sensitivity analysis',[
+  'Selling land means paying tax on the profit. At a 30% tax rate, the ratios shrink to about 11% at J. Front, 17% at Takashimaya and 6% at Isetan Mitsukoshi. The order stays the same.',
+  'Takashimaya\'s number depends heavily on scope. Of its ¥153.2 billion gain, only about ¥4.1 billion is on purely rented property. The other ¥149.1 billion or so is on buildings it uses itself and partly rents out. On the ¥4.1 billion alone, the ratio falls to about 0.6% of market value. Reading the same note, you can get 24% or less than 1%. So the ranking alone does not prove Takashimaya is cheap.',
+  'Next, the store land that is not disclosed at market value. J. Front carries land at about ¥302.1 billion and Isetan Mitsukoshi at about ¥540.1 billion. I assumed, purely for illustration, that this land has risen at the same rate as the rented property.',
+  'TABLE2',
+  'At the same rate, J. Front\'s gap would be about ¥234 billion, or 27% of market value, and Isetan Mitsukoshi\'s about ¥547.5 billion, or 40%. At half that rate, they would be about 14% and 20%.',
+  'Under this assumption the order flips. Isetan Mitsukoshi has more land on its books, and its rented property is worth about twice its book value. The answer depends on how much you think the store land has risen.']),
+ ('Discussion',[
+  '3D did not choose the company with the largest disclosed ratio. J. Front\'s books list land in busy districts: about ¥34.9 billion for Shibuya Parco, ¥21.3 billion for Shinsaibashi Parco in Osaka and ¥65.9 billion for Matsuzakaya Nagoya. The fund may be looking at individual sites rather than the note. That is my guess, not 3D\'s explanation.',
+  'There are broadly three ways for the value to come out. One is to sell unused property and return the cash to shareholders. Another is to move property into a separate company or investment trust and collect rent. The third is to rebuild as a mix of shops and offices. None of them starts unless the company decides to.',
+  'The three differ in time. A sale is quick, but the value comes out only once. Rebuilding takes years, but leaves rent every year. Disagreement arises when an activist wants the fast road and the company picks the long one.',
+  'There is an opposing view. Sell the land under a store and you lose the place where you do business. Sell it and lease it back, and the rent cuts profit every year. Not all of the gain belongs to shareholders, so it is natural to discount it.',
+  'It can also be argued that the main business, not property, drives these shares now. Operating profit in the latest year was about ¥80.0 billion at Isetan Mitsukoshi, ¥53.5 billion at Takashimaya and ¥49.0 billion at J. Front. The company with the highest valuation is also the one with the largest profit.',
+  'The limit of this article is that the three companies do not disclose the same scope. Property values are from the end of February and March, while share prices are from December. The store-land calculation is an assumption, not an appraisal.']),
+ ('Conclusion',[
+  'On disclosed numbers, unrealized property gains equal about 16% of market value at J. Front, 24% at Takashimaya and 9% at Isetan Mitsukoshi. At each company, most of the price rests on profit from the main business.',
+  'J. Front\'s gain grew by about ¥16 billion in a year. The ¥119.6 billion-plus that 3D spent is close in size to the company\'s whole disclosed gain. Two things to watch next: whether 3D changes its stated purpose, and whether the company says what it will do with its property.']),
+ ('How I see it',[
+  'I run restaurants and a property business in Tokyo, and my restaurant is in a building we own. The monthly books show food sales and costs. They do not show the price of the place the building stands on.',
+  'So when I look at a company that owns land, I separate the profit of the business from the price of the place. If the two stay mixed, it is hard to tell which one is earning.'])],
+tables={'TABLE1':(['Company','Property, book value','Property, market value','Gap (unrealized gain)','Market value of company','Gap ÷ market value'],
+ [['J. Front','about ¥177.2 billion','about ¥314.4 billion','about ¥137.2 billion','about ¥859.9 billion','about 16.0%'],
+  ['Takashimaya','about ¥600.4 billion','about ¥753.6 billion','about ¥153.2 billion','about ¥645.2 billion','about 23.7%'],
+  ['Isetan Mitsukoshi','about ¥116.3 billion','about ¥234.1 billion','about ¥117.8 billion','about ¥1.368 trillion','about 8.6%']]),
+ 'TABLE2':(['Company','Disclosed gap','After 30% tax','All land up at half the rate','All land up at the same rate'],
+ [['J. Front','about 16.0%','about 11.2%','about 13.6%','about 27.2%'],['Takashimaya','about 23.7%','about 16.6%','— (own use disclosed)','— (own use disclosed)'],['Isetan Mitsukoshi','about 8.6%','about 6.0%','about 20.0%','about 40.0%']])},
+figcap={'FIG1':'Figure 1: Disclosed unrealized property gains as a share of market value (%; my calculation from company filings and December 10 share prices)','FIG2':'Figure 2: Price-to-book ratio, as reported and with property gains added to net assets (times; my calculation)'},
+credit='Charts and the top image by YUKI CAPITAL. Rate: 1 USD = 160.92 JPY (December 10, 2026). This article is the author\'s own record and is not investment advice.')

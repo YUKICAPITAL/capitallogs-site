@@ -1115,7 +1115,7 @@
   "text_zh": "两家公司看起来都在认真考虑。中午游了1200米，傍晚在六本木做精油按摩。晚上和大儿子两个人钻进被窝，读了三本绘本。"
  },
  "media": {
-  "updated": "2026-12-09 13:35",
+  "updated": "2026-12-10 19:10",
   "impressions_month": null,
   "impressions_daily": [],
   "followers": [
@@ -1123,7 +1123,7 @@
     "name": "X 日本語",
     "handle": "@capitallogs",
     "url": "https://x.com/capitallogs",
-    "count": 197,
+    "count": 205,
     "name_en": "X Japanese",
     "name_zh": "X 日文"
    },
@@ -1131,7 +1131,7 @@
     "name": "X English",
     "handle": "@YUKICAPITALen",
     "url": "https://x.com/YUKICAPITALen",
-    "count": 128,
+    "count": 132,
     "name_en": "X English",
     "name_zh": "X 英文"
    },
@@ -1139,7 +1139,7 @@
     "name": "X 中文",
     "handle": "@YUKICAPITALchin",
     "url": "https://x.com/YUKICAPITALchin",
-    "count": 83,
+    "count": 85,
     "name_en": "X Chinese",
     "name_zh": "X 中文"
    },
@@ -1158,51 +1158,49 @@
      "name": "X 日本語",
      "name_en": "X Japanese",
      "name_zh": "X 日文",
-     "d7": 47191,
-     "d28": 178716
+     "d7": 56654,
+     "d28": 186131
     },
     {
      "name": "X English",
      "name_en": "X English",
      "name_zh": "X 英文",
-     "d7": 7517,
-     "d28": 32467
+     "d7": 7668,
+     "d28": 32282
     },
     {
      "name": "X 中文",
      "name_en": "X Chinese",
      "name_zh": "X 中文",
-     "d7": 4648,
-     "d28": 26013
+     "d7": 5235,
+     "d28": 25564
     },
     {
      "name": "note",
      "name_en": "note",
      "name_zh": "note",
-     "d7": 1794,
-     "d28": 5446
+     "d7": 1801,
+     "d28": 5587
     },
     {
      "name": "サイト",
      "name_en": "Site",
      "name_zh": "网站",
-     "d7": 207,
-     "d28": 660
+     "d7": 246,
+     "d28": 550
     }
    ],
-   "total_d7": 61357,
-   "total_d28": 243302
+   "total_d7": 71604,
+   "total_d28": 250114
   },
   "site": {
-   "visits_24h": 33,
-   "pv_24h": 44,
-   "visits_7d": 173,
-   "at": "2026-12-08 16:11"
+   "visits_24h": 18,
+   "pv_24h": 19,
+   "visits_7d": 215,
+   "at": "2026-12-10 19:10"
   },
   "daily": {
    "dates": [
-    "2026-11-11",
-    "2026-11-12",
     "2026-11-13",
     "2026-11-14",
     "2026-11-15",
@@ -1228,11 +1226,11 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
    ],
    "x_ja": [
-    5931,
-    6436,
     4953,
     5815,
     6287,
@@ -1258,11 +1256,11 @@
     7040,
     5901,
     5026,
-    591
+    12043,
+    6498,
+    1832
    ],
    "x_en": [
-    1147,
-    1572,
     1093,
     1046,
     963,
@@ -1288,11 +1286,11 @@
     1321,
     1172,
     1090,
-    153
+    1143,
+    1085,
+    459
    ],
    "x_zh": [
-    1041,
-    1336,
     1194,
     1144,
     579,
@@ -1318,11 +1316,11 @@
     686,
     805,
     809,
-    82
+    842,
+    773,
+    395
    ],
    "note": [
-    213,
-    188,
     133,
     239,
     184,
@@ -1348,31 +1346,27 @@
     188,
     234,
     406,
-    111
+    261,
+    267,
+    125
    ]
   },
   "today": {
-   "date": "2026-12-08",
-   "x_ja": 591,
-   "x_en": 153,
-   "x_zh": 82,
-   "note": 111,
-   "site_visits_24h": 33,
-   "site_pv_24h": 44,
-   "at": "2026-12-08 16:11"
+   "date": "2026-12-10",
+   "x_ja": 1832,
+   "x_en": 459,
+   "x_zh": 395,
+   "note": 125,
+   "site_visits_24h": 18,
+   "site_pv_24h": 19,
+   "at": "2026-12-10 19:10"
   },
   "intraday": [
    {
-    "at": "2026-12-08 15:04",
-    "x": 826,
-    "site_pv_24h": 12,
-    "site_visits_24h": 6
-   },
-   {
-    "at": "2026-12-08 16:11",
-    "x": 826,
-    "site_pv_24h": 44,
-    "site_visits_24h": 33
+    "at": "2026-12-10 19:10",
+    "x": 2686,
+    "site_pv_24h": 19,
+    "site_visits_24h": 18
    }
   ]
  },
@@ -1995,6 +1989,42 @@
   }
  ],
  "articles": [
+  {
+   "slug": "spacex-float-nasdaq100-buying",
+   "date": "2026-12-10",
+   "image": "images/articles/spacex-float-nasdaq100-buying/hero.jpg",
+   "category": "市場",
+   "category_en": "Markets",
+   "category_zh": "市场",
+   "tags": [
+    "markets",
+    "space"
+   ],
+   "title": "SpaceXの8億株が解禁、指数に連動するお金はいくら買うのか――ナスダック100の「浮動株の3倍」の規則から、売りと買いの大きさを試算",
+   "lead": "12月8日の取引終了後、SpaceXの株主の売却を止めていた期間の一部が終わった。新しく売れるようになった株は、最大で7億9,760万株である。12月8日の終値135.13ドルで計算すると、約1,078億ドル分になる。 売れる株が増えれば、値段の重しになるという見方がある。一方で、市場で売り買いできる株（浮動株）が増えると、指数の中での比率が上がり、指数に連動する投資信託が買い増すという見方もある。 本稿の問いは、後の見方がどこまで当てはまるのか、である。ナスダック100の公式の規則に数字を入れ、連動するお金が買う額を試算する。",
+   "title_en": "About 800 million SpaceX shares were just unlocked. How much will index funds buy? Sizing the demand from the Nasdaq-100 rule that counts three times the free float",
+   "lead_en": "After the close on December 8, part of the lock-up that kept SpaceX holders from selling came to an end. Up to 797.6 million shares became sellable. At the December 8 close of $135.13, that is about $107.8 billion. One view is that more sellable stock weighs on the price. Another is that when free float rises, the company's index weight rises too, and index funds have to buy more. This article asks how far the second view holds. I put the numbers through the official Nasdaq-100 rules and estimate how much index-linked money would buy.",
+   "title_zh": "SpaceX约8亿股解禁，跟踪指数的资金会买多少？——用纳斯达克100“流通股3倍”的规则，估算卖出与买入的规模",
+   "lead_zh": "12月8日收盘后，限制SpaceX股东卖出的期间有一部分结束了。新变成可以卖出的股票，最多为7亿9,760万股。按12月8日收盘价135.13美元计算，约为1,078亿美元（约7,228亿元人民币）。 有一种看法是，可以卖的股票增加，会压住价格。另一种看法是，市场上能买卖的股票（流通股）一增加，公司在指数里的占比就会上升，跟踪指数的基金要多买。 本文的问题是，后一种看法能成立到什么程度。我把数字放进纳斯达克100的官方规则，估算跟踪指数的资金会买多少。"
+  },
+  {
+   "slug": "department-store-land-value-3d-jfront",
+   "date": "2026-12-10",
+   "image": "images/articles/department-store-land-value-3d-jfront/hero.jpg",
+   "category": "企業",
+   "category_en": "Companies",
+   "category_zh": "企业",
+   "tags": [
+    "company",
+    "realestate"
+   ],
+   "title": "3DインベストメントがJ.フロント株を17.17%に買い増し。百貨店の帳簿に出ない不動産の値上がりは、会社の値段の何%か――J.フロント・高島屋・三越伊勢丹の3社で比べる",
+   "lead": "投資ファンドの3Dインベストメント・パートナーズが、J.フロント リテイリングの株を17.17%まで買い増した。12月8日に出された報告では、保有は4,645万7,000株を超え、取得に使ったお金は1,196億円を超える。 J.フロントは、大丸と松坂屋の百貨店に加え、パルコも持つ。駅前や繁華街に土地と建物を多く持つ会社で、その値段が株価に入りきっていないという見方は以前からある。 本稿の問いは、帳簿に載っていない不動産の値上がり分（含み益）が、会社の時価総額の何%にあたるのか、である。有価証券報告書などの数字で、J.フロント・高島屋・三越伊勢丹の3社を比べる。",
+   "title_en": "3D Investment raises its J. Front stake to 17.17%. How much of a Japanese department store's market value is property gains that never reach the books? Comparing J. Front, Takashimaya and Isetan Mitsukoshi",
+   "lead_en": "3D Investment Partners, a Singapore-based fund, has raised its stake in J. Front Retailing to 17.17%. A filing on December 8 shows more than 46.457 million shares, bought for more than ¥119.6 billion (about $740 million). J. Front runs the Daimaru and Matsuzakaya department stores in Japan, along with the Parco shopping buildings. It owns a lot of land near stations and in city centers, and some have long argued that the share price does not reflect it. This article asks what share of market value the unbooked rise in property values represents. Using annual reports and similar filings, I compare J. Front, Takashimaya and Isetan Mitsukoshi.",
+   "title_zh": "3D Investment把J. Front的持股增至17.17%。百货公司账面上看不到的不动产升值，占公司市值的百分之几？——比较J. Front、高岛屋、三越伊势丹三家",
+   "lead_zh": "投资基金3D Investment Partners把J. Front Retailing的持股增加到17.17%。12月8日提交的报告显示，持有超过4,645万7,000股，取得所用资金超过1,196亿日元（约49.8亿元人民币）。 J. Front除了大丸和松坂屋百货，还拥有PARCO。它在车站前和繁华街区有很多土地和建筑，一直有人认为这些价值没有完全反映在股价里。 本文的问题是，没有记在账上的不动产升值（未实现收益），占公司市值的百分之几。我用有价证券报告书等资料，比较J. Front、高岛屋、三越伊势丹三家。"
+  },
   {
    "slug": "fed-final-hike-sp500-one-year",
    "date": "2026-12-09",
