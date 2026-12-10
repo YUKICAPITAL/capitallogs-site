@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:30:00+09:00",
+ "updated": "2026-12-10T18:13:00+09:00",
  "profile": {
   "name": "YUKI CAPITAL",
   "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -16,32 +16,32 @@
   "note": "https://note.com/capitallogs"
  },
  "capital": {
-  "date": "2026-12-09",
-  "label": "12.9（水）",
-  "total": 380106635,
-  "diff": -2033929,
-  "diff_pct": -0.53,
-  "unreal": 44969643,
-  "unreal_pct": 13.54,
+  "date": "2026-12-10",
+  "label": "12.10（木）",
+  "total": 380992106,
+  "diff": 885471,
+  "diff_pct": 0.23,
+  "unreal": 45855114,
+  "unreal_pct": 13.81,
   "cash": 3017738,
   "cash_pct": 0.79,
   "trade": "売買なし",
   "alloc": [
    {
     "name": "国内株",
-    "pct": 46.3,
+    "pct": 45.93,
     "name_en": "JP stocks",
     "name_zh": "日本股票"
    },
    {
     "name": "投信",
-    "pct": 27.36,
+    "pct": 27.39,
     "name_en": "Funds",
     "name_zh": "基金"
    },
    {
     "name": "外国株",
-    "pct": 25.54,
+    "pct": 25.88,
     "name_en": "Foreign stocks",
     "name_zh": "海外股票"
    },
@@ -196,10 +196,14 @@
    {
     "date": "2026-12-09",
     "total": 380106635
+   },
+   {
+    "date": "2026-12-10",
+    "total": 380992106
    }
   ],
-  "label_en": "Dec 8 (Tue)",
-  "label_zh": "12.8（周二）",
+  "label_en": "Dec 10 (Thu)",
+  "label_zh": "12.10（周四）",
   "trade_en": "No trades",
   "trade_zh": "无交易",
   "week": {
@@ -213,7 +217,7 @@
   {
    "title": "SpaceX を +500株",
    "rule": "終値が 100ドルを割ったら",
-   "now": "137.50 ドル（12/1）",
+   "now": "135.13 ドル（12/8）",
    "status": "未達",
    "title_en": "Add 500 SpaceX",
    "rule_en": "if the close falls below $100",
@@ -221,13 +225,13 @@
    "title_zh": "SpaceX 加仓500股",
    "rule_zh": "收盘价跌破100美元时",
    "status_zh": "未达",
-   "now_en": "$137.50 (Dec 1)",
-   "now_zh": "137.50 美元（12/1）"
+   "now_en": "$135.13 (Dec 8)",
+   "now_zh": "135.13 美元（12/8）"
   },
   {
    "title": "IonQ を +500株",
    "rule": "20ドルを割ったら",
-   "now": "34.64ドル（12/3）・3,000株",
+   "now": "31.05ドル（12/8）・3,000株",
    "status": "未達",
    "title_en": "Add 500 IonQ",
    "rule_en": "if it falls below $20",
@@ -235,13 +239,13 @@
    "title_zh": "IonQ 加仓500股",
    "rule_zh": "跌破20美元时",
    "status_zh": "未达",
-   "now_en": "$34.64 (Dec 3); 3,000 shares",
-   "now_zh": "34.64美元（12/3）；共3,000股"
+   "now_en": "$31.05 (Dec 8); 3,000 shares",
+   "now_zh": "31.05美元（12/8）；共3,000股"
   },
   {
    "title": "三井住友FG を買い増し",
    "rule": "3,000円をしっかり割ったら",
-   "now": "3,193円（12/3）",
+   "now": "3,050円（12/10）",
    "status": "未達",
    "title_en": "Add SMFG (8316)",
    "rule_en": "if it clearly breaks below ¥3,000",
@@ -249,13 +253,13 @@
    "title_zh": "加仓三井住友FG",
    "rule_zh": "明确跌破3,000日元时",
    "status_zh": "未达",
-   "now_en": "¥3,193 (Dec 3)",
-   "now_zh": "3,193日元（12/3）"
+   "now_en": "¥3,050 (Dec 10)",
+   "now_zh": "3,050日元（12/10）"
   },
   {
    "title": "SpaceX の積み立て",
    "rule": "外壁補修の見積もりが出るまで",
-   "now": "137.50 ドル（12/1）",
+   "now": "135.13 ドル（12/8）",
    "status": "外壁補修の見積もり待ち（12月中）",
    "title_en": "Monthly SpaceX purchases",
    "rule_en": "until the exterior-wall repair estimate is in",
@@ -263,8 +267,8 @@
    "title_zh": "SpaceX 定投",
    "rule_zh": "等外墙维修报价出来",
    "status_zh": "等待外墙维修报价（12月内）",
-   "now_en": "$137.50 (Dec 1)",
-   "now_zh": "137.50 美元（12/1）"
+   "now_en": "$135.13 (Dec 8)",
+   "now_zh": "135.13 美元（12/8）"
   },
   {
    "title": "Anthropic を +500株（法人の口座）",
@@ -380,7 +384,7 @@
   }
  ],
  "posts": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "count": 27,
   "items": [
    {
@@ -388,355 +392,361 @@
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "資本移動",
     "kind_en": "Capital",
     "kind_zh": "资本",
-    "title": "総資産3億8,010万円。前日比−203万円",
-    "title_en": "Total assets $2.36 million, down $12,639 on the day",
-    "title_zh": "总资产约1,584万元人民币（约236万美元），较上一交易日减少84,747元人民币（12,639美元）"
+    "title": "総資産3億8,099万円。前日比+88万円",
+    "title_en": "Total assets $2.37 million, up $5,503 on the day",
+    "title_zh": "总资产约1,588万元人民币，较上一交易日增加36,896元人民币"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "ニュース",
     "kind_en": "News",
     "kind_zh": "新闻",
-    "title": "日経平均6万円回復。一時1,000円安からの切り返し",
-    "title_en": "Nikkei back above 60,000 after being down over 1,000 points",
-    "title_zh": "日经指数重回6万点，盘中一度跌逾1000点后反弹"
+    "title": "日経平均657円安。翌朝は967円高",
+    "title_en": "Nikkei drops 657 points, then rebounds 967 the next morning",
+    "title_zh": "日经指数跌657点，第二天早上反弹967点"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "ニュース",
     "kind_en": "News",
     "kind_zh": "新闻",
-    "title": "日経先物640円安。米国株高でも下げた夜",
-    "title_en": "Nikkei futures down 640 points on a night US stocks rose",
-    "title_zh": "日经期货跌640点，美股上涨的夜里却下跌"
+    "title": "東洋水産6.7%高。任天堂も上げた日",
+    "title_en": "Toyo Suisan up 6.7% as Nintendo also rose",
+    "title_zh": "东洋水产涨6.7%，任天堂也上涨"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "ニュース",
     "kind_en": "News",
     "kind_zh": "新闻",
-    "title": "GDP年率0.8%減。速報のマイナスがさらに深く",
-    "title_en": "Japan GDP revised down to −0.8% annualized",
-    "title_zh": "日本GDP年化下修至−0.8%"
+    "title": "企業物価7.7%上昇。重いのは水道光熱費",
+    "title_en": "Japan wholesale prices up 7.7%. Utilities weigh most on my restaurant",
+    "title_zh": "日本企业物价上涨7.7%，我的店里最重的是水电燃气费"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "ニュース",
     "kind_en": "News",
     "kind_zh": "新闻",
-    "title": "実質賃金10か月連続プラス。補助金なしならマイナスか",
-    "title_en": "Japan's real wages up for a 10th month, maybe negative without subsidies",
-    "title_zh": "日本实际工资连续10个月增长，没有补贴或为负"
+    "title": "FRBが4.25%へ利上げ。来年もあと2回",
+    "title_en": "The Fed lifts rates to 4.25%, with two more hikes seen next year",
+    "title_zh": "美联储加息至4.25%，明年预计还有两次"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "ニュース",
     "kind_en": "News",
     "kind_zh": "新闻",
-    "title": "ドル円160.78円。161円台は介入の警戒水準",
-    "title_en": "Dollar-yen at 160.78, with 161 seen as the intervention line",
-    "title_zh": "美元兑日元160.78，161被视为干预警戒线"
+    "title": "利上げの日、米10年債は4.931%へ低下",
+    "title_en": "US 10-year yield falls to 4.931% on the day of a hike",
+    "title_zh": "加息当天，美国10年期国债收益率降至4.931%"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "ニュース",
     "kind_en": "News",
     "kind_zh": "新闻",
-    "title": "トヨタTOB終了。損保4社が2,725円で応募",
-    "title_en": "Toyota's buyback TOB ends, four insurers tender at $17",
-    "title_zh": "丰田自购股要约收购结束，4家财险公司以114元人民币（17美元）应募"
+    "title": "SpaceX約8億株が解禁。1,250株は動かさず",
+    "title_en": "Nearly 800 million SpaceX shares unlocked. My 1,250 stay put",
+    "title_zh": "SpaceX近8亿股解禁，我的1,250股不动"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "ニュース",
     "kind_en": "News",
     "kind_zh": "新闻",
-    "title": "GOが40億円の自社株買い。株は安いという合図",
-    "title_en": "GO announces a $24.86 million buyback, a signal its stock is cheap",
-    "title_zh": "GO宣布约1.67亿元人民币（约2,486万美元）回购，等于说股价便宜"
+    "title": "エヌビディアが報告書提出。欠陥は残る",
+    "title_en": "Nvidia files its late report. The weakness remains",
+    "title_zh": "英伟达提交报告，缺陷还在"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "ニュース",
     "kind_en": "News",
     "kind_zh": "新闻",
-    "title": "科研製薬が農業薬品を出光興産へ。100億円の工場は保留",
-    "title_en": "Kaken sells its agrochemical unit to Idemitsu, $62.14 million plant on hold",
-    "title_zh": "科研制药把农药业务卖给出光兴产，约4.17亿元人民币（约6,214万美元）的工厂计划搁置"
+    "title": "ブロードコムのAI売上223億ドル",
+    "title_en": "Broadcom AI chip sales reach $22.3 billion",
+    "title_zh": "博通AI芯片销售额223亿美元"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "ニュース",
     "kind_en": "News",
     "kind_zh": "新闻",
-    "title": "ラピダスの仲間が37社に。ArmやAWSも加わった",
-    "title_en": "Rapidus's partner network grows to 37 companies, adding Arm and AWS",
-    "title_zh": "Rapidus的伙伴增至37家，Arm和AWS也加入"
+    "title": "マイクロン10%高。自社株買いが解禁",
+    "title_en": "Micron jumps 10% as its buyback limit ends",
+    "title_zh": "美光上涨10%，股票回购限制到期"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "ニュース",
     "kind_en": "News",
     "kind_zh": "新闻",
-    "title": "エヌビディアCEOは捜査対象外。書類の期限は今日",
-    "title_en": "Nvidia's CEO not under investigation, filing deadline today",
-    "title_zh": "英伟达CEO不是调查对象，财报申报期限就在今天"
+    "title": "企業倒産892件。店の人件費と向き合う",
+    "title_en": "892 bankruptcies in Japan, and labor costs at my restaurant",
+    "title_zh": "日本892家企业倒闭，我怎么面对店里的人工费"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "ニュース",
     "kind_en": "News",
     "kind_zh": "新闻",
-    "title": "ブロードコム今夜決算。AIの売上予想は217億ドル",
-    "title_en": "Broadcom reports tonight, AI revenue expected at $21.7 billion",
-    "title_zh": "博通今晚公布财报，AI营收预计217亿美元"
+    "title": "NOTAが上場。別荘は丸ごと持ちたい",
+    "title_en": "NOTA goes public. I would own a villa whole",
+    "title_zh": "NOTA上市，别墅我想整栋持有"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "ニュース",
     "kind_en": "News",
     "kind_zh": "新闻",
-    "title": "テスラ10.4%安。合併破談の翌日に起きたこと",
-    "title_en": "Tesla down 10.4%, the day after the merger talks collapsed",
-    "title_zh": "特斯拉跌10.4%，合并破局的第二天"
+    "title": "J.フロント株17.17%。百貨店の土地",
+    "title_en": "Fund holds 17.17% of J. Front. What is the land worth?",
+    "title_zh": "基金持有J.Front的17.17%，百货店的土地值多少"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "ニュース",
     "kind_en": "News",
     "kind_zh": "新闻",
-    "title": "コアウィーブに30億ドル。ジェーン・ストリートが追加出資",
-    "title_en": "CoreWeave gets $3 billion more from Jane Street",
-    "title_zh": "简街再向CoreWeave追加投资30亿美元"
+    "title": "フルキャスト25億円。店は駐車場に貸さない",
+    "title_en": "Fullcast pays $15.54 million. I would not rent out my parking lot",
+    "title_zh": "Fullcast斥资约1.04亿元人民币收购，我不会把停车场租给人开店"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "ニュース",
     "kind_en": "News",
     "kind_zh": "新闻",
-    "title": "フランスが原子炉8基を追加。理由はAIの電力",
-    "title_en": "France adds eight nuclear reactors, citing AI power demand",
-    "title_zh": "法国追加8座核反应堆，理由是AI用电"
+    "title": "ハピネットとソニーエンジェル。売上2倍",
+    "title_en": "Happinet buys into Sonny Angel as sales double",
+    "title_zh": "Happinet收购Sonny Angel的公司，销售额一年翻倍"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "長文",
     "kind_en": "Essay",
     "kind_zh": "长文",
-    "title": "資金調達の面談2件。どちらも断られた理由",
-    "title_en": "Two fundraising meetings, both turned down, and why",
-    "title_zh": "两场融资面谈，都被拒绝的理由"
+    "title": "シェアオフィスの調達2社。手応えは質問の深さ",
+    "title_en": "Two funding meetings for my shared office. Depth of questions told me more",
+    "title_zh": "共享办公的两场融资面谈，手感来自提问的深度"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "長文",
     "kind_en": "Essay",
     "kind_zh": "长文",
-    "title": "調達の資料をはしょる。2件の面談の後に変えたこと",
-    "title_en": "Trimming the pitch deck, what I changed after two meetings",
-    "title_zh": "精简融资资料，两场面谈后我改了什么"
+    "title": "タクシーで喧嘩した頃の僕と、4年前",
+    "title_en": "When I used to argue in taxis, and what changed four years ago",
+    "title_zh": "在出租车里吵架的年轻的我，和四年前"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "長文",
     "kind_en": "Essay",
     "kind_zh": "长文",
-    "title": "1年の成果が出た週。空室に申込み、駐車場は値上げ",
-    "title_en": "A week when a year of work paid off: a vacant unit leased, parking up",
-    "title_zh": "一年的成果显现的一周：空置房有人申请，停车场涨价"
+    "title": "品川の新居、台所だけ1月末。天板待ち",
+    "title_en": "Our new home in Shinagawa: the kitchen waits until late January",
+    "title_zh": "品川的新居，厨房要等到1月底的台面"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "長文",
     "kind_en": "Essay",
     "kind_zh": "长文",
-    "title": "SaaSを3つ解約してClaudeへ。シェアオフィスの費用が減った",
-    "title_en": "Cancelling three SaaS tools for Claude cut my shared office costs",
-    "title_zh": "解约3个SaaS换成Claude，共享办公的费用降了"
+    "title": "Claudeで経理。残りは売上とカードだけ",
+    "title_en": "Bookkeeping with Claude. Sales and card data are what remain",
+    "title_zh": "用Claude做账，剩下销售和信用卡数据"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "長文",
     "kind_en": "Essay",
     "kind_zh": "长文",
-    "title": "創業40年の店にネット予約。最後に店長が了承した",
-    "title_en": "Online booking at my 40-year-old restaurant, and the manager's final yes",
-    "title_zh": "开业40年的餐厅开通网上预订，最后店长点头了"
+    "title": "株を考えなかった1週間。頭はシェアオフィス",
+    "title_en": "A week without thinking about stocks. My mind was on the shared office",
+    "title_zh": "没想股票的一周，脑子里是共享办公"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "トレンド",
     "kind_en": "Trend",
     "kind_zh": "热点",
-    "title": "FOMCは今夜4時。利上げは織り込み済み",
-    "title_en": "FOMC at 4 a.m. tonight, a hike already priced in",
-    "title_zh": "FOMC今晚4点公布，加息已被定价"
+    "title": "冬のボーナスの日。社員に年末お年玉",
+    "title_en": "Winter bonus day in Japan, and the New Year gift I give my staff",
+    "title_zh": "日本冬季奖金日，我给员工的年末红包"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "トレンド",
     "kind_en": "Trend",
     "kind_zh": "热点",
-    "title": "消費税減税法案。公明党が反対の方向で調整",
-    "title_en": "Japan's consumption tax cut bill: Komeito leans toward opposing it",
-    "title_zh": "日本消费税减税法案，公明党倾向反对"
+    "title": "安保費GDP3%。国も会社と同じ順番で",
+    "title_en": "Security spending to 3% of GDP. A country can use a company's order",
+    "title_zh": "安保费用升至GDP的3%，国家也可以用公司的顺序"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "トレンド",
     "kind_en": "Trend",
     "kind_zh": "热点",
-    "title": "日経平均、数銘柄で1,000円動く",
-    "title_en": "Nikkei moved 1,000 points on a handful of stocks",
-    "title_zh": "日经指数因少数个股波动1000点"
+    "title": "AI資料の64%が説明に苦労。僕の確認",
+    "title_en": "64% struggled to explain their AI-made documents. What I check",
+    "title_zh": "64%的人说不清AI做的资料，我会确认什么"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "トレンド",
     "kind_en": "Trend",
     "kind_zh": "热点",
-    "title": "実質賃金10か月プラス。給料を上げる側から",
-    "title_en": "Real wages up for 10 months, seen from the side that pays",
-    "title_zh": "日本实际工资连续10个月增长，从支付工资的一方看"
+    "title": "外食に30万円の支援。僕の店では使わない",
+    "title_en": "About $1,864 in support for restaurants. Mine will not use it",
+    "title_zh": "给餐饮店约12,501元人民币的支援，我的店不用"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "判断枠",
     "kind_en": "Judgment",
     "kind_zh": "判断",
-    "title": "3つの事業で拠点は広げない。大きな資金が入るまでは",
-    "title_en": "No new locations across my three businesses until big money comes in",
-    "title_zh": "三项事业都不扩张据点，直到大笔资金进来"
+    "title": "米国は4.25%。長い目線で金利は下がる",
+    "title_en": "US rates hit 4.25%. Over the long run I see them falling",
+    "title_zh": "美国利率4.25%，长期来看我认为会下降"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "判断枠",
     "kind_en": "Judgment",
     "kind_zh": "判断",
-    "title": "実業で毎週見る数字は、銀行口座の残高だけ",
-    "title_en": "The one number I check weekly in my businesses: the bank balance",
-    "title_zh": "实业中每周看的数字，只有银行账户余额"
+    "title": "シェアオフィスの調達。全額なら1社で進める",
+    "title_en": "If one investor covers the full amount, I go with that one",
+    "title_zh": "共享办公融资，如果有一家出全额，我就和它推进"
    },
    {
     "url": "https://x.com/capitallogs",
     "url_en": "https://x.com/YUKICAPITALen",
     "url_zh": "https://x.com/YUKICAPITALchin",
     "impressions": null,
-    "time": "12.9",
+    "time": "12.10",
     "kind": "日記",
     "kind_en": "Diary",
     "kind_zh": "日记",
-    "title": "1,000m泳いだ日。きのこのスパゲティと7時間の眠り",
-    "title_en": "The day I swam 1,000 meters: mushroom spaghetti and seven hours of sleep",
-    "title_zh": "游了1000米的一天：蘑菇意面和7小时睡眠"
+    "title": "1,200m泳いだ日。長男と絵本3冊",
+    "title_en": "1,200 meters in the pool, and three picture books with my son",
+    "title_zh": "游了1,200米的一天，和大儿子读了三本绘本"
    }
   ]
  },
  "note": [
+  {
+   "date": "2026-12-10",
+   "title": "日銀の企業物価は7.7%上昇、東洋水産は6.7%高。仕入れが上がった時、創業40年の店を持つ僕が量を減らさず値段から考える理由",
+   "url": "https://note.com/capitallogs/n/n84ab659eb14d",
+   "image": "https://assets.st-note.com/production/uploads/images/347515369/rectangle_large_type_2_b7dfe6442c0265bc8e2597b66755b8f1.png"
+  },
   {
    "date": "2026-12-09",
    "title": "公明党が消費税減税法案に反対方向、会期末は12月12日。創業40年の店で、僕が税率より先にテイクアウトの値段とUber Eatsを決める理由",
@@ -1087,22 +1097,22 @@
   }
  ],
  "diary": {
-  "date": "2026-12-08（火）",
-  "place": "会社・コンビニ・ジム・自宅",
-  "title": "資金調達の面談2件、1,000m、きのこのスパゲティ",
-  "text": "資金調達の面談は2件とも不成立だった。昼は1,000m泳ぎ、プールの管理人さんに体力がついたと褒められた。夜は妻ときのこのスパゲティを食べ過ぎ、7時間眠った。",
+  "date": "2026-12-09（水）",
+  "place": "会社・ジム・六本木・自宅",
+  "title": "資金調達の打ち合わせ2件、1,200m、長男と絵本3冊",
+  "text": "打ち合わせは2社ともしっかり検討してくれているようだった。昼は1,200m泳ぎ、夕方は六本木でオイルマッサージ。夜は長男と2人で布団に入り、絵本を3冊読んだ。",
   "image": "",
   "url": "https://x.com/capitallogs",
   "url_en": "https://x.com/YUKICAPITALen",
   "url_zh": "https://x.com/YUKICAPITALchin",
-  "date_en": "Tue, Dec 8, 2026",
-  "date_zh": "2026.12.8（周二）",
-  "place_en": "Office, convenience store, gym, home",
-  "place_zh": "公司、便利店、健身房、家",
-  "title_en": "Two fundraising meetings, 1,000 meters, mushroom spaghetti",
-  "title_zh": "两场融资面谈、1000米、蘑菇意面",
-  "text_en": "Both fundraising meetings fell through. At lunch I swam 1,000 meters and the pool manager praised my stamina. At night my wife and I ate too much mushroom spaghetti, and I slept seven hours.",
-  "text_zh": "两场融资面谈都没谈成。中午游了1000米，泳池管理员夸我体力长了。晚上和妻子吃多了蘑菇意面，睡了7小时。"
+  "date_en": "Wed, Dec 9, 2026",
+  "date_zh": "2026.12.9（周三）",
+  "place_en": "Office, gym, Roppongi, home",
+  "place_zh": "公司、健身房、六本木、家",
+  "title_en": "Two funding meetings, 1,200 meters, three picture books",
+  "title_zh": "两场融资面谈、1200米、三本绘本",
+  "text_en": "Both firms seemed to be considering us seriously. I swam 1,200 meters at lunch and had an oil massage in Roppongi. At night my older son and I went to bed together and read three picture books.",
+  "text_zh": "两家公司看起来都在认真考虑。中午游了1200米，傍晚在六本木做精油按摩。晚上和大儿子两个人钻进被窝，读了三本绘本。"
  },
  "media": {
   "updated": "2026-12-09 13:35",
@@ -1367,6 +1377,17 @@
   ]
  },
  "archive": [
+  {
+   "date": "2026-12-10",
+   "label": "12.10（木）",
+   "total": 380992106,
+   "diff_pct": 0.23,
+   "memo": "27本×3言語 ｜ 売買なし ｜ note 2本 ｜ 記事 2本",
+   "memo_en": "27 posts x 3 languages ｜ No trades ｜ 2 notes ｜ 2 articles",
+   "memo_zh": "27条×3种语言 ｜ 无交易 ｜ note 2篇 ｜ 文章 2篇",
+   "label_en": "Dec 10 Thu",
+   "label_zh": "12.10 周四"
+  },
   {
    "date": "2026-12-09",
    "label": "12.9（水）",

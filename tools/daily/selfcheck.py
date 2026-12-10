@@ -60,7 +60,7 @@ def f_reply_in_b2(t):
     if rows and not re.search(r'原文',t): out.append(('返信案','相手の原文が無い'))
     if rows and not re.search(r'訳',t): out.append(('返信案','日本語訳が無い'))
     return out
-def f_wait_words(t): return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'少しお時間|お時間をいただ|少々お待ち|[0-9０-９]+分ほど|[0-9０-９]+分で|早めに|しばらく|これから作業|作業を開始します|準備ができ次第|作成に入ります',l)]
+def f_wait_words(t): return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'少しお時間|お時間をいただ|少々お待ち|[0-9０-９]+分ほど|[0-9０-９]+分で|早めに|しばらく|これから作業|作業を開始します|準備ができ次第|作成に入ります',l) and not re.match(r'^(原文|(\d+/\d+ )?相手)',l)]
 def f_site_daily(_):
     out=[]
     try:
@@ -86,7 +86,7 @@ def f_site_lang(t): return re.findall(r'yuki-capital\.com/articles/[\w-]+/?',t) 
 def x_site_lang(t): return re.sub(r'yuki-capital\.com/articles/', 'yuki-capital.com/'+('zh' if _is_zh(t) else 'en')+'/articles/', t)
 def f_reply_style(t):
     # 12/8 #528：返信案に押し売りの締め・定型の挨拶を入れない（継続事項340）
-    return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'これからも(どうぞ)?よろしく|これからも見て|見てくださいね|ぜひフォロー|フォローお願い|お待ちしております',l)]
+    return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'これからも(どうぞ)?よろしく|これからも見て|見てくださいね|ぜひフォロー|フォローお願い|お待ちしております|僕の(ほう|方)こそ心強い',l)]
 def f_reply_round(t):
     # 12/8 #530：返信案には from:capitallogs to:相手 で数えた往復の回数を書く
     if not re.search(r'返信案',t): return []
@@ -130,7 +130,7 @@ def f_daily_counts(_):
     if not os.path.exists(sj): return [('site.json','無い')]
     d=_j.load(open(sj,encoding='utf-8')); out=[]
     na=sum(1 for a in d.get('articles',[]) if a.get('date')==TODAY)
-    if na<2: out.append(('サイト記事',f'当日 {na} 本（2本）'))
+    if na<2 and 'report' in sys.argv[1:2]: out.append(('サイト記事',f'当日 {na} 本（2本）'))  # 12/10：X を止めない。サイトの本数は報告の前に見る
     nn=sum(1 for f in ('note1.md','note2.md') if os.path.exists(W+f))
     if nn<2: out.append(('note',f'当日の原稿 {nn} 本（2本）'))
     return out
@@ -166,6 +166,7 @@ RULES=[
  ('#508・継続308','posts','note 2本・サイト記事2本が当日そろっていない',f_daily_counts,None),
  ('#524','report','曜日の作業（月：X 上位下位・note PV・プロフィール／金：週報）が未済',f_weekday,None),
  ('#265・#326','posts','サイトの日々の更新（site.json の updated・毎日の記録）が当日でない',f_site_daily,None),
+ ('#508・継続308','report','サイト記事2本が当日そろっていない（12/10 から X の後・報告の前に見る）',f_daily_counts,None),
  # note
  ('#521','note','note の本文が敬体（です・ます）',f_keitai,None),
  ('#521','note','note の末尾が「よければ…ご覧ください」',f_note_footer,x_note_footer),
