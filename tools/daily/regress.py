@@ -9,6 +9,8 @@ import selfcheck as s
 
 # (失敗#, 関数名, 実物＝止まるべき文, 正しい文＝止まってはいけない文)
 CASES=[
+ ('#543','breakdown_hits','Japanese stocks down $8,434, funds up $1,000, foreign stocks down $9,000.','The breakdown is an estimate from the weightings: Japanese stocks down about $6,214, funds up about $2,299.'),
+ ('#545','f_reply_style','僕のほうこそ心強いです。','読んでくださり、ありがとうございます。'),
  ('#527','f_answered','ホビットとロード・オブ・ザ・リング、どちらが好きですか？','昨日は何をしましたか？'),
  ('#528','f_reply_style','ありがとうございます。これからもどうぞよろしくお願いします。','丁寧に読んでくださり、ありがとうございます。励みになります。'),
  ('#528','f_reply_style','これからも見てくださいね！','言葉を選んで書いた部分なので、届いて嬉しいです。'),

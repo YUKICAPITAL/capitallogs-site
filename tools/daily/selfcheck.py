@@ -84,9 +84,17 @@ def f_note_url_in_post(t): return re.findall(r'note\.com/capitallogs/n/\w+|note�
 def _is_zh(t): return len(re.findall(r'[\u4e00-\u9fff]',t))>200
 def f_site_lang(t): return re.findall(r'yuki-capital\.com/articles/[\w-]+/?',t)  # 英中の告知が日本語版の記事を指す（12/8 #534）
 def x_site_lang(t): return re.sub(r'yuki-capital\.com/articles/', 'yuki-capital.com/'+('zh' if _is_zh(t) else 'en')+'/articles/', t)
+def f_breakdown(t):
+    # 12/10 #543：fixed.json の「内訳合計＝前日比」が false の日に、区分ごとの増減を概算と断らずに #1 へ書かない
+    try: ok=json.load(open(W+'fixed.json'))['check'].get('内訳合計＝前日比',True)
+    except Exception: ok=True
+    return [] if ok else breakdown_hits(t)
+def breakdown_hits(t):
+    cls=r'(?:国内株|投信|外国株|Japanese stocks|[Ff]unds|[Ff]oreign stocks|日本股票|基金|海外股票)'
+    return [(i,l[:80]) for i,l in enumerate(re.split(r'\n|\\n',t),1) if len(re.findall(cls+r'[^。.，,、；;]{0,14}(?:[+−-]|up |down |增加|减少)',l))>=2 and not re.search(r'概算|比率から|estimate|概数|推算',l)]
 def f_reply_style(t):
     # 12/8 #528：返信案に押し売りの締め・定型の挨拶を入れない（継続事項340）
-    return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'これからも(どうぞ)?よろしく|これからも見て|見てくださいね|ぜひフォロー|フォローお願い|お待ちしております|僕の(ほう|方)こそ心強い',l)]
+    return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'これからも(どうぞ)?よろしく|これからも見て|見てくださいね|ぜひフォロー|フォローお願い|お待ちしております|僕の(ほう|方)こそ心強い|1円単位',l)]
 def f_reply_round(t):
     # 12/8 #530：返信案には from:capitallogs to:相手 で数えた往復の回数を書く
     if not re.search(r'返信案',t): return []
@@ -156,6 +164,8 @@ RULES=[
  ('#529','q','前日比の要因を書くのに CSV の基準日が無い',f_cause,None),
  ('#511','q','X のトレンドを取らずにトレンドの便を出す',lambda t: f_trend(t) if 'トレンド' in t else [],None),
  # 投稿（posts：英中の json）
+ ('#543','posts','内訳の合計が前日比と合わない日に、区分ごとの増減を概算と断らずに書く',f_breakdown,None),
+ ('#545','q','返信案に「心強い」「1円単位」など（淡々と答えて丁寧に｜継続事項347）',f_reply_style,None),
  ('#534','posts','英中のサイト告知が日本語版の記事を指す（/en/・/zh/ に直す）',f_site_lang,x_site_lang),
  ('#519','posts','中国語の日付の0埋め（12月07日）',f_cn_date,x_cn_date),
  ('#343・#474','posts','中国語の「约」の重なり',f_yueyue,x_yueyue),
@@ -184,6 +194,10 @@ RULES=[
 ]
 # 道具では止められず、手順と本人の設定で止めるもの（番号と理由。coverage はここにある番号も「対策あり」と数える）
 NO_TOOL={
+ '#542':'承認①の後に X が1時間40分出なかった：ro.py の並び（note→X→Threads→解析→サイト）と site_src（資料は承認①の前｜対策313〜315）。止まった呼び出し自体は道具では止められない',
+ '#544':'SpaceX の値動きの聞き直し：answered_base.txt（値動きを見て・割ったり戻ったり）を qcheck・selfcheck が毎日読む',
+ '#546':'IFTTT の回数の上限（約200回）：ro.py threads の順番（サイト告知を持ち越しより先｜対策317）',
+ '#547':'Threads 中国語 #26・#27 の段落落ち：th.py arg の出力をそのまま渡す（対策311・実行）',
  '#500':'便1より先に道具を呼ぶ：道具を呼ぶ前のことなので道具では止められない。指示欄に便1の全文（本人の設定）',
  '#496':'便2の速さ：時間の規定（00 起動パック 0′）',
  '#509':'サイトの数字の仮置き：app.js が最後の実数を「M/D 時点」付きで出す（capitallogs-site dc9610f）',

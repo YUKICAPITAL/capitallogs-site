@@ -3,33 +3,41 @@
 import json,sys,os,datetime,re
 TODAY=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
 F='/home/claude/work/ro.json'
+# 12/10 対策313：並びは承認①の後の順番。note → X → Threads → 解析 → サイト → サイト告知。サイトがそろうまで X を待たせない
 ITEMS=[
-('pre','朝の前提の確認（note のマガジン3つが実在・Cloudflare にログイン済み・X の安全確認なし｜便1の直後に Chrome で。欠けは便1の直後に本人へ1行｜対策289）'),
-('trend','X のトレンド・ニュースタブを便1の直後に Chrome で取った（work/trend_x.txt｜対策299）'),
-('rate','レートを 01 WORKFLOW【1-Y】の出典で取った（work/rate.txt に値・出典・時刻。CSV の評価レートは不可｜対策301）'),
-('design','設計表 design_check.py OK（05 POST の14列・表2枚・8点申告｜対策295）を承認①の前に'),
-('q_ok','便2・便3を送る前に qcheck.py OK（コードブロック0・トレンド候補6要素｜対策293・294）'),
-('note1','note 1本目 下書き保存・見出し画像・予約'),
-('note2','note 2本目 下書き保存・見出し画像・20:00予約'),
-('mag1','note 1本目を該当マガジンに追加（26 PRODUCT 0章(c)）'),
-('mag2','note 2本目を該当マガジンに追加'),
-('ana_xja','解析 X 日本語'),('ana_xen','解析 X 英語'),('ana_xzh','解析 X 中国語'),
-('ana_note','解析 note（PV・スキ）'),('ana_cf','解析 Cloudflare（サイト）'),
-('site','サイト 記事2本×3言語＋日々の値 同じ commit・本番確認'),
-('sc','Search Console 登録'),
-('scan','英中 scan.py 0件'),('scan_x','英中 scan_extra.py 0本（対策259）'),
-('notechk','note_check.py 2本とも OK（対策257）'),
-('reply','返信案の承認分を送った（無ければ「対象外（返信なし）」）'),
-('prevcnt','前日の X 本数を from: で数えた（3言語）'),
-('note_prev','前日の note 2本目をサイトの note 欄へ'),
-('verify','照合：verify.py（jsonl が無い日は Chrome で各言語の最初・最後と #1 の本文の先頭がファイルと一致）＋サイト告知と note 告知のカードがその言語の記事か（#534）'),
-('stale_size','stale.py 0件・size.py 0本（7-Z）'),
-('jcheck','最後の報告を work/report.md に書き jcheck.py 0件（対策260）'),
-('img1','#1 グラフ画像 URL を img_1.txt に'),
-('x','X 3言語 全本（runs_all.txt の本数）'),
-('n1','note告知 N1（公開確認の後）'),('n2','note告知 N2 予約 20:05'),
-('p7','フェーズ7 プロジェクトと archive の両方'),
-('wake','翌朝 8:16 の朝の準備（Chrome）が予約済み（list_triggers で確認。無ければこの会話から入れる）。証拠は trig_… と翌日の日付（12/8 本人「クロム見れば良くない？」・claude/61）'),
+('pre', '朝の前提の確認（note のマガジン3つが実在・Cloudflare にログイン済み・X の安全確認なし｜便1の直後に Chrome で。欠けは便1の直後に本人へ1行｜対策289）'),
+('trend', 'X のトレンド・ニュースタブを便1の直後に Chrome で取った（work/trend_x.txt｜対策299）'),
+('rate', 'レートを 01 WORKFLOW【1-Y】の出典で取った（work/rate.txt に値・出典・時刻。CSV の評価レートは不可｜対策301）'),
+('prevcnt', '前日の X 本数を from: で数えた（3言語）'),
+('site_src', 'サイト2本の資料（数字と出典 URL・1本5件以上）を work/site_src.md に。承認①の前に済ませる（承認①の後はネット検索をしない｜対策314・#542）'),
+('design', '設計表 design_check.py OK（05 POST の14列・表2枚・8点申告｜対策295）を承認①の前に'),
+('q_ok', '便2・便3を送る前に qcheck.py OK（コードブロック0・トレンド候補6要素｜対策293・294）'),
+('reply', '返信案の承認分を送った（無ければ「対象外（返信なし）」）'),
+('note1', 'note 1本目 下書き保存・見出し画像・予約'),
+('note2', 'note 2本目 下書き保存・見出し画像・20:00予約'),
+('mag1', 'note 1本目を該当マガジンに追加（26 PRODUCT 0章(c)）'),
+('mag2', 'note 2本目を該当マガジンに追加'),
+('notechk', 'note_check.py 2本とも OK（対策257）'),
+('scan', '英中 scan.py 0件'),
+('scan_x', '英中 scan_extra.py 0本（対策259）'),
+('img1', '#1 グラフ画像 URL を img_1.txt に'),
+('x', 'X 3言語 全本（runs_all.txt の本数）'),
+('n1', 'note告知 N1（公開確認の後）'),
+('threads', 'Threads 3言語 全本（X の直後・日→英→中の交互。サイト告知は前日の持ち越しより先｜対策317）'),
+('ana_xja', '解析 X 日本語'),
+('ana_xen', '解析 X 英語'),
+('ana_xzh', '解析 X 中国語'),
+('ana_note', '解析 note（PV・スキ）'),
+('ana_cf', '解析 Cloudflare（サイト）'),
+('site', 'サイト 記事2本×3言語＋日々の値 同じ commit・本番確認'),
+('sc', 'Search Console 登録'),
+('note_prev', '前日の note 2本目をサイトの note 欄へ'),
+('n2', 'note告知 N2 予約 20:05'),
+('verify', '照合：verify.py（jsonl が無い日は Chrome で各言語の最初・最後と #1 の本文の先頭がファイルと一致）＋サイト告知と note 告知のカードがその言語の記事か（#534）'),
+('stale_size', 'stale.py 0件・size.py 0本（7-Z）'),
+('jcheck', '最後の報告を work/report.md に書き jcheck.py 0件（対策260）'),
+('p7', 'フェーズ7 プロジェクトと archive の両方'),
+('wake', '翌朝 8:16 の朝の準備（Chrome）が予約済み（list_triggers で確認。無ければこの会話から入れる）。証拠は trig_… と翌日の日付（12/8 本人「クロム見れば良くない？」・claude/61）'),
 ]
 # 12/7 #524：曜日の作業（継続事項294・314・26 PRODUCT 0章(d)）を ITEMS に足す。済にしないと gate.py report が「できなかったこと」に書かせる
 _WD=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).weekday()
@@ -56,6 +64,11 @@ elif c=='done':
     if k=='pre' and not re.search(r'マガジン|magazine',ev): sys.exit('STOP: pre は マガジン・Cloudflare・X の確認結果を書く')
     # 12/7 対策299〜301
     W='/home/claude/work/'
+    # 12/10 対策314：資料は承認①の前に。1本5件以上の URL が無ければ済にしない
+    if k=='site_src' and not ev.startswith('対象外（'):
+        p=W+'site_src.md'; n=len(set(re.findall(r'https?://[^\s）)」]+',open(p,encoding='utf-8').read()))) if os.path.exists(p) else 0
+        if n<10: sys.exit(f'STOP: work/site_src.md の出典 URL が {n} 件（2本で10件以上）。承認①の前に集める（対策314）')
+    if k=='design' and not d.get('site_src'): sys.exit('STOP: site_src が先。サイトの資料を集めてから設計表を送る（対策314）')
     if k=='trend' and not ev.startswith('対象外（'):
         today=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
         if not os.path.exists(W+'trend_x.txt') or today not in open(W+'trend_x.txt',encoding='utf-8').readline(): sys.exit('STOP: work/trend_x.txt（1行目に当日の日付）が無い。便1の直後に Chrome で取る（#511）')
