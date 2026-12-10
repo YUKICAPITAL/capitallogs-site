@@ -21,7 +21,7 @@ for n in ('d1','d2'):
         for k in ('slug','date','cats','sources'): T.setdefault(k,J.get(k))
         J['_t']=T if lang!='ja' else J
         if n=='d1':
-            chart(f'{P}/chart-{lang}.png',F,[2.51,3.60,4.45,5.30,5.63,5.85],{'ja':'指数の中の比率（%）','en':'Index weight (%)','zh':'指数中的占比（%）'}[lang],['#a9c1dc']*4+['#3b6ea5','#9aa5b1'],fmt='{:.1f}')
+            chart(f'{P}/chart-{lang}.png',F,[2.51,3.60,4.45,5.30,5.63,5.86],{'ja':'指数の中の比率（%）','en':'Index weight (%)','zh':'指数中的占比（%）'}[lang],['#a9c1dc']*4+['#3b6ea5','#9aa5b1'],fmt='{:.1f}')
             k=10 if lang=='en' else 1
             chart(f'{P}/chart2-{lang}.png',F[1:],[v/k for v in (87,156,223,250,267)],{'ja':'連動するお金の買い（億ドル）','en':'Index-fund buying ($ billion)','zh':'跟踪资金的买入（亿美元）'}[lang],['#a9c1dc']*3+['#3b6ea5','#9aa5b1'],fmt='{:.1f}' if k==10 else '{:.0f}')
         else:
