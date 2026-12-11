@@ -16,7 +16,7 @@
 <link rel="icon" href="../../../favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="../../../images/apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="../../../assets/style.css?v=20261211b">
+<link rel="stylesheet" href="../../../assets/style.css?v=20261211c">
 <style>
 .art{max-width:760px;margin:0 auto;padding:24px 0 48px}
 .art .meta{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--muted)}
@@ -63,10 +63,11 @@
 <main class="wrap"><article class="art">
 <div class="meta"><span class="chip">网络安全</span><span class="chip">量子</span><span class="chip">科技</span><span class="num">2026年12月4日</span><span class="langsw" style="margin-left:auto"><a href="../../../articles/nsa-post-quantum-migration/" data-setlang="ja">日本語</a><a href="../../../en/articles/nsa-post-quantum-migration/" data-setlang="en">EN</a><a href="../../../zh/articles/nsa-post-quantum-migration/" data-setlang="zh" class="on">中文</a></span></div>
 <h1>NSA在12月3日要求了什么？把CNSA 2.0的迁移期限与NIST的2035年方案并列，用Mosca不等式估算能否赶在“先窃取、后解密”之前</h1>
+<figure class="hero"><img width="1600" height="900" src="../../../images/articles/nsa-post-quantum-migration/photo.jpg" alt="" fetchpriority="high"><figcaption>图片：<a href="https://unsplash.com/photos/2JJ3wBHu4_0?utm_source=yuki_capital&amp;utm_medium=referral" rel="noopener">@kevinache</a>／Unsplash</figcaption></figure>
 <div class="lead"><p>12月3日，美国国家安全局（NSA）要求国家安全系统的运营者立即向抗量子密码迁移。亚马逊、苹果、谷歌、微软、OpenAI等发表联合声明表示支持。</p><p>NSA早在2022年就以名为“CNSA 2.0”的指南给出了迁移期限。这次的建议与那些期限有何不同？</p><p>本文的问题是：NSA的建议把迁移期限提前了多少？我把CNSA 2.0和NIST资料中的期限并列，用Mosca不等式估算能否赶在“先窃取、后解密”攻击之前。</p></div>
 <div class="tldr"><b>结论</b><ol><li>NSA在2022年的CNSA 2.0中按领域设定期限（如软件签名、网络设备），计划到2033年完成迁移。NIST提出到2035年停用现有公钥密码。</li><li>按Mosca不等式，当信息需保密的年数加上迁移所需年数超过量子计算机到来的年数，信息就有风险。需保密10年的信息，若量子计算机12年后到来，迁移只剩2年。</li><li>12月3日的建议与其说增加了新期限，不如说是改变了顺序：不等期限，现在就开始。由于依据未公开，究竟提前了什么尚不清楚。</li></ol></div>
 <div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 20px;font-size:13.5px">最新判断，每天在 X 更新 → <a href="https://x.com/YUKICAPITALchin">@YUKICAPITALchin</a></div>
-<figure class="hero"><img width="1600" height="900" src="../../../images/articles/nsa-post-quantum-migration/photo.jpg" alt="" fetchpriority="high"><figcaption>图片：<a href="https://unsplash.com/photos/2JJ3wBHu4_0?utm_source=yuki_capital&amp;utm_medium=referral" rel="noopener">@kevinache</a>／Unsplash</figcaption></figure>
+
 <div class="card">
 <h2>问题与背景</h2>
 <p>先统一用语。“抗量子密码”是被认为即使量子计算机实用化也难以破解的新密码。“CNSA 2.0”是NSA为国家安全系统规定的可用密码清单和迁移期限。</p>
@@ -122,6 +123,7 @@
 </main>
 <script>document.querySelectorAll('[data-setlang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.getAttribute('data-setlang'))}catch(e){}})});</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "abf23c1820ac43539efd93c2112996da"}'></script><!-- End Cloudflare Web Analytics -->
+<script defer src="/assets/ux.js?v=20261211c"></script>
 <script defer src="/assets/s.js"></script>
 </body>
 </html>

@@ -68,6 +68,8 @@ def build(J,lang,tpl,img_rel):
     b.append(f'<p>{L[3]}</p><div class="cta"><a class="btn-dark" href="https://x.com/{xh}">{L[4]}</a><a class="btn-light" href="https://note.com/capitallogs" style="border:1px solid var(--line)">note</a></div></div>')
     b.append('</article>')
     out=head+'\n'.join(b)+'\n'+tail
+    _f=re.search(r'<figure class="hero">.*?</figure>',out,re.S)
+    if _f: out=re.sub(r'</h1>',lambda x:'</h1>\n'+_f.group(0),out.replace(_f.group(0),'',1),count=1)  # 写真はタイトルの直後（2026-12-11）
     d=f'{SITE}/{pre}articles/{slug}'; os.makedirs(d,exist_ok=True)
     open(f'{d}/index.html','w',encoding='utf-8').write(out)
     return len(re.sub(r'\s','',re.sub(r'<[^>]+>','',out[out.index('<h1>'):out.index(L[2]) ])))
