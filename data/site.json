@@ -2025,7 +2025,7 @@
     {
       "slug": "anycolor-revenue-per-vtuber",
       "date": "2026-12-11",
-      "image": "images/articles/anycolor-revenue-per-vtuber/hero.jpg",
+      "image": "images/articles/anycolor-revenue-per-vtuber/photo.jpg",
       "category": "企業",
       "category_en": "Companies",
       "category_zh": "企业",
@@ -2048,7 +2048,7 @@
     {
       "slug": "timee-spot-work-market-size",
       "date": "2026-12-11",
-      "image": "images/articles/timee-spot-work-market-size/hero.jpg",
+      "image": "images/articles/timee-spot-work-market-size/photo.jpg",
       "category": "企業",
       "category_en": "Companies",
       "category_zh": "企业",
@@ -2071,7 +2071,7 @@
     {
       "slug": "spacex-float-nasdaq100-buying",
       "date": "2026-12-10",
-      "image": "images/articles/spacex-float-nasdaq100-buying/hero.jpg",
+      "image": "images/articles/spacex-float-nasdaq100-buying/photo.jpg",
       "category": "市場",
       "category_en": "Markets",
       "category_zh": "市场",
@@ -2094,7 +2094,7 @@
     {
       "slug": "department-store-land-value-3d-jfront",
       "date": "2026-12-10",
-      "image": "images/articles/department-store-land-value-3d-jfront/hero.jpg",
+      "image": "images/articles/department-store-land-value-3d-jfront/photo.jpg",
       "category": "企業",
       "category_en": "Companies",
       "category_zh": "企业",
@@ -2117,7 +2117,7 @@
     {
       "slug": "fed-final-hike-sp500-one-year",
       "date": "2026-12-09",
-      "image": "images/articles/fed-final-hike-sp500-one-year/hero.jpg",
+      "image": "images/articles/fed-final-hike-sp500-one-year/photo.jpg",
       "category": "市場",
       "category_en": "Markets",
       "category_zh": "市场",
@@ -2140,7 +2140,7 @@
     {
       "slug": "broadcom-ai-revenue-customer-concentration",
       "date": "2026-12-09",
-      "image": "images/articles/broadcom-ai-revenue-customer-concentration/hero.jpg",
+      "image": "images/articles/broadcom-ai-revenue-customer-concentration/photo.jpg",
       "category": "企業",
       "category_en": "Companies",
       "category_zh": "企业",
@@ -2163,7 +2163,7 @@
     {
       "slug": "lilly-retatrutide-zepbound-discontinuation",
       "date": "2026-12-08",
-      "image": "images/articles/lilly-retatrutide-zepbound-discontinuation/hero.jpg",
+      "image": "images/articles/lilly-retatrutide-zepbound-discontinuation/photo.jpg",
       "category": "企業",
       "category_en": "Companies",
       "category_zh": "企业",
@@ -2186,7 +2186,7 @@
     {
       "slug": "fsa-fund-lending-rate-breakeven",
       "date": "2026-12-08",
-      "image": "images/articles/fsa-fund-lending-rate-breakeven/hero.jpg",
+      "image": "images/articles/fsa-fund-lending-rate-breakeven/photo.jpg",
       "category": "金融",
       "category_en": "Finance",
       "category_zh": "金融",
@@ -2209,7 +2209,7 @@
     {
       "slug": "boj-rate-hike-deposit-mortgage-lag",
       "date": "2026-12-07",
-      "image": "images/articles/boj-rate-hike-deposit-mortgage-lag/hero.jpg",
+      "image": "images/articles/boj-rate-hike-deposit-mortgage-lag/photo.jpg",
       "category": "金融",
       "category_en": "Finance",
       "category_zh": "金融",
@@ -2232,7 +2232,7 @@
     {
       "slug": "inpex-oil-price-sensitivity-opec",
       "date": "2026-12-07",
-      "image": "images/articles/inpex-oil-price-sensitivity-opec/hero.jpg",
+      "image": "images/articles/inpex-oil-price-sensitivity-opec/photo.jpg",
       "category": "市場",
       "category_en": "Markets",
       "category_zh": "市场",
@@ -2255,7 +2255,7 @@
     {
       "slug": "japan-gdp-second-estimate-revision",
       "date": "2026-12-06",
-      "image": "images/articles/japan-gdp-second-estimate-revision/hero.jpg",
+      "image": "images/articles/japan-gdp-second-estimate-revision/photo.jpg",
       "category": "経済",
       "category_en": "Economy",
       "category_zh": "经济",
@@ -2278,7 +2278,7 @@
     {
       "slug": "sharp-kameyama-renesas-factory-conversion",
       "date": "2026-12-06",
-      "image": "images/articles/sharp-kameyama-renesas-factory-conversion/hero.jpg",
+      "image": "images/articles/sharp-kameyama-renesas-factory-conversion/photo.jpg",
       "category": "企業分析",
       "category_en": "Company analysis",
       "category_zh": "企业分析",
@@ -2301,7 +2301,7 @@
     {
       "slug": "nvidia-nt-10q-late-filing",
       "date": "2026-12-05",
-      "image": "images/articles/nvidia-nt-10q-late-filing/hero.jpg",
+      "image": "images/articles/nvidia-nt-10q-late-filing/photo.jpg",
       "category": "企業分析",
       "category_en": "Company analysis",
       "category_zh": "企业分析",
@@ -2325,7 +2325,7 @@
     {
       "slug": "major-sq-nikkei-deviation",
       "date": "2026-12-05",
-      "image": "images/articles/major-sq-nikkei-deviation/hero.jpg",
+      "image": "images/articles/major-sq-nikkei-deviation/photo.jpg",
       "category": "相場・株",
       "category_en": "Markets",
       "category_zh": "市场·股票",
@@ -2349,7 +2349,7 @@
     {
       "slug": "what-is-post-quantum-cryptography",
       "date": "2026-12-04",
-      "image": "images/articles/what-is-post-quantum-cryptography/hero.jpg",
+      "image": "images/articles/what-is-post-quantum-cryptography/photo.jpg",
       "category": "量子",
       "category_en": "Quantum",
       "category_zh": "量子",
@@ -2373,7 +2373,7 @@
     {
       "slug": "nsa-post-quantum-migration",
       "date": "2026-12-04",
-      "image": "images/articles/nsa-post-quantum-migration/hero.jpg",
+      "image": "images/articles/nsa-post-quantum-migration/photo.jpg",
       "category": "サイバーセキュリティ",
       "category_en": "Cybersecurity",
       "category_zh": "网络安全",
@@ -2397,7 +2397,7 @@
     {
       "slug": "skylark-half-price-coupon",
       "date": "2026-12-03",
-      "image": "images/articles/skylark-half-price-coupon/hero.jpg",
+      "image": "images/articles/skylark-half-price-coupon/photo.jpg",
       "category": "企業分析",
       "category_en": "Company analysis",
       "category_zh": "企业分析",
@@ -2421,7 +2421,7 @@
     {
       "slug": "lawson-cooking-robot",
       "date": "2026-12-03",
-      "image": "images/articles/lawson-cooking-robot/hero.jpg",
+      "image": "images/articles/lawson-cooking-robot/photo.jpg",
       "category": "実業",
       "category_en": "Business",
       "category_zh": "实业",
@@ -2445,7 +2445,7 @@
     {
       "slug": "berkshire-japan-trading-houses-multiple",
       "date": "2026-12-02",
-      "image": "images/articles/berkshire-japan-trading-houses-multiple/hero.jpg",
+      "image": "images/articles/berkshire-japan-trading-houses-multiple/photo.jpg",
       "category": "企業分析",
       "category_en": "Company analysis",
       "category_zh": "企业分析",
@@ -2469,7 +2469,7 @@
     {
       "slug": "buffett-ceo-exit-stock-reaction",
       "date": "2026-12-02",
-      "image": "images/articles/buffett-ceo-exit-stock-reaction/hero.jpg",
+      "image": "images/articles/buffett-ceo-exit-stock-reaction/photo.jpg",
       "category": "相場・株",
       "category_en": "Markets",
       "category_zh": "市场·股票",
@@ -2493,7 +2493,7 @@
     {
       "slug": "housing-starts-construction-cost",
       "date": "2026-12-01",
-      "image": "images/articles/housing-starts-construction-cost/hero.jpg",
+      "image": "images/articles/housing-starts-construction-cost/photo.jpg",
       "category": "不動産",
       "category_en": "Real estate",
       "category_zh": "房地产",
@@ -2517,7 +2517,7 @@
     {
       "slug": "fed-boj-same-month-hikes",
       "date": "2026-12-01",
-      "image": "images/articles/fed-boj-same-month-hikes/hero.jpg",
+      "image": "images/articles/fed-boj-same-month-hikes/photo.jpg",
       "category": "金融・銀行",
       "category_en": "Finance & banks",
       "category_zh": "金融·银行",
@@ -2541,7 +2541,7 @@
     {
       "slug": "kospi-two-stock-concentration",
       "date": "2026-11-30",
-      "image": "images/articles/kospi-two-stock-concentration/hero.jpg",
+      "image": "images/articles/kospi-two-stock-concentration/photo.jpg",
       "category": "相場・株",
       "category_en": "Markets",
       "category_zh": "市场·股票",
@@ -2565,7 +2565,7 @@
     {
       "slug": "wacom-mbo-relisting",
       "date": "2026-11-29",
-      "image": "images/articles/wacom-mbo-relisting/hero.jpg",
+      "image": "images/articles/wacom-mbo-relisting/photo.jpg",
       "category": "相場・株",
       "category_en": "Markets",
       "category_zh": "市场·股票",
@@ -2589,7 +2589,7 @@
     {
       "slug": "kabuand-transfer-fee",
       "date": "2026-11-28",
-      "image": "images/articles/kabuand-transfer-fee/hero.jpg",
+      "image": "images/articles/kabuand-transfer-fee/photo.jpg",
       "category": "相場・株",
       "category_en": "Markets",
       "category_zh": "市场·股票",
@@ -2613,7 +2613,7 @@
     {
       "slug": "tob-premium-activists",
       "date": "2026-11-27",
-      "image": "images/articles/tob-premium-activists/hero.jpg",
+      "image": "images/articles/tob-premium-activists/photo.jpg",
       "category": "企業分析",
       "category_en": "Company analysis",
       "category_zh": "企业分析",
@@ -2637,7 +2637,7 @@
     {
       "slug": "us-tariff-14-economies-deficit",
       "date": "2026-11-26",
-      "image": "images/articles/us-tariff-14-economies-deficit/hero.jpg",
+      "image": "images/articles/us-tariff-14-economies-deficit/photo.jpg",
       "category": "経済",
       "category_en": "Economy",
       "category_zh": "经济",
@@ -2661,7 +2661,7 @@
     {
       "slug": "ipo-below-offer-one-year",
       "date": "2026-11-25",
-      "image": "images/articles/ipo-below-offer-one-year/hero.jpg",
+      "image": "images/articles/ipo-below-offer-one-year/photo.jpg",
       "category": "市場",
       "category_en": "Markets",
       "category_zh": "市场",
@@ -2685,7 +2685,7 @@
     {
       "slug": "vc-fee-performance-link",
       "date": "2026-11-24",
-      "image": "images/articles/vc-fee-performance-link/hero.jpg",
+      "image": "images/articles/vc-fee-performance-link/photo.jpg",
       "category": "金融",
       "category_en": "Finance",
       "category_zh": "金融",
@@ -2709,7 +2709,7 @@
     {
       "slug": "boj-rates-tokyo-condo-prices",
       "date": "2026-11-23",
-      "image": "images/articles/boj-rates-tokyo-condo-prices/hero.jpg",
+      "image": "images/articles/boj-rates-tokyo-condo-prices/photo.jpg",
       "category": "経済",
       "category_en": "Economy",
       "category_zh": "经济",
@@ -2733,7 +2733,7 @@
     {
       "slug": "overseas-data-center-tax",
       "date": "2026-11-22",
-      "image": "images/articles/overseas-data-center-tax/hero.jpg",
+      "image": "images/articles/overseas-data-center-tax/photo.jpg",
       "category": "経済",
       "category_en": "Economy",
       "category_zh": "经济",
@@ -2757,7 +2757,7 @@
     {
       "slug": "ai-selloff-november-2026",
       "date": "2026-11-21",
-      "image": "images/articles/ai-selloff-november-2026/hero.jpg",
+      "image": "images/articles/ai-selloff-november-2026/photo.jpg",
       "category": "相場・株",
       "category_en": "Markets",
       "category_zh": "市场",
@@ -2781,7 +2781,7 @@
     {
       "slug": "mega-ipo-one-year-after",
       "date": "2026-11-20",
-      "image": "images/articles/mega-ipo-one-year-after/hero.jpg",
+      "image": "images/articles/mega-ipo-one-year-after/photo.jpg",
       "category": "相場・株",
       "category_en": "Markets",
       "category_zh": "市场",
@@ -2805,7 +2805,7 @@
     {
       "slug": "japan-trade-deficit-oct-2026",
       "date": "2026-11-19",
-      "image": "images/articles/japan-trade-deficit-oct-2026/hero.jpg",
+      "image": "images/articles/japan-trade-deficit-oct-2026/photo.jpg",
       "category": "経済",
       "category_en": "Economy",
       "category_zh": "经济",
@@ -2829,7 +2829,7 @@
     {
       "slug": "bank-broker-scandal-history",
       "date": "2026-11-18",
-      "image": "images/articles/bank-broker-scandal-history/hero.jpg",
+      "image": "images/articles/bank-broker-scandal-history/photo.jpg",
       "category": "金融・銀行",
       "category_en": "Finance & banks",
       "category_zh": "金融·银行",
@@ -2853,7 +2853,7 @@
     {
       "slug": "boj-december-hike-2006-compare",
       "date": "2026-11-17",
-      "image": "images/articles/boj-december-hike-2006-compare/hero.jpg",
+      "image": "images/articles/boj-december-hike-2006-compare/photo.jpg",
       "category": "経済",
       "category_en": null,
       "category_zh": null,
@@ -2877,7 +2877,7 @@
     {
       "slug": "cyberattack-disclosure-stock-recovery",
       "date": "2026-11-16",
-      "image": "images/articles/cyberattack-disclosure-stock-recovery/hero.jpg",
+      "image": "images/articles/cyberattack-disclosure-stock-recovery/photo.jpg",
       "category": "テクノロジー",
       "category_en": null,
       "category_zh": null,
@@ -2901,7 +2901,7 @@
     {
       "slug": "anthropic-lockup-one-month",
       "date": "2026-11-15",
-      "image": "images/articles/anthropic-lockup-one-month/hero.jpg",
+      "image": "images/articles/anthropic-lockup-one-month/photo.jpg",
       "category": "相場・株",
       "category_en": "Markets",
       "category_zh": "市场·股票",
@@ -2925,7 +2925,7 @@
     {
       "slug": "jgb-flat35-tokyo-condo",
       "date": "2026-11-14",
-      "image": "images/articles/jgb-flat35-tokyo-condo/hero.jpg",
+      "image": "images/articles/jgb-flat35-tokyo-condo/photo.jpg",
       "category": "経済",
       "category_en": "Economy",
       "category_zh": "经济",
@@ -2949,7 +2949,7 @@
     {
       "slug": "tesla-spacex-exchange-ratio",
       "date": "2026-11-13",
-      "image": "images/articles/tesla-spacex-exchange-ratio/hero.jpg",
+      "image": "images/articles/tesla-spacex-exchange-ratio/photo.jpg",
       "category": "経済",
       "category_en": "Economy",
       "category_zh": "经济",
@@ -2973,7 +2973,7 @@
     {
       "slug": "mansion-resale-tax",
       "date": "2026-11-12",
-      "image": "images/articles/mansion-resale-tax/hero.jpg",
+      "image": "images/articles/mansion-resale-tax/photo.jpg",
       "category": "不動産",
       "category_en": "Real estate",
       "category_zh": "房地产",
@@ -2997,7 +2997,7 @@
     {
       "slug": "quantum-cash-runway",
       "date": "2026-11-11",
-      "image": "images/articles/quantum-cash-runway/hero.jpg",
+      "image": "images/articles/quantum-cash-runway/photo.jpg",
       "category": "量子",
       "category_en": "Quantum",
       "category_zh": "量子",
@@ -3021,7 +3021,7 @@
     {
       "slug": "anthropic-ipo-size-history",
       "date": "2026-11-10",
-      "image": "images/articles/anthropic-ipo-size-history/hero.jpg",
+      "image": "images/articles/anthropic-ipo-size-history/photo.jpg",
       "category": "相場・株",
       "category_en": "Markets",
       "category_zh": "股市",
@@ -3045,7 +3045,7 @@
     {
       "slug": "megabank-interim-2026",
       "date": "2026-11-09",
-      "image": "images/articles/megabank-interim-2026/hero.jpg",
+      "image": "images/articles/megabank-interim-2026/photo.jpg",
       "category": "金融・銀行",
       "category_en": "Finance & banks",
       "category_zh": "金融·银行",
@@ -3069,7 +3069,7 @@
     {
       "slug": "nota-ipo-valuation",
       "date": "2026-11-08",
-      "image": "images/articles/nota-ipo-valuation/hero.jpg",
+      "image": "images/articles/nota-ipo-valuation/photo.jpg",
       "category": "企業分析",
       "category_en": "Company analysis",
       "category_zh": "企业分析",
@@ -3093,7 +3093,7 @@
     {
       "slug": "softbank-ltv-musk-democrats",
       "date": "2026-11-07",
-      "image": "images/articles/softbank-ltv-musk-democrats/hero.jpg",
+      "image": "images/articles/softbank-ltv-musk-democrats/photo.jpg",
       "category": "企業分析",
       "category_en": "Company analysis",
       "category_zh": "企业分析",
@@ -3117,7 +3117,7 @@
     {
       "slug": "china-merger-review",
       "date": "2026-11-06",
-      "image": "images/articles/china-merger-review/hero.jpg",
+      "image": "images/articles/china-merger-review/photo.jpg",
       "category": "経済",
       "category_en": "Economy",
       "category_zh": "经济",
@@ -3141,7 +3141,7 @@
     {
       "slug": "musk-474m-midterm-votes",
       "date": "2026-11-05",
-      "image": "images/articles/musk-474m-midterm-votes/hero.jpg",
+      "image": "images/articles/musk-474m-midterm-votes/photo.jpg",
       "category": "政治",
       "category_en": "Politics",
       "category_zh": "政治",
@@ -3165,7 +3165,7 @@
     {
       "slug": "memory-price-floor",
       "date": "2026-11-04",
-      "image": "images/articles/memory-price-floor/hero.jpg",
+      "image": "images/articles/memory-price-floor/photo.jpg",
       "category": "テクノロジー",
       "category_en": "Technology",
       "category_zh": "科技",
@@ -3189,7 +3189,7 @@
     {
       "slug": "ai-power-supply-2030",
       "date": "2026-11-02",
-      "image": "images/articles/ai-power-supply-2030/hero.jpg",
+      "image": "images/articles/ai-power-supply-2030/photo.jpg",
       "category": "AI",
       "category_en": "AI",
       "category_zh": "AI",
@@ -3213,7 +3213,7 @@
     {
       "slug": "anthropic-s1-breakeven",
       "date": "2026-11-01",
-      "image": "images/articles/anthropic-s1-breakeven/hero.jpg",
+      "image": "images/articles/anthropic-s1-breakeven/photo.jpg",
       "category": "AI",
       "category_en": "AI",
       "category_zh": "AI",
@@ -3237,7 +3237,7 @@
     {
       "slug": "boj-hike-megabank-nii",
       "date": "2026-10-31",
-      "image": "images/articles/boj-hike-megabank-nii/hero.jpg",
+      "image": "images/articles/boj-hike-megabank-nii/photo.jpg",
       "category": "金融・銀行",
       "category_en": "Finance & banks",
       "category_zh": "金融·银行",
@@ -3261,7 +3261,7 @@
     {
       "slug": "ai-capex-payback",
       "date": "2026-10-30",
-      "image": "images/articles/ai-capex-payback/hero.jpg",
+      "image": "images/articles/ai-capex-payback/photo.jpg",
       "category": "AI",
       "category_en": "AI",
       "category_zh": "AI",
@@ -3285,7 +3285,7 @@
     {
       "slug": "cb-meeting-frequency",
       "date": "2026-10-29",
-      "image": "images/articles/cb-meeting-frequency/hero.jpg",
+      "image": "images/articles/cb-meeting-frequency/photo.jpg",
       "category": "経済",
       "category_en": "Economy",
       "category_zh": "经济",
@@ -3309,7 +3309,7 @@
     {
       "slug": "waymo-tesla-autonomy",
       "date": "2026-10-28",
-      "image": "images/articles/waymo-tesla-autonomy/hero.jpg",
+      "image": "images/articles/waymo-tesla-autonomy/photo.jpg",
       "category": "テクノロジー",
       "category_en": "Technology",
       "category_zh": "科技",
@@ -3333,7 +3333,7 @@
     {
       "slug": "anthropic-openai-ipo-valuation",
       "date": "2026-10-27",
-      "image": "images/articles/anthropic-openai-ipo-valuation/hero.jpg",
+      "image": "images/articles/anthropic-openai-ipo-valuation/photo.jpg",
       "category": "AI",
       "category_en": "AI",
       "category_zh": "AI",
@@ -3358,7 +3358,7 @@
     {
       "slug": "spacex-debt-vs-coreweave",
       "date": "2026-10-26",
-      "image": "images/articles/spacex-debt-vs-coreweave/hero.jpg",
+      "image": "images/articles/spacex-debt-vs-coreweave/photo.jpg",
       "category": "宇宙",
       "category_en": "Space",
       "category_zh": "航天",
@@ -3383,7 +3383,7 @@
     {
       "slug": "megabank-core-systems",
       "date": "2026-10-25",
-      "image": "images/articles/megabank-core-systems/hero.jpg",
+      "image": "images/articles/megabank-core-systems/photo.jpg",
       "category": "金融・銀行",
       "category_en": "Finance & banks",
       "category_zh": "金融·银行",
@@ -3408,7 +3408,7 @@
     {
       "slug": "cyber-crash-scenarios",
       "date": "2026-10-24",
-      "image": "images/articles/cyber-crash-scenarios/hero.jpg",
+      "image": "images/articles/cyber-crash-scenarios/photo.jpg",
       "category": "サイバーセキュリティ",
       "category_en": "Cybersecurity",
       "category_zh": "网络安全",
@@ -3433,7 +3433,7 @@
     {
       "slug": "supply-chain-shield",
       "date": "2026-10-23",
-      "image": "images/articles/supply-chain-shield/hero.jpg",
+      "image": "images/articles/supply-chain-shield/photo.jpg",
       "category": "サイバーセキュリティ",
       "category_en": "Cybersecurity",
       "category_zh": "网络安全",
@@ -3457,7 +3457,7 @@
     {
       "slug": "php2shell-48-hours",
       "date": "2026-10-22",
-      "image": "images/articles/php2shell-48-hours/hero.jpg",
+      "image": "images/articles/php2shell-48-hours/photo.jpg",
       "category": "サイバーセキュリティ",
       "category_en": "Cybersecurity",
       "category_zh": "网络安全",
@@ -3481,7 +3481,7 @@
     {
       "slug": "space-company-ai-cloud",
       "date": "2026-10-21",
-      "image": "images/articles/space-company-ai-cloud/hero.jpg",
+      "image": "images/articles/space-company-ai-cloud/photo.jpg",
       "category": "宇宙",
       "category_en": "Space",
       "category_zh": "航天",
@@ -3505,7 +3505,7 @@
     {
       "slug": "quantum-four-approaches",
       "date": "2026-10-20",
-      "image": "images/articles/quantum-four-approaches/hero.jpg",
+      "image": "images/articles/quantum-four-approaches/photo.jpg",
       "category": "量子",
       "category_en": "Quantum",
       "category_zh": "量子",

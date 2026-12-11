@@ -7,11 +7,11 @@
 <meta name="description" content="2026年10月21日夜，驱动大量网站的编程语言PHP被公开存在两个缺陷，攻击者无需登录即可能接管服务器。 身在东京的我，用开发方和公共机构的一手资料，按时间顺序整理从预告、修正版发布到日本国内服务集体停摆的经过。 缺陷的原理、AI扮演的角…">
 <meta property="og:title" content="PHP2Shell的48小时：支撑七成网站的语言缺陷，是如何被发现、又如何被堵上的">
 <meta property="og:description" content="2026年10月21日夜，驱动大量网站的编程语言PHP被公开存在两个缺陷，攻击者无需登录即可能接管服务器。 身在东京的我，用开发方和公共机构的一手资料，按时间顺序整理从预告、修正版发布到日本国内服务集体停摆的经过。 缺陷的原理、AI扮演的角色，以及今后可能发生的事，我也对照自己公司的防守来确认一遍。">
-<meta property="og:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/php2shell-48-hours/hero.jpg">
+<meta property="og:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/php2shell-48-hours/photo.jpg">
 <meta property="og:url" content="https://yuki-capital.com/zh/articles/php2shell-48-hours/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@capitallogs">
-<meta name="twitter:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/php2shell-48-hours/hero.jpg">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/php2shell-48-hours/photo.jpg">
 <meta property="og:type" content="article">
 <link rel="icon" href="../../../favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="../../../images/apple-touch-icon.png">
@@ -50,7 +50,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:site_name" content="YUKI CAPITAL">
 <meta property="article:published_time" content="2026-10-22">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "PHP2Shell的48小时：支撑七成网站的语言缺陷，是如何被发现、又如何被堵上的", "description": "2026年10月21日夜，驱动大量网站的编程语言PHP被公开存在两个缺陷，攻击者无需登录即可能接管服务器。 身在东京的我，用开发方和公共机构的一手资料，按时间顺序整理从预告、修正版发布到日本国内服务集体停摆的经过。 缺陷的原理、AI扮演的角色，以及今后可能发生的事，我也对照自己公司的防守来确认一遍。", "datePublished": "2026-10-22", "dateModified": "2026-10-22", "inLanguage": "zh-Hans", "image": ["https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/php2shell-48-hours/hero.jpg"], "author": {"@type": "Person", "name": "YUKI CAPITAL", "url": "https://yuki-capital.com/"}, "publisher": {"@type": "Organization", "name": "YUKI CAPITAL", "logo": {"@type": "ImageObject", "url": "https://yuki-capital.com/images/icon.png"}}, "mainEntityOfPage": "https://yuki-capital.com/zh/articles/php2shell-48-hours/", "keywords": ["网络安全", "科技", "AI"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "PHP2Shell的48小时：支撑七成网站的语言缺陷，是如何被发现、又如何被堵上的", "description": "2026年10月21日夜，驱动大量网站的编程语言PHP被公开存在两个缺陷，攻击者无需登录即可能接管服务器。 身在东京的我，用开发方和公共机构的一手资料，按时间顺序整理从预告、修正版发布到日本国内服务集体停摆的经过。 缺陷的原理、AI扮演的角色，以及今后可能发生的事，我也对照自己公司的防守来确认一遍。", "datePublished": "2026-10-22", "dateModified": "2026-10-22", "inLanguage": "zh-Hans", "image": ["https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/php2shell-48-hours/photo.jpg"], "author": {"@type": "Person", "name": "YUKI CAPITAL", "url": "https://yuki-capital.com/"}, "publisher": {"@type": "Organization", "name": "YUKI CAPITAL", "logo": {"@type": "ImageObject", "url": "https://yuki-capital.com/images/icon.png"}}, "mainEntityOfPage": "https://yuki-capital.com/zh/articles/php2shell-48-hours/", "keywords": ["网络安全", "科技", "AI"]}</script>
 <!--/seo-->
 </head>
 <body>
@@ -63,7 +63,7 @@
 <div class="meta"><span class="chip">网络安全</span><span class="chip">科技</span><span class="chip">AI</span><span class="num">2026年10月22日</span><span class="langsw" style="margin-left:auto"><a href="../../../articles/php2shell-48-hours/" data-setlang="ja">日本語</a><a href="../../../en/articles/php2shell-48-hours/" data-setlang="en">EN</a><a href="../../../zh/articles/php2shell-48-hours/" data-setlang="zh" class="on">中文</a></span></div>
 <h1>PHP2Shell的48小时：支撑七成网站的语言缺陷，是如何被发现、又如何被堵上的</h1>
 <div class="lead"><p>2026年10月21日夜，驱动大量网站的编程语言PHP被公开存在两个缺陷，攻击者无需登录即可能接管服务器。</p><p>身在东京的我，用开发方和公共机构的一手资料，按时间顺序整理从预告、修正版发布到日本国内服务集体停摆的经过。</p><p>缺陷的原理、AI扮演的角色，以及今后可能发生的事，我也对照自己公司的防守来确认一遍。</p></div>
-<figure class="hero"><img width="1600" height="900" src="../../../images/articles/php2shell-48-hours/hero.jpg" alt="" fetchpriority="high"><figcaption>图片：<a href="https://unsplash.com/photos/OqtafYT5kTw?utm_source=yuki_capital&amp;utm_medium=referral" rel="noopener">@ilyapavlov</a>／Unsplash</figcaption></figure>
+<figure class="hero"><img width="1600" height="900" src="../../../images/articles/php2shell-48-hours/photo.jpg" alt="" fetchpriority="high"><figcaption>图片：<a href="https://unsplash.com/photos/OqtafYT5kTw?utm_source=yuki_capital&amp;utm_medium=referral" rel="noopener">@ilyapavlov</a>／Unsplash</figcaption></figure>
 <div class="card">
 <h2>从预告到修正版，发生了什么</h2>
 <p>起因是信息比预定的公开时间提前泄露。10月20日15时20分（协调世界时）左右，一个技术论坛上出现了预告这两个缺陷的帖子，随后被删除。PHP安全团队在同一天19时33分（日本时间21日4时33分）通过邮件列表预告了发布。</p>

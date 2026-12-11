@@ -7,11 +7,11 @@
 <meta name="description" content="On the night of October 21, 2026, two flaws that could let attackers take over servers without logging in were disclosed in PHP, the language that runs much of…">
 <meta property="og:title" content="48 hours of PHP2Shell: how flaws in the language behind 70% of the web were found and closed">
 <meta property="og:description" content="On the night of October 21, 2026, two flaws that could let attackers take over servers without logging in were disclosed in PHP, the language that runs much of the web. Here in Tokyo, I lay out the timeline from the advance notice to the fixed releases and the wave of service shutdowns in Japan, using primary sources from the developers and public agencies. I also check how the flaws work, what role AI played and what could happen next, setting it all against how my own company defends itself.">
-<meta property="og:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/php2shell-48-hours/hero.jpg">
+<meta property="og:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/php2shell-48-hours/photo.jpg">
 <meta property="og:url" content="https://yuki-capital.com/en/articles/php2shell-48-hours/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@capitallogs">
-<meta name="twitter:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/php2shell-48-hours/hero.jpg">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/php2shell-48-hours/photo.jpg">
 <meta property="og:type" content="article">
 <link rel="icon" href="../../../favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="../../../images/apple-touch-icon.png">
@@ -50,7 +50,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="YUKI CAPITAL">
 <meta property="article:published_time" content="2026-10-22">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "48 hours of PHP2Shell: how flaws in the language behind 70% of the web were found and closed", "description": "On the night of October 21, 2026, two flaws that could let attackers take over servers without logging in were disclosed in PHP, the language that runs much of the web. Here in Tokyo, I lay out the ti", "datePublished": "2026-10-22", "dateModified": "2026-10-22", "inLanguage": "en", "image": ["https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/php2shell-48-hours/hero.jpg"], "author": {"@type": "Person", "name": "YUKI CAPITAL", "url": "https://yuki-capital.com/"}, "publisher": {"@type": "Organization", "name": "YUKI CAPITAL", "logo": {"@type": "ImageObject", "url": "https://yuki-capital.com/images/icon.png"}}, "mainEntityOfPage": "https://yuki-capital.com/en/articles/php2shell-48-hours/", "keywords": ["Cybersecurity", "Technology", "AI"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "48 hours of PHP2Shell: how flaws in the language behind 70% of the web were found and closed", "description": "On the night of October 21, 2026, two flaws that could let attackers take over servers without logging in were disclosed in PHP, the language that runs much of the web. Here in Tokyo, I lay out the ti", "datePublished": "2026-10-22", "dateModified": "2026-10-22", "inLanguage": "en", "image": ["https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/php2shell-48-hours/photo.jpg"], "author": {"@type": "Person", "name": "YUKI CAPITAL", "url": "https://yuki-capital.com/"}, "publisher": {"@type": "Organization", "name": "YUKI CAPITAL", "logo": {"@type": "ImageObject", "url": "https://yuki-capital.com/images/icon.png"}}, "mainEntityOfPage": "https://yuki-capital.com/en/articles/php2shell-48-hours/", "keywords": ["Cybersecurity", "Technology", "AI"]}</script>
 <!--/seo-->
 </head>
 <body>
@@ -63,7 +63,7 @@
 <div class="meta"><span class="chip">Cybersecurity</span><span class="chip">Technology</span><span class="chip">AI</span><span class="num">Oct 22, 2026</span><span class="langsw" style="margin-left:auto"><a href="../../../articles/php2shell-48-hours/" data-setlang="ja">日本語</a><a href="../../../en/articles/php2shell-48-hours/" data-setlang="en" class="on">EN</a><a href="../../../zh/articles/php2shell-48-hours/" data-setlang="zh">中文</a></span></div>
 <h1>48 hours of PHP2Shell: how flaws in the language behind 70% of the web were found and closed</h1>
 <div class="lead"><p>On the night of October 21, 2026, two flaws that could let attackers take over servers without logging in were disclosed in PHP, the language that runs much of the web.</p><p>Here in Tokyo, I lay out the timeline from the advance notice to the fixed releases and the wave of service shutdowns in Japan, using primary sources from the developers and public agencies.</p><p>I also check how the flaws work, what role AI played and what could happen next, setting it all against how my own company defends itself.</p></div>
-<figure class="hero"><img width="1600" height="900" src="../../../images/articles/php2shell-48-hours/hero.jpg" alt="" fetchpriority="high"><figcaption>Photo: <a href="https://unsplash.com/photos/OqtafYT5kTw?utm_source=yuki_capital&amp;utm_medium=referral" rel="noopener">@ilyapavlov</a> / Unsplash</figcaption></figure>
+<figure class="hero"><img width="1600" height="900" src="../../../images/articles/php2shell-48-hours/photo.jpg" alt="" fetchpriority="high"><figcaption>Photo: <a href="https://unsplash.com/photos/OqtafYT5kTw?utm_source=yuki_capital&amp;utm_medium=referral" rel="noopener">@ilyapavlov</a> / Unsplash</figcaption></figure>
 <div class="card">
 <h2>What happened between the advance notice and the fix</h2>
 <p>It started with information leaking ahead of the planned disclosure. Around 15:20 UTC on October 20, a post announcing the two flaws appeared on a tech forum and was later deleted. The PHP security team announced the release on its mailing list at 19:33 UTC the same day (04:33 on the 21st, Japan time).</p>

@@ -7,11 +7,11 @@
 <meta name="description" content="破解RSA-2048所需量子比特数的估算，从2019年的约2,000万个降到2025年的不到100万个。已公布的最大级机器约1,100个，差距约900倍；若量子比特数每1.5年翻一番，约需15年。">
 <meta property="og:title" content="量子计算机能破解RSA和比特币的加密吗？抗量子密码是什么——用Shor、Gidney和NIST的资料估算所需量子比特数与现有机器的差距">
 <meta property="og:description" content="破解RSA-2048所需量子比特数的估算，从2019年的约2,000万个降到2025年的不到100万个。已公布的最大级机器约1,100个，差距约900倍；若量子比特数每1.5年翻一番，约需15年。">
-<meta property="og:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/what-is-post-quantum-cryptography/hero.jpg">
+<meta property="og:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/what-is-post-quantum-cryptography/photo.jpg">
 <meta property="og:url" content="https://yuki-capital.com/zh/articles/what-is-post-quantum-cryptography/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@capitallogs">
-<meta name="twitter:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/what-is-post-quantum-cryptography/hero.jpg">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/what-is-post-quantum-cryptography/photo.jpg">
 <meta property="og:type" content="article">
 <link rel="icon" href="../../../favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="../../../images/apple-touch-icon.png">
@@ -51,7 +51,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:site_name" content="YUKI CAPITAL">
 <meta property="article:published_time" content="2026-12-04">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "量子计算机能破解RSA和比特币的加密吗？抗量子密码是什么——用Shor、Gidney和NIST的资料估算所需量子比特数与现有机器的差距", "description": "12月3日，美国国家安全局（NSA）要求国家安全系统的运营者立即向抗量子密码迁移。同一天，比特币一天内最多下跌11%，量子计算股大涨。“量子计算机会破解加密”这句话常被提起，却很少用数字说明。破解什么、需要多大的机器、何时可能发生，往往看不清。本文的问题是：量子计算机破解现有公钥密码需要多少量子比特，与现有机器差距多大？我从论文和美国标准文件中取数，估算达到所需的年数。", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "inLanguage": "zh-Hans", "image": ["https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/what-is-post-quantum-cryptography/hero.jpg"], "author": {"@type": "Person", "name": "YUKI CAPITAL", "url": "https://yuki-capital.com/"}, "publisher": {"@type": "Organization", "name": "YUKI CAPITAL", "logo": {"@type": "ImageObject", "url": "https://yuki-capital.com/images/icon.png"}}, "mainEntityOfPage": "https://yuki-capital.com/zh/articles/what-is-post-quantum-cryptography/", "keywords": ["量子", "网络安全", "科技"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "量子计算机能破解RSA和比特币的加密吗？抗量子密码是什么——用Shor、Gidney和NIST的资料估算所需量子比特数与现有机器的差距", "description": "12月3日，美国国家安全局（NSA）要求国家安全系统的运营者立即向抗量子密码迁移。同一天，比特币一天内最多下跌11%，量子计算股大涨。“量子计算机会破解加密”这句话常被提起，却很少用数字说明。破解什么、需要多大的机器、何时可能发生，往往看不清。本文的问题是：量子计算机破解现有公钥密码需要多少量子比特，与现有机器差距多大？我从论文和美国标准文件中取数，估算达到所需的年数。", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "inLanguage": "zh-Hans", "image": ["https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/what-is-post-quantum-cryptography/photo.jpg"], "author": {"@type": "Person", "name": "YUKI CAPITAL", "url": "https://yuki-capital.com/"}, "publisher": {"@type": "Organization", "name": "YUKI CAPITAL", "logo": {"@type": "ImageObject", "url": "https://yuki-capital.com/images/icon.png"}}, "mainEntityOfPage": "https://yuki-capital.com/zh/articles/what-is-post-quantum-cryptography/", "keywords": ["量子", "网络安全", "科技"]}</script>
 <!--/seo-->
 </head>
 <body>
@@ -66,7 +66,7 @@
 <div class="lead"><p>12月3日，美国国家安全局（NSA）要求国家安全系统的运营者立即向抗量子密码迁移。同一天，比特币一天内最多下跌11%，量子计算股大涨。</p><p>“量子计算机会破解加密”这句话常被提起，却很少用数字说明。破解什么、需要多大的机器、何时可能发生，往往看不清。</p><p>本文的问题是：量子计算机破解现有公钥密码需要多少量子比特，与现有机器差距多大？我从论文和美国标准文件中取数，估算达到所需的年数。</p></div>
 <div class="tldr"><b>结论</b><ol><li>破解RSA-2048所需物理量子比特数的估算，从2019年的约2,000万个降到2025年的不到100万个，6年间降至约二十分之一。</li><li>已公布的最大级机器约1,100个量子比特，距100万个约差900倍。若每1.5年翻一番，约需15年才能达到。</li><li>美国国家标准与技术研究院（NIST）于2024年8月发布三项抗量子密码标准，并提出到2035年停用现有公钥密码。防守方把期限放在了攻击方到来之前。</li></ol></div>
 <div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 20px;font-size:13.5px">最新判断，每天在 X 更新 → <a href="https://x.com/YUKICAPITALchin">@YUKICAPITALchin</a></div>
-<figure class="hero"><img width="1600" height="900" src="../../../images/articles/what-is-post-quantum-cryptography/hero.jpg" alt="" fetchpriority="high"><figcaption>图片：<a href="https://unsplash.com/photos/hEoOAYIo0oU?utm_source=yuki_capital&amp;utm_medium=referral" rel="noopener">@brechtcorbeel</a>／Unsplash</figcaption></figure>
+<figure class="hero"><img width="1600" height="900" src="../../../images/articles/what-is-post-quantum-cryptography/photo.jpg" alt="" fetchpriority="high"><figcaption>图片：<a href="https://unsplash.com/photos/hEoOAYIo0oU?utm_source=yuki_capital&amp;utm_medium=referral" rel="noopener">@brechtcorbeel</a>／Unsplash</figcaption></figure>
 <div class="card">
 <h2>问题与背景</h2>
 <p>先统一用语。“公钥密码”用任何人都能用的钥匙加密，只用主人持有的钥匙解密。网络通信和比特币签名主要依靠RSA和椭圆曲线密码两种方式。</p>

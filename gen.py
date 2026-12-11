@@ -20,13 +20,13 @@ def chart(path,labels,vals,ylabel,colors,title=None,fmt='{:+.1f}'):
     ax.tick_params(labelsize=11)
     if title: ax.set_title(title,fontsize=14)
     fig.tight_layout(); fig.savefig(path); plt.close(fig)
-def hero(path,text):
-    fig,ax=plt.subplots(figsize=(16,9),dpi=100)
-    fig.patch.set_facecolor('#1f2933'); ax.set_facecolor('#1f2933'); ax.axis('off')
-    ax.text(0.05,0.55,text,color='white',fontsize=46,fontweight='bold',va='center')
-    ax.text(0.05,0.32,'YUKI CAPITAL',color='#9fb3c8',fontsize=24)
-    fig.savefig(path,facecolor=fig.get_facecolor()); plt.close(fig)
-    from PIL import Image; Image.open(path).convert('RGB').save(path,quality=88)
+def hero(path,src):
+    """見出しの写真（実写）。src は Unsplash の photo-XXXX。文字だけの画像は作らない（2026-12-11 本人：記事に合う実写の写真）"""
+    import subprocess,os
+    if not str(src).startswith('photo-'): raise SystemExit('hero: Unsplash の photo-ID を渡す（文字の画像は使わない）')
+    path=path.replace('hero.jpg','photo.jpg'); os.makedirs(os.path.dirname(path),exist_ok=True)
+    r=subprocess.run(['curl','-s','-m','40','-o',path,'-w','%{http_code}',f'https://images.unsplash.com/{src}?w=1600&h=900&fit=crop&crop=entropy&q=80&fm=jpg'],capture_output=True,text=True)
+    if r.stdout!='200': raise SystemExit('hero: 写真を取れない '+r.stdout)
 def table(h,rows):
     return '<div class="tbl"><table><tr>'+''.join(f'<th>{html.escape(x)}</th>' for x in h)+'</tr>'+''.join('<tr>'+''.join(f'<td>{html.escape(x)}</td>' for x in r)+'</tr>' for r in rows)+'</table></div>'
 def build(J,lang,tpl,img_rel):
@@ -56,7 +56,7 @@ def build(J,lang,tpl,img_rel):
        '<div class="lead">'+''.join(f'<p>{html.escape(p)}</p>' for p in T['lead'])+'</div>',
        f'<div class="tldr"><b>{L[0]}</b><ol>'+''.join(f'<li>{html.escape(x)}</li>' for x in T['tldr'])+'</ol></div>',
        f'<div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 20px;font-size:13.5px">{L[1]}<a href="https://x.com/{xh}">@{xh}</a></div>',
-       f'<figure class="hero"><img width="1600" height="900" src="{up}images/articles/{slug}/hero.jpg" alt="image"><figcaption>{L[5]}</figcaption></figure>','<div class="card">']
+       f'<figure class="hero"><img width="1600" height="900" src="{up}images/articles/{slug}/photo.jpg" alt="" fetchpriority="high"><figcaption>{ {"ja":"写真：","en":"Photo: ","zh":"图片："}[lang]}<a href="https://unsplash.com/photos/{J["photo"]["id"]}?utm_source=yuki_capital&amp;utm_medium=referral" rel="noopener">@{J["photo"]["user"]}</a>{ {"ja":"／Unsplash","en":" / Unsplash","zh":"／Unsplash"}[lang]}</figcaption></figure>','<div class="card">']
     for h,ps in T['secs']:
         b.append(f'<h2>{html.escape(h)}</h2>')
         for p in ps:
