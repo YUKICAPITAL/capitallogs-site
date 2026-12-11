@@ -746,6 +746,12 @@
   },
   "note": [
     {
+      "date": "2026-12-11",
+      "title": "Nscale が Anthropic 向けの工事を止めた日。計算機の前に、まずお金が要る",
+      "url": "https://note.com/capitallogs/n/na852060ccf6d",
+      "image": "https://assets.st-note.com/production/uploads/images/347901831/rectangle_large_type_2_1ffc51fd3dae0d0d552e8508ab8543f2.png"
+    },
+    {
       "date": "2026-12-10",
       "title": "補助金61億ドルのマイクロン、自社株買いの条件は2029年まで続く。CHIPS法の契約と、コロナで休業した店の僕が見る「もらうお金の値段」",
       "url": "https://note.com/capitallogs/n/n1489b271e972",
@@ -2016,6 +2022,42 @@
     }
   ],
   "articles": [
+    {
+      "slug": "anycolor-revenue-per-vtuber",
+      "date": "2026-12-11",
+      "image": "images/articles/anycolor-revenue-per-vtuber/hero.jpg",
+      "category": "企業",
+      "category_en": "Companies",
+      "category_zh": "企业",
+      "tags": [
+        "company",
+        "markets"
+      ],
+      "title": "ANYCOLORが2度目の上方修正、VTuberの会社は1人あたりいくら稼いでいるのか――にじさんじとホロライブの売上と利益率を並べて試算",
+      "lead": "12月9日、にじさんじを運営するANYCOLORが、2027年4月期の上期（5〜10月）の決算と、通期の予想の引き上げを発表した。通期の売上高は625億円、営業利益は230億円の見通しになった。 翌10日の株価は、朝から14%を超えて上げ、東証プライムの値上がり率で首位になった。 本稿の問いは、VTuberの会社は所属する1人あたりでいくら稼いでいるのか、そして同じ業界の会社と比べて何が違うのか、である。公表された数字だけで試算する。",
+      "title_en": "ANYCOLOR raises its forecast a second time. How much does a VTuber company earn per talent? Estimating from Nijisanji and Hololive sales and margins",
+      "lead_en": "On December 9, ANYCOLOR, which runs Nijisanji, reported first-half results (May to October) for the year ending April 2027 and raised its full-year forecast. It now expects sales of ¥62.5 billion and operating profit of ¥23.0 billion. On the 10th the shares rose more than 14% from the morning and topped the gainers list on the Tokyo Prime market. This article asks how much a VTuber company earns per talent, and what sets it apart from its closest peer. I estimate using only published figures.",
+      "title_zh": "ANYCOLOR第二次上调预期，VTuber公司每位成员能赚多少？——对比彩虹社与Hololive的营收和利润率进行估算",
+      "lead_zh": "12月9日，运营彩虹社的ANYCOLOR公布了截至2027年4月财年的上半年（5至10月）业绩，并上调了全年预期。全年营收预计625亿日元（约3.87亿美元），营业利润预计230亿日元（约1.42亿美元）。10日，股价从早盘起上涨超过14%，在东证Prime市场涨幅居首。本文的问题是：VTuber公司平均每位所属成员能赚多少，与同行相比又有什么不同。只用公开的数字来估算。"
+    },
+    {
+      "slug": "timee-spot-work-market-size",
+      "date": "2026-12-11",
+      "image": "images/articles/timee-spot-work-market-size/hero.jpg",
+      "category": "企業",
+      "category_en": "Companies",
+      "category_zh": "企业",
+      "tags": [
+        "company",
+        "economy"
+      ],
+      "title": "タイミーの上期の経常は50.5億円、すきま時間の働き手の市場はどこまで大きくなったのか――総賃金1,503億円・延べ1.3億時間の推計から読む",
+      "lead": "12月10日、すきま時間の働き手と店や会社をつなぐタイミーが、今期の上期（5〜10月）の決算を出した。経常利益は50億5,800万円で、従来の予想39.8億〜43.7億円を大きく上回った。 翌11日の株価は、ストップ高の1,615円まで買われた。 本稿の問いは、タイミーの伸びの土台にある「スポットワーク」の市場が、どこまで大きくなったのか、である。公的な推計と会社の数字を並べて読む。",
+      "title_en": "Timee's first-half recurring profit hits ¥5.05 billion. How big has Japan's spot-work market become? Reading the estimates of ¥150.3 billion in wages and 130 million hours",
+      "lead_en": "On December 10, Timee, which connects people with spare hours to stores and companies in Japan, reported first-half results (May to October). Recurring profit was ¥5.058 billion, well above its earlier forecast of ¥3.98–4.37 billion. On the 11th the shares were bought up to the daily limit at ¥1,615. This article asks how large the \"spot work\" market behind Timee's growth has become. I read public estimates alongside the company's own numbers.",
+      "title_zh": "Timee上半年经常利润50.5亿日元，日本零工市场已经有多大？——从总工资1,503亿日元、累计约1.3亿小时的估算来看",
+      "lead_zh": "12月10日，把有空闲时间的人与店铺、企业连接起来的日本公司Timee，公布了上半年（5至10月）业绩。经常利润为50.58亿日元（约3,130万美元），大幅超过此前39.8亿至43.7亿日元的预期。11日，股价被买到涨停，报1,615日元。本文的问题是：支撑Timee增长的“零工（スポットワーク）”市场已经有多大。把公开的估算与公司的数字放在一起来读。"
+    },
     {
       "slug": "spacex-float-nasdaq100-buying",
       "date": "2026-12-10",
