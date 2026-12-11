@@ -688,3 +688,136 @@ html body .art + .site-footer,main > .site-footer{border-top:1px solid var(--lin
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 html,body{overflow-x:clip}
 .cats{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.cats::-webkit-scrollbar{display:none}
+
+/* ===== v3 2026-12-11 夕方：濃紺と金（トップは全面、記事は題の帯）===== */
+:root{--navy:#0A1020;--navy2:#111A2E;--navy3:#1A2540;--gold:#C8A464;--gold2:#E3CB97;--ivory:#F4EFE6;--on-navy:#E9ECF2;--on-navy2:#9AA4B6;--hair:rgba(200,164,100,.28)}
+body.home{background:var(--navy);color:var(--on-navy)}
+.home ::selection{background:rgba(200,164,100,.35)}
+/* ヘッダー */
+.home .site-header,.home .site-header.mast-header{background:rgba(10,16,32,.78);border-bottom:1px solid transparent}
+.home .site-header.scrolled{border-bottom-color:var(--hair);box-shadow:none}
+.home .mh-date{color:var(--on-navy2)}
+.home .langs-sw{background:rgba(255,255,255,.07)}.home .langs-sw a{color:var(--on-navy2)}.home .langs-sw a.on{background:var(--gold);color:var(--navy)}
+.home .hdr-actions .x,.home .hdr-actions .note{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+/* 書き出し */
+.home .masthead{padding:22px 0 6px;text-align:left}
+.home .mh-brand{color:#fff;font-size:15px;letter-spacing:.32em;font-weight:600}
+.home .mh-brand:hover{color:var(--gold2)}
+.home .mh-brand::before{content:"";display:inline-block;width:22px;height:1px;background:var(--gold);vertical-align:middle;margin-right:12px}
+.home .mh-tag{color:var(--on-navy2);font-size:13.5px;margin-top:10px}
+.home .mh-nav a{background:transparent;border-color:rgba(255,255,255,.16);color:var(--on-navy)}
+.home .mh-nav a:hover{border-color:var(--gold);color:#fff}
+.home .mh-nav a.on{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+/* 1画面目：写真を画面いっぱいに、題を大きく */
+.home .hero{display:flex;flex-direction:column;padding-top:18px}
+.home .hero-side{order:2;padding-top:0}
+.home .hero-main{order:1;padding-top:0}
+.home .hero-main .sh{display:none}
+.home .lead-art{margin:0 -20px;border-radius:0;box-shadow:none;background:#000}
+.home .lead-art img{aspect-ratio:auto;height:78vh;min-height:460px;max-height:760px;filter:saturate(.9)}
+.home .lead-art .b{padding:140px 24px 30px;background:linear-gradient(180deg,rgba(10,16,32,0) 0%,rgba(10,16,32,.55) 35%,rgba(10,16,32,.96) 100%)}
+.home .lead-art .kick{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase}
+.home .lead-art .kick b{background:transparent;border:1px solid var(--gold);color:var(--gold2);backdrop-filter:none}
+.home .lead-art .ttl{font-size:29px;line-height:1.38;letter-spacing:-.01em;margin-top:14px}
+.home .lead-art .dek{font-size:14.5px;color:rgba(255,255,255,.78);margin-top:12px}
+.home .lead-art .go{display:inline-flex;align-items:center;gap:10px;margin-top:20px;padding:12px 20px;border-radius:999px;background:var(--gold);color:var(--navy);font-weight:700;font-size:14px;transition:gap .2s,background .2s}
+.home .lead-art .go i{font-style:normal}
+.home .lead-art:hover .go{gap:16px;background:var(--gold2)}
+/* 総金融資産：金の細線に特大の数字 */
+.home .capital{margin-top:28px;background:transparent;border:1px solid var(--hair);border-radius:4px;box-shadow:none;padding:24px 20px;position:relative}
+.home .capital::before{content:"";position:absolute;left:20px;right:20px;top:-1px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.home .capital .eyebrow{color:var(--gold2);font-size:12px;letter-spacing:.14em}
+.home .capital .total{font-size:52px;letter-spacing:-.03em;color:#fff;margin-top:6px}
+.home .capital .total small{color:var(--on-navy2)}
+.home .capital .tiles{border-top-color:var(--hair)}
+.home .capital .tile{border-left-color:var(--hair)}
+.home .capital .tile span:first-child{color:var(--on-navy2)}
+.home .cap-more{color:var(--gold2);padding:0 2px}
+/* 今日の3本 */
+.home .today3{background:transparent;box-shadow:none;padding:0;margin-top:44px}
+.home .sh h2,.home .today3 .sh h2{color:#fff;font-size:13px;letter-spacing:.28em;text-transform:uppercase;font-weight:600}
+.home .sh h2::before{content:"";display:inline-block;width:18px;height:1px;background:var(--gold);vertical-align:middle;margin-right:10px}
+.home .sh .rule{background:var(--hair);height:1px}
+.home .sh .more{background:transparent;border:1px solid rgba(255,255,255,.16);color:var(--on-navy)}
+.home .sh .more:hover{border-color:var(--gold);color:var(--gold2)}
+.home .t3{border-bottom-color:rgba(255,255,255,.08);color:var(--on-navy);padding:18px 0}
+.home .t3 .n{background:transparent;color:var(--gold);font-size:30px;font-weight:300;width:44px;height:auto;justify-content:flex-start;font-family:'Inter',var(--sans)}
+.home .t3 .k{color:var(--on-navy2);letter-spacing:.12em}
+.home .t3 .t{color:#fff;font-size:16.5px}
+.home .t3:hover .t{color:var(--gold2)}
+/* 記事：スマホは横にめくるカード */
+.home .sec{padding-top:72px}
+.home .art-list{display:flex;flex-direction:row;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:8px -20px 0;padding:4px 20px 8px;scrollbar-width:none}
+.home .art-list::-webkit-scrollbar{display:none}
+.home .art-row{flex:0 0 78%;flex-direction:column-reverse;justify-content:flex-end;scroll-snap-align:start;background:var(--navy2);border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:0;overflow:hidden;box-shadow:none;margin:0;color:var(--on-navy)}
+.home .art-row:hover{color:#fff;transform:translateY(-3px);box-shadow:0 16px 32px -16px rgba(0,0,0,.6)}
+.home .art-row img{width:100%;height:auto;aspect-ratio:16/10;border-radius:0}
+.home .art-row .b{padding:16px 18px 20px}
+.home .art-row .ttl{color:#fff;font-size:16px}
+.home .kick{color:var(--on-navy2)}.home .kick b{color:var(--gold2)}
+.home .cats .chip{background:transparent;border-color:rgba(255,255,255,.16);color:var(--on-navy)}
+.home .cats .chip.dark{background:#fff;color:var(--navy);border-color:#fff}
+/* 台帳・カード */
+.home .ledger,.home .acc,.home #diary-card{background:var(--navy2);box-shadow:none;border:1px solid rgba(255,255,255,.06)}
+.home .ledger .lrow,.home .arch .row,.home .acc summary,.home .acc b{color:var(--on-navy);border-bottom-color:rgba(255,255,255,.07)}
+.home .ledger .lrow .k,.home .acc summary .s,.home .media .lrow small,.home .muted{color:var(--on-navy2)}
+.home .ledger a.lrow:hover .t,.home .note-row:hover .t{color:var(--gold2)}
+.home .note-row .t,.home .posts-list .lrow .t{color:#fff}
+.home .acc summary svg{stroke:var(--on-navy2)}
+.home .cond .row,.home .hold .row,.home .media-detail .row,.home #imp-list .row,.home #fol-list .row{border-bottom-color:rgba(255,255,255,.07);color:var(--on-navy)}
+.home .cond .row .t span{color:var(--on-navy2)}
+.home .chip{background:rgba(200,164,100,.14);color:var(--gold2)}
+.home #posts .langs a,.home .foot-links a{color:var(--gold2)}
+.home #diary-card .title{color:#fff}.home #diary-card p{color:#C9D0DC}
+.home .media .big{color:#fff}
+.home .today-row .t{background:var(--navy3);color:var(--on-navy2)}.home .today-row .t b{color:#fff}
+.home .bars div{background:var(--navy3)}.home .bars div.last{background:var(--gold)}
+.home .site-footer.about{background:#060A14;border-top:1px solid var(--hair)}
+.home .bottom-nav{background:rgba(10,16,32,.9);border-top-color:var(--hair)}
+.home .bottom-nav a{color:var(--on-navy2)}.home .bottom-nav a.active{color:var(--gold)}
+.home .rv{opacity:1;transform:none}
+
+@media (min-width:720px){
+  .home .masthead{padding:34px 0 8px}
+  .home .lead-art{margin:0;border-radius:6px}
+  .home .lead-art img{height:72vh}
+  .home .lead-art .b{padding:180px 48px 44px}
+  .home .lead-art .ttl{font-size:44px;max-width:860px}
+  .home .lead-art .dek{font-size:16px;max-width:680px}
+  .home .art-row{flex-basis:42%}
+}
+@media (min-width:1100px){
+  .home .hero{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:32px}
+  .home .hero-main{order:0}.home .hero-side{order:0}
+  .home .lead-art img{height:min(78vh,720px)}
+  .home .lead-art .ttl{font-size:42px}
+  .home .capital{margin-top:0}
+  .home .today3{margin-top:32px}
+  .home .art-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;margin:8px 0 0;padding:0;gap:24px}
+  .home .art-row{flex-basis:auto}
+}
+
+/* 記事のページ：題を濃紺の帯に、写真が帯にかかる */
+html.is-article body{background:linear-gradient(var(--navy) 0,var(--navy) var(--band,520px),var(--paper) var(--band,520px))}
+.is-article .site-header{background:rgba(10,16,32,.82)!important;border-bottom-color:transparent!important}
+.is-article .site-header .brand,.is-article .site-header .nav a{color:#fff}
+.is-article .site-header .nav a.primary::after{background:var(--gold)}
+.is-article .hdr-actions .x,.is-article .hdr-actions .note{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16)}
+.is-article .readbar{background:linear-gradient(90deg,var(--gold),var(--gold2))}
+html.is-article body .art .meta .chip{background:transparent;border:1px solid var(--gold);color:var(--gold2)}
+html.is-article body .art .meta .num,html.is-article body .art .meta .rt{color:var(--on-navy2)}
+html.is-article body .art .meta .langsw a{color:var(--on-navy2);background:transparent!important;border-color:rgba(255,255,255,.16)!important}
+html.is-article body .art .meta .langsw a[aria-current],html.is-article body .art .meta .langsw a.on{background:var(--gold)!important;color:var(--navy)!important}
+html.is-article body .art h1{color:#fff}
+html.is-article body .art h1 .dek{color:#C2CAD8}
+html.is-article body .art figure.hero img{box-shadow:0 30px 60px -28px rgba(0,0,0,.55)}
+html.is-article body .art .card h2[data-n]::before{color:#9C7A3C}
+html.is-article body .art .tldr::before{background:linear-gradient(var(--gold),#9C7A3C)}
+html.is-article body .art .tldr b{color:#9C7A3C}
+html.is-article body .art .tldr li::marker{color:#9C7A3C}
+.is-article .author{background:var(--navy)}
+.is-article .author .au-f{background:var(--gold);color:var(--navy)}
+.is-article .toc-side a.on{border-left-color:var(--gold)}.is-article .toc-side a.on span{color:#9C7A3C}
+.home .capital .total{white-space:nowrap}
+@media (max-width:719px){.home .lead-art .ttl{font-size:25px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.home .lead-art .dek{display:none}}
+@media (min-width:1100px){.home .capital .total{font-size:42px}}

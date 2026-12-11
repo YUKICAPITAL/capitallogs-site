@@ -17,6 +17,8 @@
   var art=document.querySelector('article.art');
   if(art&&art.querySelector('h1')){
     document.documentElement.classList.add('is-article');
+    var setBand=function(){var hf=art.querySelector('figure.hero');var y;if(hf){var r=hf.getBoundingClientRect();y=r.top+window.scrollY+r.height*0.5}else{var h1=art.querySelector('h1').getBoundingClientRect();y=h1.bottom+window.scrollY+40}document.documentElement.style.setProperty('--band',Math.round(y)+'px')};
+    setBand();window.addEventListener('resize',setBand);window.addEventListener('load',setBand);
     var card=art.querySelector('.card')||art;
     /* 読了時間（日本語・中文は1分500字、英語は1分230語） */
     var txt=card.innerText||'';

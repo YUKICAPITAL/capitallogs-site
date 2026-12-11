@@ -72,7 +72,7 @@
     $('t3-list').innerHTML=t3.slice(0,3).map(function(x,i){return '<a class="t3" href="'+esc(x[2])+'"><span class="n">0'+(i+1)+'</span><span><span class="k">'+esc(x[0])+'</span><span class="t">'+esc(x[1])+'</span></span></a>'}).join('');
     $('art-all').textContent=$('art-all2').textContent=T.art_all.replace('{n}',A0.length);
     if(A0[0]){ var a0=A0[0], tt=split(L(a0,'title')), cat=L(a0,'category')||'';
-      $('art-lead').innerHTML='<a class="lead-art" href="'+AP+esc(a0.slug)+'/">'+(a0.image?'<img src="'+esc(ROOT+a0.image)+'" alt="" width="1200" height="675">':'')+'<div class="b"><div class="kick"><b>'+esc(cat)+'</b>　'+esc(a0.date.slice(5).replace('-','/'))+'</div><div class="ttl">'+esc(tt[0])+'</div>'+(tt[1]?'<p class="dek">'+esc(tt[1])+'</p>':'')+'</div></a>'; }
+      $('art-lead').innerHTML='<a class="lead-art" href="'+AP+esc(a0.slug)+'/">'+(a0.image?'<img src="'+esc(ROOT+a0.image)+'" alt="" width="1200" height="675">':'')+'<div class="b"><div class="kick"><b>'+esc(cat)+'</b>　'+esc(a0.date.slice(5).replace('-','/'))+'</div><div class="ttl">'+esc(tt[0])+'</div>'+(tt[1]?'<p class="dek">'+esc(tt[1])+'</p>':'')+'<span class="go">'+({en:'Read the article',zh:'阅读全文'}[(document.documentElement.lang||'ja').slice(0,2)]||'記事を読む')+' <i>→</i></span></div></a>'; }
     var c=d.capital;
     $('c-label').textContent=L(c,'label');
     $('c-diff').textContent=pct(c.diff_pct); $('c-diff').className='num c-diff '+cls(c.diff_pct);
