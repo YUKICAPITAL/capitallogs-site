@@ -686,3 +686,5 @@ html body .art + .site-footer,main > .site-footer{border-top:1px solid var(--lin
   .is-article .toc-inline{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+html,body{overflow-x:clip}
+.cats{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.cats::-webkit-scrollbar{display:none}
