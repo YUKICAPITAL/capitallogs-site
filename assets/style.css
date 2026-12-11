@@ -384,3 +384,93 @@ html body .art h1 .dek{display:block;font-size:.62em;line-height:1.7;color:#3A3F
 .media .ledger,.media .acc{max-width:760px}
 .site-header{background:var(--paper)}
 .brand{font-family:var(--serif);letter-spacing:.12em}
+
+/* ===== 2026-12-11 全面作り直し（本人依頼：実写の写真・書体の変更・全体のデザイン）===== */
+:root{
+  --sans:'Inter','Zen Kaku Gothic New','Noto Sans SC','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic',system-ui,sans-serif;
+  --serif:var(--sans);
+  --paper:#F5F6F8;--bg:#F5F6F8;--card:#FFFFFF;
+  --ink:#0F1419;--ink2:#3C4652;--muted:#5D6773;--line:#E3E6EB;--rule:#0F1419;
+  --accent:#2350D8;--accent-soft:#EAF0FE;--tile:#E8EBF0;
+  --dark:#0F1419;--dark2:#1B222B;--dark-muted:#A6B0BC;
+  --radius:14px;--shadow:0 1px 2px rgba(15,20,25,.05),0 6px 20px rgba(15,20,25,.06);
+}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);font-feature-settings:"palt" 1;letter-spacing:.01em}
+.num,.media .big{font-family:'Inter',var(--sans);font-variant-numeric:tabular-nums;letter-spacing:0}
+.h2,.art h1,.art h2,.sh h2,.mh-brand,.brand,.lead-art .ttl,.art-row .ttl,.t3 .t,.t3 .n,.note-row .t,.diary .title,.capital .total,.site-footer.about h2,html body .art .tldr b{font-family:var(--sans)}
+/* ヘッダー：左にロゴ、細い1本線 */
+.site-header,.site-header.mast-header{background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.masthead{text-align:left;padding:6px 0 14px;border-bottom:0}
+.mh-brand{font-size:24px;font-weight:700;letter-spacing:.06em}
+.mh-tag{font-size:13px;margin-top:4px}
+.brand{letter-spacing:.08em;font-weight:700}
+.hdr-actions .x,.hdr-actions .note{background:var(--ink)}
+.langs-sw{background:var(--tile)}
+/* 見出し */
+.sh h2{font-size:21px;font-weight:700;letter-spacing:.01em}
+.sh .rule{background:var(--line)}
+.sh .more{font-weight:600}
+/* 今日の資本 */
+.capital{border-radius:18px;box-shadow:var(--shadow)}
+.capital .total{font-family:'Inter',var(--sans);font-weight:700;letter-spacing:-.02em}
+.cap-more{border-bottom:0;font-weight:600}
+/* 先頭の記事：写真を大きく */
+.lead-art img{border-radius:var(--radius);aspect-ratio:16/9;object-fit:cover;background:var(--tile)}
+.lead-art .ttl{font-weight:700;letter-spacing:-.005em}
+.lead-art .dek{color:var(--ink2)}
+.kick{font-size:12px;font-weight:500;letter-spacing:.02em}.kick b{font-weight:700}
+/* 記事のカード */
+.art-row{gap:14px;padding:14px 0}
+.art-row img{width:112px;height:84px;border-radius:10px;background:var(--tile)}
+.art-row .ttl{font-weight:700;font-size:15.5px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.t3 .n{color:var(--accent);font-family:'Inter',var(--sans)}
+.t3 .t{font-weight:700}
+.cats .chip{border-radius:999px;border-color:var(--line);font-weight:500}
+.cats .chip.dark{background:var(--ink);border-color:var(--ink)}
+.chip{letter-spacing:.02em}
+/* 記事一覧のページ：写真つきのカードを並べる */
+#list.grid{display:grid;grid-template-columns:1fr;gap:16px}
+#list .notecard{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0;overflow:hidden;border-radius:var(--radius);box-shadow:var(--shadow);transition:transform .15s ease,box-shadow .15s ease}
+#list .notecard:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(15,20,25,.06),0 12px 28px rgba(15,20,25,.10);color:inherit}
+#list .notecard .thumb{width:100%;height:auto;aspect-ratio:16/9;border-radius:0;object-fit:cover}
+#list .notecard .t{padding:14px 16px 16px;gap:8px}
+#list .notecard .title{font-size:16px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tagbar .chip{height:32px;padding:0 13px;font-size:12.5px;font-weight:500;background:#fff;border:1px solid var(--line);color:var(--ink)}
+.tagbar .chip.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+/* 日記・note・台帳 */
+.diary .pic{border-radius:var(--radius)}
+.ledger .lrow{border-bottom-color:var(--line)}
+.note-row .t{font-weight:700;font-size:15.5px}
+.site-footer.about{border-top:1px solid var(--line)}
+/* 記事のページ */
+html body .art h1{font-weight:700;letter-spacing:-.01em;font-size:28px;line-height:1.45}
+html body .art h1 .dek{font-weight:500;color:var(--ink2)}
+html body .art h2{font-weight:700;font-size:22px;padding-left:12px;border-left:4px solid var(--accent)}
+html body .art p{color:#1E252D;font-size:17px;line-height:1.95}
+html body .art .hero{margin:8px 0 20px}
+html body .art .hero img{border-radius:var(--radius);aspect-ratio:16/9;object-fit:cover;width:100%;background:var(--tile)}
+html body .art figcaption{font-size:12px;color:var(--muted);margin-top:8px}
+html body .art figcaption a{color:var(--muted);text-decoration:underline}
+html body .art figure img{border-radius:10px}
+html body .art .tldr{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:16px 20px 12px;box-shadow:var(--shadow)}
+html body .art .tldr b{font-size:15px;color:var(--accent)}
+html body .art .tbl{border-top:2px solid var(--ink)}
+@media (min-width:720px){
+  .masthead{padding:10px 0 16px}
+  .mh-brand{font-size:28px;letter-spacing:.06em}
+  .mh-nav{justify-content:flex-start;gap:28px;margin-top:14px;padding:10px 0 0;border-top:1px solid var(--line);border-bottom:0;font-size:14.5px}
+  .mh-nav a.on{color:var(--accent)}
+  #list.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  html body .art h1{font-size:38px;line-height:1.4}
+  html body .art h2{font-size:25px}
+  html body .art p{font-size:18px;line-height:2}
+}
+@media (min-width:1100px){
+  #list.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+  .art-row img{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--radius)}
+  .art-row .ttl{font-size:18px;margin-top:8px}
+  .lead-art .ttl{font-size:32px;line-height:1.45}
+}
+html body .art figure.hero{display:block!important;max-width:none}
+html body .art figure.hero figcaption{display:block;text-align:right}
+.lead-art img{width:100%;margin:0}

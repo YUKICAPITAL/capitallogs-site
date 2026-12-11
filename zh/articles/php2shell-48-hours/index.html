@@ -15,7 +15,7 @@
 <meta property="og:type" content="article">
 <link rel="icon" href="../../../favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="../../../images/apple-touch-icon.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="../../../assets/style.css">
 <style>
 .art{max-width:760px;margin:0 auto;padding:24px 0 48px}
@@ -63,7 +63,7 @@
 <div class="meta"><span class="chip">网络安全</span><span class="chip">科技</span><span class="chip">AI</span><span class="num">2026年10月22日</span><span class="langsw" style="margin-left:auto"><a href="../../../articles/php2shell-48-hours/" data-setlang="ja">日本語</a><a href="../../../en/articles/php2shell-48-hours/" data-setlang="en">EN</a><a href="../../../zh/articles/php2shell-48-hours/" data-setlang="zh" class="on">中文</a></span></div>
 <h1>PHP2Shell的48小时：支撑七成网站的语言缺陷，是如何被发现、又如何被堵上的</h1>
 <div class="lead"><p>2026年10月21日夜，驱动大量网站的编程语言PHP被公开存在两个缺陷，攻击者无需登录即可能接管服务器。</p><p>身在东京的我，用开发方和公共机构的一手资料，按时间顺序整理从预告、修正版发布到日本国内服务集体停摆的经过。</p><p>缺陷的原理、AI扮演的角色，以及今后可能发生的事，我也对照自己公司的防守来确认一遍。</p></div>
-<figure class="hero"><img width="1600" height="898" src="../../../images/articles/php2shell-48-hours/hero.jpg" alt="数据中心里成排的服务器机柜"><figcaption>数据中心里成排的服务器机柜</figcaption></figure>
+<figure class="hero"><img width="1600" height="900" src="../../../images/articles/php2shell-48-hours/hero.jpg" alt="" fetchpriority="high"><figcaption>图片：<a href="https://unsplash.com/photos/OqtafYT5kTw?utm_source=yuki_capital&amp;utm_medium=referral" rel="noopener">@ilyapavlov</a>／Unsplash</figcaption></figure>
 <div class="card">
 <h2>从预告到修正版，发生了什么</h2>
 <p>起因是信息比预定的公开时间提前泄露。10月20日15时20分（协调世界时）左右，一个技术论坛上出现了预告这两个缺陷的帖子，随后被删除。PHP安全团队在同一天19时33分（日本时间21日4时33分）通过邮件列表预告了发布。</p>
