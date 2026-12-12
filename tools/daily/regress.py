@@ -39,6 +39,10 @@ if 'カード' not in open(os.path.join(D,'ro.py'),encoding='utf-8').read(): ng.
 # 採番（#532）：nextnum.py が動くか
 r=subprocess.run(['python3',os.path.join(D,'nextnum.py')],capture_output=True,text=True)
 if r.returncode or '次は #' not in r.stdout: ng.append('#532 nextnum.py が番号を出さない')
+# 告知の題の決まり文句（#552）：p_core と scan_extra に止めが残っているか
+pc=open(os.path.join(D,'p_core.py'),encoding='utf-8').read(); se=open(os.path.join(D,'scan_extra.py'),encoding='utf-8').read()
+if '#552' not in pc or not re.search(r"サイト\|note\|ノート",pc): ng.append('#552 p_core.py の告知の題の止め（サイトに書いた／noteを書いた）が消えている')
+if '#552' not in se or 'New on my' not in se or '网站新文章' not in se: ng.append('#552 scan_extra.py の英中の告知の題の止めが消えている')
 # 答え済みの常設リスト（#527）
 if not os.path.exists(os.path.join(D,'answered_base.txt')): ng.append('#527 answered_base.txt が無い')
 
