@@ -8,6 +8,8 @@ bad=0
 for n,s in P.items():
     body='\n'.join(x for x in s.split('\n') if not x.startswith(('Rate:','汇率：','#')))
     ng=[lab for pat,lab in R if re.search(pat,body)]
+    # #552：告知の題を決まり文句で始めない（New on my site:／网站新文章：／I wrote on note など）
+    if re.match(r'【\s*(New on my (site|note)|New (article|note)|I wrote|网站新文章|网站新|新文章|我在note|note新文章)',s): ng.append('告知の題が決まり文句で始まる（#552）')
     # 円建ての金額の残り（為替レートの 150〜170 円台は除く＝1,000未満で単位語なし）
     for m in re.finditer(r'([\d][\d,]*(?:\.\d+)?)\s*(万|亿|million |billion |trillion )?(?:日元|yen)',body,re.I):
         v=float(m.group(1).replace(',',''))

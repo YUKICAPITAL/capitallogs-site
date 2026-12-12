@@ -55,6 +55,10 @@ def add(n,kind,title,paras,close,url=None,tags=None,take=None,mine=None,allow=()
     text='\n\n'.join(parts); count=len((title+(listblock or '')+body).replace('\n','')); err=[]
     lo,hi=RANGE[k]
     if not lo<=count<=hi: err.append(f'字数{count}({lo}-{hi})')
+    # 12/12 #552（本人「サイトに書いた／ノートに書いた で統一されてると違和感」）：告知の題は記事の答えか問いで書く。決まり文句で始めない・同じ日の告知と頭をそろえない
+    if k=='告知':
+        if re.match(r'【\s*(サイト|note|ノート|記事)\s*(に|を)\s*(書いた|まとめた|公開)',title): err.append('告知の題が「サイトに書いた／noteを書いた」で始まる（記事の答えか問いで書く｜#552）')
+        if any(p.get('kind')=='告知' and p.get('title','')[:5]==title[:5] for p in POSTS): err.append('告知の題の頭が同じ日の別の告知とそろっている（#552）')
     if k in PARAS and len(paras)!=PARAS[k]: err.append(f'段落{len(paras)}≠{PARAS[k]}')
     for i,p in enumerate(paras):
         c=len(sents(p))
@@ -113,7 +117,7 @@ def add(n,kind,title,paras,close,url=None,tags=None,take=None,mine=None,allow=()
         if sr: err.append('シリーズの予告・回の言及:'+'・'.join(sorted(set(map(str,sr)))))
     x=xlen(text)
     if x>3600: err.append('X換算')
-    POSTS.append(dict(n=n,kind=kind,text=text,count=count,x=x,close=close,rev=rev,take=take,err=err,long=len(long),me=me))
+    POSTS.append(dict(n=n,kind=kind,title=title,text=text,count=count,x=x,close=close,rev=rev,take=take,err=err,long=len(long),me=me))
     print(f'#{n} {kind} {count}字 X{x} 反転{rev} 締め{close}','OK' if not err else 'NG '+str(err))
     return not err
 def finish(path='/home/claude/work/ja.json'):
