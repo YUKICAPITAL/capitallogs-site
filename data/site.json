@@ -1560,6 +1560,53 @@
   ],
   "articles": [
     {
+      "slug": "boj-tankan-dec-2026-di-gap",
+      "date": "2026-12-13",
+      "image": "images/articles/boj-tankan-dec-2026-di-gap/photo.jpg",
+      "category": "金融",
+      "category_en": "Finance",
+      "category_zh": "金融",
+      "tags": [
+        "economy",
+        "finance"
+      ],
+      "title": "日銀短観は12月14日。大企業製造業のDIは25前後へ、非製造業との差は2025年12月の19から一桁に縮むのか――5回分の結果と民間予想で検証",
+      "lead": "日本銀行の短観（全国企業短期経済観測調査）の12月調査が、12月14日の朝に出る。18日の金融政策決定会合の前に出る、最後の大きな統計である。 民間の予想では、大企業製造業の業況判断DIは25前後まで上がる。一方で、大企業非製造業は2四半期続けて下がる見込みになっている。 本稿の問いは、非製造業と製造業のDIの差が、2025年12月の19から2026年12月にどこまで縮むのか、である。日銀の公表値と民間の予想だけで確かめる。",
+      "title_en": "The BOJ Tankan comes December 14. Will the gap between large manufacturers (DI near 25) and non-manufacturers shrink from 19 in December 2025 to single digits? Checking five surveys and private forecasts",
+      "lead_en": "The Bank of Japan's Tankan (Short-Term Economic Survey of Enterprises) for December comes out on the morning of December 14. It is the last major statistic before the policy meeting on the 18th. Private forecasts put the business conditions DI for large manufacturers near 25. Large non-manufacturers, by contrast, are expected to fall for a second straight quarter. This article asks how far the gap between the non-manufacturing and manufacturing DIs will narrow, from 19 in December 2025 to December 2026. I check this using only BOJ figures and private forecasts.",
+      "title_zh": "日本央行短观12月14日公布。大型制造业DI升至25左右，与非制造业的差距会从2025年12月的19缩小到个位数吗？——用5次结果和民间预测检验",
+      "lead_zh": "日本银行的短观（全国企业短期经济观测调查）12月调查，将于12月14日早上公布。这是18日货币政策会议前最后一份重要统计。 民间预测认为，大型制造业的业况判断DI将升至25左右。另一方面，大型非制造业预计将连续第二个季度下降。 本文的问题是：非制造业与制造业DI的差距，从2025年12月的19到2026年12月，会缩小到什么程度。只用日本央行的公布值和民间预测来检验。",
+      "photo_credit": {
+        "user": "pinamessina",
+        "id": "Sw2XNTgA-wc",
+        "url": "https://unsplash.com/photos/Sw2XNTgA-wc"
+      }
+    },
+    {
+      "slug": "blue-owl-stack-apac-data-center-per-mw",
+      "date": "2026-12-13",
+      "image": "images/articles/blue-owl-stack-apac-data-center-per-mw/photo.jpg",
+      "category": "経済",
+      "category_en": "Economy",
+      "category_zh": "经济",
+      "tags": [
+        "economy",
+        "ai",
+        "realestate"
+      ],
+      "title": "Blue OwlがStackのアジア太平洋データセンター売却を棚上げ。1,122MWの値段は5月の300億ドル超から何割下がったのか――1MWあたりに直して検証",
+      "lead": "米国の運用会社Blue Owlが、傘下のStackのアジア太平洋のデータセンター事業の売却を棚上げした、と12月10日に報じられた。 5月には300億ドル超とされた評価額が、12月の交渉では200億〜250億ドル（負債込み）まで下がっていたという。対象は東京・大阪・メルボルン・シドニー・ジョホールバルなどの拠点である。 本稿の問いは、アジア太平洋の容量1,122MWを1MWあたりの値段に直すと、5月と12月でいくら違うのか、である。公表された数字を割り算で確かめる。",
+      "title_en": "Blue Owl shelves the sale of Stack's Asia-Pacific data centers. How much has the price of 1,122MW fallen from over $30 billion in May? Checking it per MW",
+      "lead_en": "US asset manager Blue Owl shelved the sale of the Asia-Pacific data center business of its Stack unit, according to reports on December 10. A valuation said to be over $30 billion in May had reportedly fallen to $20-25 billion (including debt) in December talks. The assets include sites in Tokyo, Osaka, Melbourne, Sydney and Johor Bahru. This article asks how much the price differs between May and December when the 1,122MW Asia-Pacific capacity is converted into a price per MW. I check it by dividing published figures.",
+      "title_zh": "Blue Owl搁置出售Stack亚太数据中心。1,122MW的价格比5月的300亿美元以上下降了几成？——换算成每MW来检验",
+      "lead_zh": "据12月10日报道，美国资产管理公司Blue Owl搁置了旗下Stack亚太数据中心业务的出售。 5月时据称超过300亿美元的估值，在12月的谈判中已降至200亿至250亿美元（含负债）。资产包括东京、大阪、墨尔本、悉尼、新山等地的据点。 本文的问题是：把亚太1,122MW的容量换算成每MW的价格，5月和12月相差多少。用公开数字做除法来检验。",
+      "photo_credit": {
+        "user": "tonymarinescu",
+        "id": "fImCPTZ026U",
+        "url": "https://unsplash.com/photos/fImCPTZ026U"
+      }
+    },
+    {
       "slug": "kanro-gummy-growth-target",
       "date": "2026-12-12",
       "image": "images/articles/kanro-gummy-growth-target/photo.jpg",
