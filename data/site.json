@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:30:00+09:00",
+  "updated": "2026-12-13T18:50:00+09:00",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -388,7 +388,7 @@
     }
   ],
   "posts": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "count": 18,
     "items": [
       {
@@ -396,238 +396,244 @@
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "資本枠",
         "kind_en": "Capital",
         "kind_zh": "资本",
-        "title": "調達の面談で削られる体力。12月12日の資本枠",
-        "title_en": "What a fundraising meeting takes out of you. My capital note for Dec 12",
-        "title_zh": "融资面谈消耗的是体力。12月12日的资本记录"
+        "title": "ポートフォリオの現状整理と来週の構え｜12月13日(日)",
+        "title_en": "Portfolio check and next week's stance｜Sunday, December 13",
+        "title_zh": "投资组合现状与下周的姿态｜12月13日（周日）"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "シリーズ",
         "kind_en": "Series",
         "kind_zh": "系列",
-        "title": "オラクル創業者ラリー・エリソン氏、養子として育った少年",
-        "title_en": "Oracle founder Larry Ellison, the boy who grew up adopted",
-        "title_zh": "甲骨文创始人拉里·埃里森，一个被收养长大的少年"
+        "title": "興銀を辞めた三木谷浩史。1997年、6人で始めた楽天市場",
+        "title_en": "Hiroshi Mikitani left the Industrial Bank of Japan. In 1997 he opened Rakuten Ichiba with six people",
+        "title_zh": "离开日本兴业银行的三木谷浩史。1997年，6个人开始的乐天市场"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "シリーズ",
         "kind_en": "Series",
         "kind_zh": "系列",
-        "title": "1977年、CIA の案件名「Oracle」が社名になった",
-        "title_en": "In 1977, the CIA project name \"Oracle\" became a company name",
-        "title_zh": "1977年，CIA的项目名“Oracle”成了公司名"
+        "title": "楽天市場にはアマゾンに無いものがある。出店者の数の話",
+        "title_en": "Rakuten Ichiba sells things Amazon does not. A story about the number of sellers",
+        "title_zh": "乐天市场有亚马逊没有的东西。关于商户数量的故事"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "シリーズ",
         "kind_en": "Series",
         "kind_zh": "系列",
-        "title": "1990年、オラクルは倒れかけた。売上を先に立てた代償",
-        "title_en": "In 1990, Oracle nearly collapsed. The cost of booking sales early",
-        "title_zh": "1990年，甲骨文差点倒下。提前确认销售额的代价"
+        "title": "楽天がプロ野球とTBS株へ。目立つ買収が残したもの",
+        "title_en": "Rakuten went for pro baseball and TBS shares. What the high-profile deals left behind",
+        "title_zh": "乐天走向职业棒球和TBS股票。高调收购留下了什么"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "シリーズ",
         "kind_en": "Series",
         "kind_zh": "系列",
-        "title": "クラウドに遅れた10年。データベースの王が笑った雲",
-        "title_en": "The ten years Oracle was late to the cloud. The cloud the database king laughed at",
-        "title_zh": "在云上落后的十年。数据库之王嘲笑过的云"
+        "title": "銀行・カード・証券をつなぐ楽天経済圏。使う人で値打ちが変わる",
+        "title_en": "Rakuten's ecosystem links bank, card and brokerage. Its value changes with the user",
+        "title_zh": "连接银行、卡和证券的乐天经济圈。价值因用户而变"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "シリーズ",
         "kind_en": "Series",
         "kind_zh": "系列",
-        "title": "受注残4,550億ドル。オラクルは借金で計算機の建物を建てる",
-        "title_en": "An order backlog of $455 billion. Oracle borrows to build computing buildings",
-        "title_zh": "订单储备4,550亿美元。甲骨文借钱建造计算机大楼"
+        "title": "GMO・DMM・楽天。何でもやる会社の単体の強み",
+        "title_en": "GMO, DMM and Rakuten. The standalone strength of companies that do everything",
+        "title_zh": "GMO、DMM、乐天。什么都做的公司，单项的实力"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "シリーズ",
         "kind_en": "Series",
         "kind_zh": "系列",
-        "title": "82歳のラリー・エリソン氏、イーロン・マスク氏と親しい創業者",
-        "title_en": "Larry Ellison at 82, the founder close to Elon Musk",
-        "title_zh": "82岁的拉里·埃里森，与马斯克交好的创始人"
+        "title": "楽天証券の漏えいと、自社で情報を持たないという選び方",
+        "title_en": "The Rakuten Securities leak, and choosing not to hold data in-house",
+        "title_zh": "乐天证券的泄露，以及不在自家公司保存信息的选择"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "長文",
         "kind_en": "Essay",
         "kind_zh": "长文",
-        "title": "父が譲ってくれた旧軽井沢の会員権。1口約2,000万円・年20泊",
-        "title_en": "A Karuizawa membership my father passed to me: about $123,686 per share, 20 nights a year",
-        "title_zh": "父亲让给我的旧轻井泽会员权，每份约829,351元人民币（123,686美元）、每年20晚"
+        "title": "麻布十番の浪花家総本店。たい焼きに一度も感動しなかった僕が",
+        "title_en": "Naniwaya Sohonten in Azabu-Juban. taiyaki had not once moved me",
+        "title_zh": "麻布十番的浪花家总本店。从未被鲷鱼烧打动过的我"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "長文",
         "kind_en": "Essay",
         "kind_zh": "长文",
-        "title": "値上げには対価を返す。人気の鍼灸院の90分コースで考えた",
-        "title_en": "Give something back when you raise prices. What a popular acupuncture clinic’s 90-minute course made me think",
-        "title_zh": "涨价就要回馈对价。从一家人气针灸院的90分钟疗程想到的"
+        "title": "ECB・英中銀・日銀が同じ週に決める。日本の金利はまだ安い",
+        "title_en": "ECB, BOE and BOJ decide in the same week. Japan's rates are still cheap",
+        "title_zh": "欧洲央行、英国央行、日本央行在同一周决定。日本的利率还很低"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "長文",
         "kind_en": "Essay",
         "kind_zh": "长文",
-        "title": "渋谷の店の繁忙期。ハーゲンダッツ20個と、10年変わらないおせち",
-        "title_en": "Busy season at my Shibuya restaurant: 20 Häagen-Dazs and an osechi menu unchanged for 10 years",
-        "title_zh": "涩谷店的旺季：20个哈根达斯，和十年没变的年菜"
+        "title": "恵比寿の新鮮焼肉ランボーで、僕が全員の分を焼く理由",
+        "title_en": "At Shinsen Yakiniku Rambo in Ebisu, why I grill for everyone",
+        "title_zh": "在惠比寿的新鲜烤肉Rambo，我为大家烤肉的理由"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "長文",
         "kind_en": "Essay",
         "kind_zh": "长文",
-        "title": "食べたい瞬間を我慢する。資金調達の面談の週に守った2つ",
-        "title_en": "Holding back when I want to eat. Two things I kept during a week of fundraising meetings",
-        "title_zh": "想吃的时候忍住。融资面谈的一周里守住的两件事"
+        "title": "プールは満席。傾斜8度・時速5.5キロで40分歩いた",
+        "title_en": "The pool was full. I walked 40 minutes at an 8-degree incline and 5.5 km/h",
+        "title_zh": "游泳池满了。坡度8度、时速5.5公里走了40分钟"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "週間の振り返り",
         "kind_en": "Weekly",
         "kind_zh": "周回顾",
-        "title": "主力の銀行株が冴えない週。積み上がらなかった12月第2週",
-        "title_en": "A week when my core bank stocks lagged. Capital that did not pile up in the second week of December",
-        "title_zh": "主力银行股表现平平的一周：12月第二周资本没有积累"
+        "title": "忘年会で店の売上は2倍。それでも資本は動かさない週",
+        "title_en": "Year-end parties doubled my restaurant's sales. Still, a week of not moving capital",
+        "title_zh": "年末聚会让店里的营业额翻倍。即便如此，资本不动的一周"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "週間の振り返り",
         "kind_en": "Weekly",
         "kind_zh": "周回顾",
-        "title": "金利をめぐる2つの勢力。今週いちばん考えたこと",
-        "title_en": "Two camps fighting over interest rates. What I thought about most this week",
-        "title_zh": "围绕利率的两股势力：这周我想得最多的事"
+        "title": "筋トレ週2・ラン週2。資金調達の打ち合わせと体を整えた週",
+        "title_en": "Strength twice a week, runs twice a week. A week of fundraising meetings and tuning the body",
+        "title_zh": "每周2次力量训练、2次跑步。融资会谈与调理身体的一周"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "市場の1本",
         "kind_en": "Market",
         "kind_zh": "市场",
-        "title": "日経平均、週で2,380円安。上がった業種は空運だけ",
-        "title_en": "The Nikkei fell 2,380 points on the week. Only air transport rose",
-        "title_zh": "日经平均指数一周下跌2,380点，只有航空运输业上涨"
+        "title": "日経平均はSQ値57,478円の上。海外は6週連続の売り越し",
+        "title_en": "Nikkei above the 57,478 SQ level. Foreign investors sold for six straight weeks",
+        "title_zh": "日经平均站在SQ值57,478点之上。海外投资者连续6周卖超"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "来週の予定",
         "kind_en": "Next week",
         "kind_zh": "下周",
-        "title": "来週は12月18日の日銀会合。見るのは金利の上げ幅",
-        "title_en": "Next week is the Bank of Japan meeting on Dec 18. What I watch is the size of the hike",
-        "title_zh": "下周是12月18日的日本央行会议。我看的是加息幅度"
+        "title": "12月18日の日銀会合。1.5%か、1.75%か",
+        "title_en": "The BOJ meeting on December 18. 1.5% or 1.75%",
+        "title_zh": "12月18日日本央行会议。1.5%还是1.75%"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "トレンド",
         "kind_en": "Trend",
         "kind_zh": "热点",
-        "title": "日経平均2,249円安の金曜、僕は夜に1回だけ見た",
-        "title_en": "The Friday the Nikkei fell 2,249 points, I checked only once at night",
-        "title_zh": "日经平均下跌2,249点的周五，我只在晚上看了一次"
+        "title": "ナスダック100の入れ替え。いいものは残し、新しいものを入れる",
+        "title_en": "The Nasdaq-100 reshuffle. Keep what is good, bring in what is new",
+        "title_zh": "纳斯达克100调整成分。留下好的，加入新的"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "トレンド",
         "kind_en": "Trend",
         "kind_zh": "热点",
-        "title": "消費税減税法案、参院委で1票差の否決。週明けに逆転へ",
-        "title_en": "Consumption tax cut bill rejected by one vote in an upper house committee. A reversal aimed for next week",
-        "title_zh": "消费税减税法案在参议院委员会以一票之差被否决，下周争取逆转"
+        "title": "日銀短観は12月14日。借り入れの無い店から見た利上げ",
+        "title_en": "The BOJ Tankan comes December 14. A rate hike seen from a restaurant with no borrowing",
+        "title_zh": "日本央行短观12月14日公布。从不借钱的店看加息"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.12",
+        "time": "12.13",
         "kind": "日記",
         "kind_en": "Diary",
         "kind_zh": "日记",
-        "title": "ハーゲンダッツ20個と、鍼で冴えた夜。12月11日の日記",
-        "title_en": "20 Häagen-Dazs and a night wide awake after acupuncture. My diary for Dec 11",
-        "title_zh": "20个哈根达斯，和针灸后清醒的夜晚：12月11日日记"
+        "title": "双子の日。長男がいない夜、次男が「パパ遊ぼうよ」と言った",
+        "title_en": "Twins Day. On a night without my eldest, my younger son said \"Papa, let's play\"",
+        "title_zh": "双胞胎日。长子不在的夜晚，次子说\"爸爸，来玩吧\""
       }
     ]
   },
   "note": [
+    {
+      "date": "2026-12-12",
+      "title": "オラクルは12月14日に決算。データセンターはAI企業にしか貸せない。シェアオフィスを経営する僕が見る、貸し先の数の違い",
+      "url": "https://note.com/capitallogs/n/ne0282cb1b21a",
+      "image": "https://assets.st-note.com/production/uploads/images/348605110/rectangle_large_type_2_ea7d2ae0c6c2ba028eb440b84ad01085.png"
+    },
     {
       "date": "2026-12-12",
       "title": "東京23区の中古タワマンが前年比14.2%下落。値上がりの前から持つビルのオーナーとして、僕が何もしない理由",
@@ -657,19 +663,13 @@
       "title": "日銀の企業物価は7.7%上昇、東洋水産は6.7%高。仕入れが上がった時、創業40年の店を持つ僕が量を減らさず値段から考える理由",
       "url": "https://note.com/capitallogs/n/n84ab659eb14d",
       "image": "https://assets.st-note.com/production/uploads/images/347515369/rectangle_large_type_2_b7dfe6442c0265bc8e2597b66755b8f1.png"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "公明党が消費税減税法案に反対方向、会期末は12月12日。創業40年の店で、僕が税率より先にテイクアウトの値段とUber Eatsを決める理由",
-      "url": "https://note.com/capitallogs/n/n080e493df08e",
-      "image": "https://assets.st-note.com/production/uploads/images/346971583/rectangle_large_type_2_4b3d73d14d320f23421c5da3ea9f7c95.png"
     }
   ],
   "diary": {
-    "date": "2026-12-11（金）",
-    "place": "会社・銀行・鍼・渋谷の店",
-    "title": "ハーゲンダッツ20個と、鍼で冴えた夜",
-    "text": "父が譲ってくれた軽井沢の会員権の振り込みで銀行へ。昼は鍼で副鼻腔と眉間が良くなった。渋谷の店は繁忙期で、ハーゲンダッツを20個差し入れた。",
+    "date": "2026-12-12（土）",
+    "place": "白金の実家・麻布十番・ジム・恵比寿",
+    "title": "双子の日の前夜、次男の「パパ遊ぼうよ」",
+    "text": "妻のおかげで一日休み、白金の実家へ。麻布十番の浪花家総本店のたい焼きに初めて感動した。夜は家族で焼肉、長男は初めて祖父母の家に泊まり、次男とトミカで遊んだ。",
     "image": "",
     "url": "https://x.com/capitallogs"
   },
