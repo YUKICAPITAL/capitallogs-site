@@ -23,5 +23,5 @@ for n in ('g1','g2'):
             L={'ja':['5月\n300億ドル','12月\n250億ドル','12月\n200億ドル'],'en':['May\n$30B','Dec\n$25B','Dec\n$20B'],'zh':['5月\n300亿美元','12月\n250亿美元','12月\n200亿美元']}[lang]
             chart(f'{P}/chart-{lang}.png',L,[2674,2228,1783],{'ja':'1MWあたり（万ドル）','en':'Per MW ($10,000)','zh':'每MW（万美元）'}[lang],['#a9c1dc','#3b6ea5','#3b6ea5'],fmt='{:,.0f}')
             L2={'ja':['12月\n200億ドル','12月\n225億ドル','12月\n250億ドル'],'en':['Dec\n$20B','Dec\n$22.5B','Dec\n$25B'],'zh':['12月\n200亿美元','12月\n225亿美元','12月\n250亿美元']}[lang]
-            chart(f'{P}/chart2-{lang}.png',L2,[-33.3,-25.0,-16.7],{'ja':'5月比（%）','en':'vs May (%)','zh':'较5月（%）'}[lang],['#3b6ea5','#a9c1dc','#a9c1dc'],fmt='{:.1f}')
+            chart(f'{P}/chart2-{lang}.png',L2,[33.3,25.0,16.7],{'ja':'5月からの下げ（%）','en':'Decline from May (%)','zh':'较5月降幅（%）'}[lang],['#3b6ea5','#a9c1dc','#a9c1dc'],fmt='{:.1f}')
         print(n,lang,build(J,lang,{'ja':TPL,'en':TPL_EN,'zh':TPL_ZH}[lang],''))
