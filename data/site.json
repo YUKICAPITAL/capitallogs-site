@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:00:00+09:00",
+  "updated": "2026-12-14T19:20",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -633,6 +633,24 @@
   },
   "note": [
     {
+      "date": "2026-12-14",
+      "title": "ANAが会員サービスと国内貨物を止めた日。障害を起こした企業の評価は、停止の長さより復旧にかかる日数で決まる",
+      "url": "https://note.com/capitallogs/n/n96b5fd1d45e2",
+      "image": "https://assets.st-note.com/production/uploads/images/349585696/rectangle_large_type_2_f9dcfe032c9b607a56d5f742d4091849.png"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Anthropicは12月15日にロックアップ解除。売れる株が増える日に、僕が「結婚相手を選ぶように」持ち続ける理由",
+      "url": "https://note.com/capitallogs/n/n3010784c4a8d",
+      "image": "https://assets.st-note.com/production/uploads/images/349078517/rectangle_large_type_2_56c89b1e119736b49d4281d3b800a0bf.png"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "ナスダック100からコアウィーブが外れる。外される会社を見て、僕が指数を持ち続ける理由",
+      "url": "https://note.com/capitallogs/n/ne52a4891b52e",
+      "image": "https://assets.st-note.com/production/uploads/images/349076898/rectangle_large_type_2_a3bea1cb9cf3759a13777e1ab4803920.png"
+    },
+    {
       "date": "2026-12-12",
       "title": "オラクルは12月14日に決算。データセンターはAI企業にしか貸せない。シェアオフィスを経営する僕が見る、貸し先の数の違い",
       "url": "https://note.com/capitallogs/n/ne0282cb1b21a",
@@ -678,7 +696,7 @@
     "url": "https://x.com/capitallogs"
   },
   "media": {
-    "updated": "2026-12-13 19:24",
+    "updated": "2026-12-14 18:49",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -686,7 +704,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 204,
+        "count": 205,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -702,7 +720,7 @@
         "name": "X 中文",
         "handle": "@YUKICAPITALchin",
         "url": "https://x.com/YUKICAPITALchin",
-        "count": 87,
+        "count": 86,
         "name_en": "X Chinese",
         "name_zh": "X 中文"
       },
@@ -721,50 +739,49 @@
           "name": "X 日本語",
           "name_en": "X Japanese",
           "name_zh": "X 日文",
-          "d7": 43820,
-          "d28": 187497
+          "d7": 43907,
+          "d28": 185154
         },
         {
           "name": "X English",
           "name_en": "X English",
           "name_zh": "X 英文",
-          "d7": 7320,
-          "d28": 32723
+          "d7": 7891,
+          "d28": 33234
         },
         {
           "name": "X 中文",
           "name_en": "X Chinese",
           "name_zh": "X 中文",
-          "d7": 5086,
-          "d28": 24914
+          "d7": 5332,
+          "d28": 25546
         },
         {
           "name": "note",
           "name_en": "note",
           "name_zh": "note",
-          "d7": 1982,
-          "d28": 5954
+          "d7": 1963,
+          "d28": 6211
         },
         {
           "name": "サイト",
           "name_en": "Site",
           "name_zh": "网站",
-          "d7": 240,
-          "d28": 610
+          "d7": 138,
+          "d28": 158
         }
       ],
-      "total_d7": 58448,
-      "total_d28": 251698
+      "total_d7": 59231,
+      "total_d28": 250303
     },
     "site": {
-      "visits_24h": 14,
-      "pv_24h": 23,
+      "visits_24h": 16,
+      "pv_24h": 20,
       "visits_7d": null,
-      "at": "2026-12-13 19:24"
+      "at": "2026-12-14 18:49"
     },
     "daily": {
       "dates": [
-        "2026-11-16",
         "2026-11-17",
         "2026-11-18",
         "2026-11-19",
@@ -791,10 +808,10 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-14"
       ],
       "x_ja": [
-        7456,
         6901,
         7140,
         13537,
@@ -821,10 +838,10 @@
         9289,
         6267,
         3221,
-        1476
+        4095,
+        2494
       ],
       "x_en": [
-        1150,
         853,
         1207,
         1247,
@@ -851,10 +868,10 @@
         1039,
         1210,
         1225,
-        528
+        1475,
+        714
       ],
       "x_zh": [
-        423,
         865,
         981,
         1356,
@@ -881,10 +898,10 @@
         722,
         705,
         836,
-        399
+        914,
+        540
       ],
       "note": [
-        130,
         175,
         299,
         203,
@@ -911,25 +928,26 @@
         216,
         255,
         284,
-        293
+        449,
+        231
       ]
     },
     "today": {
-      "date": "2026-12-13",
-      "x_ja": 1476,
-      "x_en": 528,
-      "x_zh": 399,
-      "note": 293,
-      "site_visits_24h": 14,
-      "site_pv_24h": 23,
-      "at": "2026-12-13 19:24"
+      "date": "2026-12-14",
+      "x_ja": 2494,
+      "x_en": 714,
+      "x_zh": 540,
+      "note": 231,
+      "site_visits_24h": 16,
+      "site_pv_24h": 20,
+      "at": "2026-12-14 18:49"
     },
     "intraday": [
       {
-        "at": "2026-12-13 19:24",
-        "x": 2403,
-        "site_pv_24h": 23,
-        "site_visits_24h": 14
+        "at": "2026-12-14 18:49",
+        "x": 3748,
+        "site_pv_24h": 20,
+        "site_visits_24h": 16
       }
     ]
   },
@@ -1574,6 +1592,54 @@
     }
   ],
   "articles": [
+    {
+      "slug": "boj-hike-day-nikkei-six-times",
+      "date": "2026-12-14",
+      "image": "images/articles/boj-hike-day-nikkei-six-times/photo.jpg",
+      "category": "経済",
+      "category_en": "Economy",
+      "category_zh": "经济",
+      "tags": [
+        "economy",
+        "finance",
+        "markets"
+      ],
+      "title": "日銀が利上げを決めた日、日経平均は上がったのか――2024年3月以降の6回を終値で検証。12月18日の会合の前に",
+      "lead": "12月18日、日本銀行の金融政策決定会合の結果が出る。利上げが決まれば、政策金利は1.25%程度から1.5%程度になる。 「利上げは株に逆風」とよく言われる。借入の利払いが増え、円高になれば輸出企業の利益が目減りするからである。 本稿の問いは、利上げを決めた会合の当日に、日経平均が実際にどう動いたかである。2024年3月のマイナス金利の解除から2026年9月までの6回を、取引所の終値で並べる。",
+      "title_en": "Did the Nikkei rise on the days the Bank of Japan raised rates? Checking six decisions since March 2024 by closing price, ahead of the December 18 meeting",
+      "lead_en": "On December 18, the Bank of Japan announces the result of its policy meeting. If it raises rates, the policy rate will go from about 1.25% to about 1.5%. People often say rate hikes are a headwind for stocks. Interest on corporate borrowing rises, and a stronger yen shrinks exporters' profits. This article asks how the Nikkei Stock Average actually moved on the day of each meeting that decided a hike. I line up the six hikes from the end of negative rates in March 2024 to September 2026 using exchange closing prices.",
+      "title_zh": "日本央行决定加息的那天，日经平均上涨了吗？——用收盘价检验2024年3月以来的6次。写在12月18日会议之前",
+      "lead_zh": "12月18日，日本银行将公布货币政策会议的结果。如果决定加息，政策利率将从1.25%左右升至1.5%左右。 人们常说“加息对股市不利”。因为企业借款的利息负担增加，日元升值也会让出口企业的利润缩水。 本文的问题是：在决定加息的会议当天，日经平均实际上是怎么走的。用交易所收盘价，排列从2024年3月解除负利率到2026年9月的6次加息。",
+      "photo_credit": {
+        "user": "dmitrijstokyo",
+        "id": "sH5flaPFkh0",
+        "url": "https://unsplash.com/photos/sH5flaPFkh0"
+      }
+    },
+    {
+      "slug": "us-china-summit-nikkei-yuan-next-day",
+      "date": "2026-12-14",
+      "image": "images/articles/us-china-summit-nikkei-yuan-next-day/photo.jpg",
+      "category": "経済",
+      "category_en": "Economy",
+      "category_zh": "经济",
+      "tags": [
+        "economy",
+        "finance",
+        "markets"
+      ],
+      "title": "米中首脳会談は今年4回目。過去3回の会談の翌営業日、日経平均と人民元はどちらに動いたのか――5月・9月・11月の値動きで検証",
+      "lead": "12月15日、米国のマイアミでトランプ大統領と習近平国家主席が会う。2026年に入って4回目の米中首脳会談になる。 首脳会談のたびに、「市場は好感」「失望の売り」といった見出しが並ぶ。けれど、会談の翌日に動いた分のうち、どこまでが会談によるものかは、あまり確かめられていない。 本稿の問いは、過去3回の会談の翌営業日に、日経平均と人民元の対ドル中間価がどちらに、どれだけ動いたかである。取引所の終値と、中国外貨取引センターの公表値だけで確かめる。",
+      "title_en": "The fourth US-China summit of the year is here. Which way did the Nikkei and the yuan move on the business day after the last three? Checking May, September and November",
+      "lead_en": "On December 15, President Trump and President Xi Jinping meet in Miami. It will be the fourth US-China summit of 2026. Every summit brings headlines such as \"markets cheer\" or \"disappointment selling.\" Yet few people check how much of the next day's move actually came from the summit. This article asks how far, and in which direction, the Nikkei Stock Average and the yuan's central parity against the dollar moved on the business day after each of the last three summits. I use only exchange closing prices and figures published by the China Foreign Exchange Trade System.",
+      "title_zh": "中美首脑会谈今年已是第4次。过去3次会谈后的下一个交易日，日经平均和人民币往哪个方向动了？——用5月、9月、11月的走势检验",
+      "lead_zh": "12月15日，特朗普总统和习近平主席将在美国迈阿密会面。这将是2026年第4次中美首脑会谈。 每次首脑会谈，都会出现“市场欢迎”“失望抛售”之类的标题。但会谈第二天的涨跌中，有多少真正来自会谈，很少有人去核实。 本文的问题是：过去3次会谈后的下一个交易日，日经平均和人民币对美元中间价往哪个方向、动了多少。只用交易所的收盘价和中国外汇交易中心的公布值来检验。",
+      "photo_credit": {
+        "user": "zhou_xian",
+        "id": "7tFFO6Mq5L4",
+        "url": "https://unsplash.com/photos/7tFFO6Mq5L4"
+      }
+    },
     {
       "slug": "boj-tankan-dec-2026-di-gap",
       "date": "2026-12-13",
