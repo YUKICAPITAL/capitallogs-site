@@ -14,9 +14,8 @@ ITEMS=[
 ('q_ok', '便2・便3を送る前に qcheck.py OK（コードブロック0・トレンド候補6要素｜対策293・294）'),
 ('reply', '返信案の承認分を送った（無ければ「対象外（返信なし）」）'),
 ('note1', 'note 1本目 下書き保存・見出し画像・予約'),
-('note2', 'note 2本目 下書き保存・見出し画像・20:00予約'),
+('note2', 'note 2本目 下書き保存・見出し画像・20:00予約（API で reserved を確かめたら済。公開とマガジンは翌朝の 61 2章5′｜12/14 本人「50％くらい短縮」）'),
 ('mag1', 'note 1本目を該当マガジンに追加（26 PRODUCT 0章(c)）'),
-('mag2', 'note 2本目を該当マガジンに追加'),
 ('notechk', 'note_check.py 2本とも OK（対策257）'),
 ('scan', '英中 scan.py 0件'),
 ('scan_x', '英中 scan_extra.py 0本（対策259）'),
@@ -30,7 +29,6 @@ ITEMS=[
 ('ana_note', '解析 note（PV・スキ）'),
 ('ana_cf', '解析 Cloudflare（サイト）'),
 ('site', 'サイト 記事2本×3言語＋日々の値 同じ commit・本番確認'),
-('sc', 'Search Console 登録'),
 ('note_prev', '前日の note 2本目をサイトの note 欄へ'),
 ('n2', 'note告知 N2 予約 20:05'),
 ('verify', '照合：verify.py（jsonl が無い日は Chrome で各言語の最初・最後と #1 の本文の先頭がファイルと一致）＋サイト告知と note 告知のカードがその言語の記事か（#534）'),
@@ -41,7 +39,7 @@ ITEMS=[
 ]
 # 12/7 #524：曜日の作業（継続事項294・314・26 PRODUCT 0章(d)）を ITEMS に足す。済にしないと gate.py report が「できなかったこと」に書かせる
 _WD=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).weekday()
-if _WD==0: ITEMS+=[('x_weekly','月曜：X の先週の上位・下位の比較（継続事項314）'),('note_pv','月曜：note の週の PV 上位3本を 23 FORECAST LOG へ（26 PRODUCT 0章(d)）'),('profile','月曜：プロフィール P1〜P3 の確認')]
+# 12/14 本人「作業時間長すぎ」→ 月曜の作業（x_weekly・note_pv・profile）・Search Console・mag2 は翌朝の朝の準備（claude/61 2章5′）へ移した
 if _WD==4: ITEMS+=[('weekly_report','金曜：週報（継続事項294）')]
 d=json.load(open(F)) if os.path.exists(F) else {}
 c=sys.argv[1] if len(sys.argv)>1 else 'check'
@@ -68,6 +66,8 @@ elif c=='done':
     if k=='site_src' and not ev.startswith('対象外（'):
         p=W+'site_src.md'; n=len(set(re.findall(r'https?://[^\s）)」]+',open(p,encoding='utf-8').read()))) if os.path.exists(p) else 0
         if n<10: sys.exit(f'STOP: work/site_src.md の出典 URL が {n} 件（2本で10件以上）。承認①の前に集める（対策314）')
+        _t=open(p,encoding='utf-8').read(); _v=len(re.findall(r'[0-9][0-9,]*\.?[0-9]*\s*(?:%|％|円|元|ドル|点|件|倍|億|兆|万)',_t))
+        if _v<16: sys.exit(f'STOP: site_src.md に本文で使う数字（単位つき）が {_v} 個。1本8個以上・2本で16個以上そろえてから（承認①の後に検索しない｜12/14 #559）')
     if k=='design' and not d.get('site_src'): sys.exit('STOP: site_src が先。サイトの資料を集めてから設計表を送る（対策314）')
     if k=='trend' and not ev.startswith('対象外（'):
         today=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
