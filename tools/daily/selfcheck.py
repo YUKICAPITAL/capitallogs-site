@@ -150,9 +150,30 @@ def f_weekday(_):
     ro=_j.load(open(W+'ro.json')) if os.path.exists(W+'ro.json') else {}
     return [(k,'曜日の作業が未済') for k in need if not ro.get(k)]
 
+def f_news_fmt(t):
+    # 12/14 #556：ニュース候補を「P1 見出し」の1行だけで出した（本人「ニュース投稿だけ頭おかしい」）。形は「ニュースの候補はN個用意しています。」＋ N【見出し】日付 媒体／事実3〜4文／A…／B…／C…／D…／URL（52 ■1・前日の便）
+    if not re.search(r'ニュース', t): return []
+    out=[]
+    for i,l in enumerate(t.split('\n'),1):
+        if re.match(r'^\s*[PXNT]\d+\s', l): out.append((i,'記号つきの番号（P1・X1 ほか）：番号は1〜Nの数字だけ'))
+    if re.search(r'ニュース候補|ニュースの候補', t):
+        if not re.search(r'ニュースの候補は\d+個用意しています', t): out.append((0,'冒頭「ニュースの候補はN個用意しています。」が無い'))
+        blocks=re.split(r'\n(?=\d+【)', t.split('ニュースの候補は',1)[-1])
+        cand=[b for b in blocks if re.match(r'\d+【',b)]
+        if not cand: out.append((0,'N【見出し】の候補ブロックが無い'))
+        for b in cand:
+            body=b.split('\n■',1)[0]
+            ln=b.split('\n',1)[0][:20]
+            if not re.search(r'^A .+／B .+／C .+／D .+', body, re.M): out.append((ln,'A／B／C／D の1行が無い'))
+            if not re.search(r'https?://', body): out.append((ln,'URL が無い'))
+            facts=[x for x in body.split('\n')[1:] if x and not x.startswith(('A ','http'))]
+            if len(re.findall(r'。', ''.join(facts)))<3: out.append((ln,'事実が3文未満'))
+    return out
+
 RULES=[
  # 便・候補（q）
  ('#499','q','便・候補をコードブロックで送る',f_fence,x_fence),
+ ('#556','q','ニュース候補の形がいつもと違う（P1 の1行だけ・A〜D・事実3文・URL なし）',f_news_fmt,None),
  ('#512','q','会社の Mac・デスクトップアプリの提案',f_desk,x_desk),
  ('#513','q','答え済みの項目の聞き直し（answered.txt）',f_answered,x_answered),
  ('#495・#510','q','便1で「今日」を聞く',f_today,None),
