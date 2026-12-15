@@ -60,6 +60,9 @@ def f_reply_in_b2(t):
     if rows and not re.search(r'原文',t): out.append(('返信案','相手の原文が無い'))
     if rows and not re.search(r'訳',t): out.append(('返信案','日本語訳が無い'))
     return out
+def f_kana_choice(t):
+    # 12/15 #560：便3で選択肢を「ア／イ／ウ」で出した（本人「あいうえおの選択方法をやめてほしい。ABCD にして」）。選択肢は A・B・C… だけ
+    return [(i,l.strip()[:30]) for i,l in enumerate(t.split('\n'),1) if re.search(r'(^|[\s？?：／])[アイウエオ] \S',l)]
 def f_wait_words(t): return [(i,l) for i,l in enumerate(t.split('\n'),1) if re.search(r'少しお時間|お時間をいただ|少々お待ち|[0-9０-９]+分ほど|[0-9０-９]+分で|早めに|しばらく|これから作業|作業を開始します|準備ができ次第|作成に入ります',l) and not re.match(r'^(原文|(\d+/\d+ )?相手)',l)]
 def f_site_daily(_):
     out=[]
@@ -171,6 +174,7 @@ def f_news_fmt(t):
     return out
 
 RULES=[
+ ('#560','q','選択肢をア／イ／ウで出す（A・B・C…で出す｜12/15）',f_kana_choice,None),
  # 便・候補（q）
  ('#499','q','便・候補をコードブロックで送る',f_fence,x_fence),
  ('#556','q','ニュース候補の形がいつもと違う（P1 の1行だけ・A〜D・事実3文・URL なし）',f_news_fmt,None),

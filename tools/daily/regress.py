@@ -9,6 +9,7 @@ import selfcheck as s
 
 # (失敗#, 関数名, 実物＝止まるべき文, 正しい文＝止まってはいけない文)
 CASES=[
+ ('#560','f_kana_choice','原油安：効いてくるところは？ ア 光熱費 イ 仕入れ','原油安：効いてくるところは？ A 光熱費／B 仕入れ'),
  ('#556','f_news_fmt','■ニュース候補\nP1 ANA、会員サービスを停止（12/13）','ニュースの候補は1個用意しています。\n1【ANA、会員サービスを停止】12/13 Impress Watch\n一文目。二文目。三文目。\nA 甲／B 乙／C 丙／D 丁\nhttps://example.com/a'),
  ('#543','breakdown_hits','Japanese stocks down $8,434, funds up $1,000, foreign stocks down $9,000.','The breakdown is an estimate from the weightings: Japanese stocks down about $6,214, funds up about $2,299.'),
  ('#545','f_reply_style','僕のほうこそ心強いです。','読んでくださり、ありがとうございます。'),
