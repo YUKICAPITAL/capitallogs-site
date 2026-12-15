@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T19:20",
+  "updated": "2026-12-15T17:40",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -16,38 +16,38 @@
     "note": "https://note.com/capitallogs"
   },
   "capital": {
-    "date": "2026-12-14",
-    "label": "12.14（月）",
-    "total": 371984035,
-    "diff": -5318829,
-    "diff_pct": -1.41,
-    "unreal": 36847043,
-    "unreal_pct": 11.09,
+    "date": "2026-12-15",
+    "label": "12.15（火）",
+    "total": 367840621,
+    "diff": -4143414,
+    "diff_pct": -1.11,
+    "unreal": 32703629,
+    "unreal_pct": 9.85,
     "cash": 3017738,
-    "cash_pct": 0.81,
+    "cash_pct": 0.82,
     "trade": "売買なし",
     "alloc": [
       {
         "name": "国内株",
-        "pct": 44.85,
+        "pct": 44.3,
         "name_en": "JP stocks",
         "name_zh": "日本股票"
       },
       {
         "name": "投信",
-        "pct": 28.16,
+        "pct": 28.44,
         "name_en": "Funds",
         "name_zh": "基金"
       },
       {
         "name": "外国株",
-        "pct": 26.17,
+        "pct": 26.44,
         "name_en": "Foreign stocks",
         "name_zh": "海外股票"
       },
       {
         "name": "現金",
-        "pct": 0.81,
+        "pct": 0.82,
         "name_en": "Cash",
         "name_zh": "现金"
       }
@@ -208,10 +208,14 @@
       {
         "date": "2026-12-14",
         "total": 371984035
+      },
+      {
+        "date": "2026-12-15",
+        "total": 367840621
       }
     ],
-    "label_en": "Dec 14 (Mon)",
-    "label_zh": "12.14（周一）",
+    "label_en": "Dec 15 (Tue)",
+    "label_zh": "12.15（周二）",
     "trade_en": "No trades",
     "trade_zh": "无交易",
     "week": {
@@ -632,6 +636,12 @@
     ]
   },
   "note": [
+    {
+      "date": "2026-12-14",
+      "title": "北陸3県の倒産が2014年以降で最多。取引先が倒れた話を聞いたことがない僕が、倒れた業種を見る理由",
+      "url": "https://note.com/capitallogs/n/n953db56c6e87",
+      "image": "https://assets.st-note.com/production/uploads/images/349586839/rectangle_large_type_2_ba79a70c5e368b339631b038acddf114.png"
+    },
     {
       "date": "2026-12-14",
       "title": "ANAが会員サービスと国内貨物を止めた日。障害を起こした企業の評価は、停止の長さより復旧にかかる日数で決まる",
@@ -1592,6 +1602,53 @@
     }
   ],
   "articles": [
+    {
+      "slug": "year-end-nikkei-forecast-hit-rate",
+      "date": "2026-12-15",
+      "image": "images/articles/year-end-nikkei-forecast-hit-rate/photo.jpg",
+      "category": "相場・株",
+      "category_en": "Markets",
+      "category_zh": "市场·股票",
+      "tags": [
+        "markets",
+        "economy"
+      ],
+      "title": "証券各社の年末の日経平均予想は、過去3年でどれだけ当たったのか――2024年は野村38,000円、実際は39,894円。2027年の77,000円を読む前に",
+      "lead": "12月に入ると、証券各社が翌年末の日経平均の予想を出す。2027年については、マネックス証券の吉野貴晶氏が高値77,000円を示した。 予想の数字は毎年大きく報じられる。けれど、1年後にその予想と実際の終値がどれだけ離れていたかは、あまり振り返られていない。 本稿の問いは、2024年・2025年・2026年の年末の予想と、実際の年末の水準がどれだけ離れていたかである。各社が公表した予想の数字と、日経平均の公表値だけで並べる。",
+      "title_en": "How close did brokers' year-end Nikkei forecasts come over the past three years? Nomura saw 38,000 for 2024; the index ended at 39,894. Before reading the 77,000 call for 2027",
+      "lead_en": "Every December, Japanese brokers publish their forecasts for the Nikkei Stock Average at the end of the next year. For 2027, Takaaki Yoshino of Monex Securities has put the high at 77,000. These forecasts get wide coverage each year. Yet few people look back a year later at how far the forecast and the actual close ended up apart. This article asks how far the year-end forecasts for 2024, 2025 and 2026 were from the actual year-end levels, lining up only the figures each firm published and the official Nikkei values.",
+      "title_zh": "证券公司的年末日经平均预测，过去3年准了多少？——2024年野村预测38,000点，实际为39,894点。在读2027年77,000点的预测之前",
+      "lead_zh": "每到12月，日本各证券公司都会发布对下一年年末日经平均的预测。对于2027年，Monex证券的吉野贵晶给出了77,000点的高点。 这些预测每年都被大量报道。但一年后，预测与实际收盘相差多少，却很少有人回头看。 本文的问题是：2024年、2025年、2026年年末的预测，与实际年末水平相差多少。只用各公司公布的预测数字和日经平均的公布值来排列。",
+      "photo_credit": {
+        "user": "toti1996",
+        "id": "3r8rcSy0Ffg",
+        "url": "https://unsplash.com/photos/3r8rcSy0Ffg"
+      }
+    },
+    {
+      "slug": "tesla-spacex-deal-off-qualcomm-2018",
+      "date": "2026-12-15",
+      "image": "images/articles/tesla-spacex-deal-off-qualcomm-2018/photo.jpg",
+      "category": "企業分析",
+      "category_en": "Company analysis",
+      "category_zh": "企业分析",
+      "tags": [
+        "company",
+        "markets",
+        "space"
+      ],
+      "title": "テスラはSpaceXとの合併協議の打ち切りで12%安。合併の噂で上がった株は、破談のあとどこまで戻ったのか――2018年のクアルコムと比べる",
+      "lead": "12月7日、テスラとSpaceXは合併の協議を打ち切ったと米証券取引委員会（SEC）への届出で明らかにした。テスラの株価はその日の取引中に約12%下げた。 合併の話が出ると株価は上がり、話が消えると下がる。ここまではよく知られている。けれど、破談のあとの下げが、噂で上がった分だけで止まるのか、それより深く下がるのかは、あまり確かめられていない。 本稿の問いは、テスラの時価総額が、合併の協議が明らかになる前の水準と比べて、破談のあとどこにいるかである。2018年にブロードコムによる買収が大統領令で止められたクアルコムの例と並べる。",
+      "title_en": "Tesla fell 12% when merger talks with SpaceX ended. How far does a stock lifted by merger hopes fall after the deal dies? A comparison with Qualcomm in 2018",
+      "lead_en": "On December 7, Tesla and SpaceX disclosed in filings with the US Securities and Exchange Commission that they had ended merger talks. Tesla shares fell about 12% during that day's trading. A stock rises when a merger is in the air and falls when the talk goes away. That much is well known. Less often checked is whether the fall stops at what the rumor added, or goes deeper. This article asks where Tesla's market value stands after the collapse, compared with its level before the talks became public. I set it beside Qualcomm in 2018, when a presidential order stopped Broadcom's bid for it.",
+      "title_zh": "特斯拉因终止与SpaceX的合并谈判下跌12%。因合并传闻上涨的股票，在交易告吹后会回落到哪里？——与2018年的高通相比",
+      "lead_zh": "12月7日，特斯拉和SpaceX在向美国证券交易委员会（SEC）提交的文件中披露，已终止合并谈判。特斯拉股价当天盘中下跌约12%。 合并传闻出现时股价上涨，传闻消失时股价下跌，这一点广为人知。但告吹后的下跌，是停在传闻带来的涨幅上，还是跌得更深，却很少有人核实。 本文的问题是：与合并谈判公开之前相比，特斯拉的市值在告吹之后处于什么位置。并与2018年博通收购被总统令叫停的高通作比较。",
+      "photo_credit": {
+        "user": "winstonchen",
+        "id": "VdXnpwrp1qc",
+        "url": "https://unsplash.com/photos/VdXnpwrp1qc"
+      }
+    },
     {
       "slug": "boj-hike-day-nikkei-six-times",
       "date": "2026-12-14",
