@@ -963,6 +963,17 @@
   },
   "archive": [
     {
+      "date": "2026-12-15",
+      "label": "12.15（火）",
+      "total": 367840621,
+      "diff_pct": -1.11,
+      "memo": "27本×3言語 ｜ 売買なし ｜ note 2本 ｜ 記事 2本",
+      "memo_en": "27 posts x 3 languages ｜ No trades ｜ 2 notes ｜ 2 articles",
+      "memo_zh": "27条×3种语言 ｜ 无交易 ｜ note 2篇 ｜ 文章 2篇",
+      "label_en": "Dec 15 Tue",
+      "label_zh": "12.15 周二"
+    },
+    {
       "date": "2026-12-14",
       "label": "12.14（月）",
       "total": 371984035,
