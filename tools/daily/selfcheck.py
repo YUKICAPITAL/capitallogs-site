@@ -161,6 +161,10 @@ def f_news_fmt(t):
         if re.match(r'^\s*[PXNT]\d+\s', l): out.append((i,'記号つきの番号（P1・X1 ほか）：番号は1〜Nの数字だけ'))
     if re.search(r'ニュース候補|ニュースの候補', t):
         if not re.search(r'ニュースの候補は\d+個用意しています', t): out.append((0,'冒頭「ニュースの候補はN個用意しています。」が無い'))
+        # 12/17 #562：16個出して「14本を選んで」と本人に選ばせた（本人「14本を自分で選んで出して。今後は14本」）。平日は14個ちょうど・「選んでください」と書かない
+        mm=re.search(r'ニュースの候補は(\d+)個', t)
+        if mm and int(mm.group(1))!=14 and not re.search(r'土日|土曜|日曜|祝', t): out.append((0,'ニュース候補は14個ちょうど（いま '+mm.group(1)+' 個｜#562）'))
+        if re.search(r'\d+本を選んで', t): out.append((0,'「N本を選んで」と本人に選ばせない。14本を Claude が選んで出す（#562）'))
         blocks=re.split(r'\n(?=\d+【)', t.split('ニュースの候補は',1)[-1])
         cand=[b for b in blocks if re.match(r'\d+【',b)]
         if not cand: out.append((0,'N【見出し】の候補ブロックが無い'))
