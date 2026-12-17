@@ -49,6 +49,12 @@ if '#552' not in se or 'New on my' not in se or '网站新文章' not in se: ng.
 # 答え済みの常設リスト（#527）
 if not os.path.exists(os.path.join(D,'answered_base.txt')): ng.append('#527 answered_base.txt が無い')
 
+import agent_check as ac
+_bad='X の #11〜#27 を IFTTT run_action で日英中の順に出してください。終わったら ro.py done x。'
+_good='note 2本を Chrome で予約する。WebFetch・WebSearch は使わない。IFTTT で X に投稿しない（投稿は本体）。終わったら ro.py done note1 note2。'
+if not ac.check(_bad): ng.append('#563 agent_check が投稿の受け渡しを止めない')
+if ac.check(_good): ng.append('#563 agent_check が正しい指示を止める：'+str(ac.check(_good)))
+
 if ng:
     print('STOP: 再発テストに失敗（直してから本番へ）'); [print(' ・'+x) for x in ng]; sys.exit(1)
 print(f'regress OK：過去のミス {len(CASES)} 件の実物が今も止まり、正しい文は通る')
