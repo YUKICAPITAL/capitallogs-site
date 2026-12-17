@@ -1629,6 +1629,54 @@
   ],
   "articles": [
     {
+      "slug": "bitcoin-60-percent-drawdown-recovery-days",
+      "date": "2026-12-17",
+      "image": "images/articles/bitcoin-60-percent-drawdown-recovery-days/photo.jpg",
+      "category": "金融・銀行",
+      "category_en": "Finance & banks",
+      "category_zh": "金融·银行",
+      "tags": [
+        "finance",
+        "markets",
+        "tech"
+      ],
+      "title": "ビットコインは最高値の124,740ドルから約6割安。過去に7割以上下げたとき、最高値に戻るまで何日かかったのか――2014年・2018年・2022年の3回を数える",
+      "lead": "ビットコインは12月5日に43,131ドルまで下げた。2025年10月6日の終値の最高値124,740ドルから見ると、約65%安い水準である。12月16日も約44,000ドルにとどまっている。 大きく下げた資産について「いつ戻るのか」はよく語られる。けれど、過去の下げで実際に何日かかったのかを、同じ物差しで並べた数字はあまり見かけない。 本稿の問いは、ビットコインが過去に最高値から7割以上下げた3回で、最高値に戻るまで何日かかったか、そして今回はその物差しのどこにいるかである。",
+      "title_en": "Bitcoin is down about 60% from its $124,740 high. When it fell 70% or more before, how many days did it take to get back to a record? Counting 2014, 2018 and 2022",
+      "lead_en": "Bitcoin fell to $43,131 on December 5. Measured against its record closing high of $124,740 on October 6, 2025, that is about 65% lower. On December 16 it was still around $44,000. People often ask when a heavily sold asset will come back. Yet the number of days past declines actually took is rarely lined up on the same yardstick. This article asks how many days Bitcoin needed to regain its record in the three times it fell 70% or more from a high, and where the current decline sits on that yardstick.",
+      "title_zh": "比特币较124,740美元的最高价下跌约6成。过去跌幅超过7成时，回到最高价用了多少天？——数一数2014年、2018年、2022年的3次",
+      "lead_zh": "比特币在12月5日跌至43,131美元。与2025年10月6日124,740美元的收盘最高价相比，约低65%。12月16日仍在44,000美元左右。 对于大幅下跌的资产，人们常问“什么时候能回来”。但把过去每次下跌实际用了多少天放在同一把尺子上比较的数字并不多见。 本文的问题是：比特币过去3次从最高价下跌7成以上时，各用了多少天回到最高价；这一次又处在这把尺子的哪个位置。",
+      "photo_credit": {
+        "user": "silverhousehd",
+        "id": "iGYiBhdNTpE",
+        "url": "https://unsplash.com/photos/iGYiBhdNTpE"
+      }
+    },
+    {
+      "slug": "nec-ai-workforce-237-agents-valuation",
+      "date": "2026-12-17",
+      "image": "images/articles/nec-ai-workforce-237-agents-valuation/photo.jpg",
+      "category": "AI",
+      "category_en": "AI",
+      "category_zh": "AI",
+      "tags": [
+        "ai",
+        "company",
+        "tech"
+      ],
+      "title": "NECのAI社員は17体から237体に。AIエージェントを「社員」として数える会社の株価は、何で評価されているのか――BluStellar 3,583億円と2030年の1兆3,000億円を読む",
+      "lead": "NECは12月14日、8月に作った「コーポレートAI・Workforce部門」で働くAIエージェントが、発足時の17体から237体に増えたと説明した。週次レポートを作る時間は約99%減ったという。 AIを「社員」として数える話は目を引く。けれど、株を持つ人にとって大事なのは、その数が会社の売上と利益のどこに表れているかである。 本稿の問いは、NECのAI社員の数と、決算資料に出てくるAI関連の事業の数字を並べたとき、株価がどの数字で評価されていると読めるかである。",
+      "title_en": "NEC's AI employees grew from 17 to 237. What is the share price of a company that counts AI agents as \"staff\" really valued on? Reading BluStellar's ¥358.3 billion and its ¥1.3 trillion 2030 target",
+      "lead_en": "On December 14, NEC said the AI agents working in its Corporate AI Workforce division, set up in August, had grown from 17 at launch to 237. Time spent on weekly reports fell by about 99%. Counting AI as \"employees\" grabs attention. For shareholders, though, what matters is where that number shows up in sales and profit. This article asks which figures the share price appears to be valuing when NEC's AI headcount is set against the AI business figures in its earnings materials.",
+      "title_zh": "NEC的AI员工从17个增至237个。把AI智能体当作“员工”来计算的公司，股价究竟以什么来评价？——解读BluStellar的3,583亿日元与2030年1.3万亿日元的目标",
+      "lead_zh": "NEC在12月14日表示，8月成立的“企业AI·Workforce部门”中工作的AI智能体，已从成立时的17个增加到237个。制作周报的时间减少了约99%。 把AI当作“员工”来数，很引人注目。但对持股的人来说，重要的是这个数字体现在公司销售额和利润的哪里。 本文的问题是：把NEC的AI员工数量与财报资料中的AI相关业务数字放在一起时，可以读出股价是在以哪个数字评价公司。",
+      "photo_credit": {
+        "user": "steve_j",
+        "id": "_0iV9LmPDn0",
+        "url": "https://unsplash.com/photos/_0iV9LmPDn0"
+      }
+    },
+    {
       "slug": "year-end-nikkei-forecast-hit-rate",
       "date": "2026-12-15",
       "image": "images/articles/year-end-nikkei-forecast-hit-rate/photo.jpg",
