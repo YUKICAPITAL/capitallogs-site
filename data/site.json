@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:55",
+  "updated": "2026-12-18T11:40",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -16,32 +16,32 @@
     "note": "https://note.com/capitallogs"
   },
   "capital": {
-    "date": "2026-12-17",
-    "label": "12.17（木）",
-    "total": 371518157,
-    "diff": 3677536,
-    "diff_pct": 1.0,
-    "unreal": 36371694,
-    "unreal_pct": 10.95,
+    "date": "2026-12-18",
+    "label": "12.18（金）",
+    "total": 372793005,
+    "diff": 1274848,
+    "diff_pct": 0.34,
+    "unreal": 37646542,
+    "unreal_pct": 11.33,
     "cash": 3017738,
     "cash_pct": 0.81,
     "trade": "売買なし",
     "alloc": [
       {
         "name": "国内株",
-        "pct": 44.14,
+        "pct": 44.27,
         "name_en": "JP stocks",
         "name_zh": "日本股票"
       },
       {
         "name": "投信",
-        "pct": 28.24,
+        "pct": 28.18,
         "name_en": "Funds",
         "name_zh": "基金"
       },
       {
         "name": "外国株",
-        "pct": 26.81,
+        "pct": 26.74,
         "name_en": "Foreign stocks",
         "name_zh": "海外股票"
       },
@@ -216,10 +216,14 @@
       {
         "date": "2026-12-17",
         "total": 371518157
+      },
+      {
+        "date": "2026-12-18",
+        "total": 372793005
       }
     ],
-    "label_en": "Dec 17 (Thu)",
-    "label_zh": "12.17（周四）",
+    "label_en": "Dec 18 (Fri)",
+    "label_zh": "12.18（周五）",
     "trade_en": "No trades",
     "trade_zh": "无交易",
     "week": {
@@ -722,7 +726,7 @@
     "url": "https://x.com/capitallogs"
   },
   "media": {
-    "updated": "2026-12-17 10:42",
+    "updated": "2026-12-18 11:00",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -730,7 +734,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 208,
+        "count": 200,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -738,7 +742,7 @@
         "name": "X English",
         "handle": "@YUKICAPITALen",
         "url": "https://x.com/YUKICAPITALen",
-        "count": 138,
+        "count": 137,
         "name_en": "X English",
         "name_zh": "X 英文"
       },
@@ -746,7 +750,7 @@
         "name": "X 中文",
         "handle": "@YUKICAPITALchin",
         "url": "https://x.com/YUKICAPITALchin",
-        "count": 91,
+        "count": 92,
         "name_en": "X Chinese",
         "name_zh": "X 中文"
       },
@@ -765,22 +769,22 @@
           "name": "X 日本語",
           "name_en": "X Japanese",
           "name_zh": "X 日文",
-          "d7": 38139,
-          "d28": 184528
+          "d7": 25692,
+          "d28": 165591
         },
         {
           "name": "X English",
           "name_en": "X English",
           "name_zh": "X 英文",
-          "d7": 7854,
-          "d28": 33487
+          "d7": 7105,
+          "d28": 32565
         },
         {
           "name": "X 中文",
           "name_en": "X Chinese",
           "name_zh": "X 中文",
-          "d7": 5073,
-          "d28": 25264
+          "d7": 4575,
+          "d28": 23492
         },
         {
           "name": "note",
@@ -797,8 +801,8 @@
           "d28": 158
         }
       ],
-      "total_d7": 52906,
-      "total_d28": 244097
+      "total_d7": 39212,
+      "total_d28": 222466
     },
     "site": {
       "visits_24h": 13,
@@ -808,9 +812,6 @@
     },
     "daily": {
       "dates": [
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
         "2026-11-21",
         "2026-11-22",
         "2026-11-23",
@@ -835,12 +836,12 @@
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
       ],
       "x_ja": [
-        7140,
-        13537,
-        7867,
         6321,
         5323,
         6941,
@@ -865,12 +866,12 @@
         3221,
         4095,
         7976,
-        793
+        4107,
+        1689,
+        4527,
+        77
       ],
       "x_en": [
-        1207,
-        1247,
-        1053,
         1118,
         1075,
         1124,
@@ -895,12 +896,12 @@
         1225,
         1475,
         1567,
-        253
+        1234,
+        419,
+        1165,
+        20
       ],
       "x_zh": [
-        981,
-        1356,
-        1137,
         1170,
         1062,
         1295,
@@ -925,12 +926,12 @@
         836,
         914,
         1006,
-        117
+        626,
+        372,
+        810,
+        11
       ],
       "note": [
-        299,
-        203,
-        119,
         133,
         205,
         192,
@@ -955,29 +956,43 @@
         284,
         449,
         231,
+        null,
+        null,
+        null,
         null
       ]
     },
     "today": {
-      "date": "2026-12-15",
-      "x_ja": 793,
-      "x_en": 253,
-      "x_zh": 117,
+      "date": "2026-12-18",
+      "x_ja": 77,
+      "x_en": 20,
+      "x_zh": 11,
       "note": null,
       "site_visits_24h": 13,
       "site_pv_24h": 17,
-      "at": "2026-12-17 10:42"
+      "at": "2026-12-18 11:00"
     },
     "intraday": [
       {
-        "at": "2026-12-17 10:42",
-        "x": 1163,
+        "at": "2026-12-18 11:00",
+        "x": 108,
         "site_pv_24h": 17,
         "site_visits_24h": 13
       }
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-18",
+      "label": "12.18（金）",
+      "total": 372793005,
+      "diff_pct": 0.34,
+      "memo": "27本×3言語 ｜ 売買なし ｜ note 2本 ｜ 記事 2本",
+      "memo_en": "27 posts x 3 languages ｜ No trades ｜ 2 notes ｜ 2 articles",
+      "memo_zh": "27条×3种语言 ｜ 无交易 ｜ note 2篇 ｜ 文章 2篇",
+      "label_en": "Dec 18 Fri",
+      "label_zh": "12.18 周五"
+    },
     {
       "date": "2026-12-17",
       "label": "12.17（木）",
