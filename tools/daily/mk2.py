@@ -1,6 +1,6 @@
 import sys,subprocess,json
 l=sys.argv[1]
-t=subprocess.run(['python3','/home/claude/work/tools/arg.py',l,'2'],capture_output=True,text=True).stdout.strip()
+t=subprocess.run(['python3','/home/claude/work/tools/arg.py',l,'2','--via-chrome'],capture_output=True,text=True).stdout.strip()
 T=json.dumps(json.loads(t),ensure_ascii=False)
 print('''await new Promise(r=>setTimeout(r,3000));await (async()=>{const T=%s;
 const ta=document.querySelector('[data-testid="tweetTextarea_0"]');ta.focus();

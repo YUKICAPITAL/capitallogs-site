@@ -21,6 +21,7 @@ ITEMS=[
 ('scan_x', '英中 scan_extra.py 0本（対策259）'),
 ('img1', '#1 グラフ画像 URL を img_1.txt に'),
 ('x', 'X 3言語 全本（runs_all.txt の本数）'),
+('series', 'シリーズ #2〜#7 を3言語とも Chrome の引用でつなぐ（work/series_new.txt に 言語 番号 status URL を18行｜12/19 単独投稿の失敗）'),
 ('n1', 'note告知 N1（公開確認の後）'),
 ('threads', 'Threads 3言語 全本（X の直後・日→英→中の交互。サイト告知は前日の持ち越しより先｜対策317）'),
 ('ana_xja', '解析 X 日本語'),
@@ -63,6 +64,11 @@ elif c=='done':
     # 12/7 対策299〜301
     W='/home/claude/work/'
     # 12/10 対策314：資料は承認①の前に。1本5件以上の URL が無ければ済にしない
+    # 12/19：シリーズは引用のつながり18本の証拠が無いと済にしない／失敗・欠けは本人へ報告済みでないと済にしない
+    if k=='series' and not ev.startswith('対象外（'):
+        _f=W+'series_new.txt'; _l=[x.split() for x in open(_f).read().splitlines() if x.strip()] if os.path.exists(_f) else []
+        if len([x for x in _l if len(x)==3 and '/status/' in x[2]])<18: sys.exit('STOP: series は series_new.txt に引用でつないだ18本（言語 番号 URL）が要る。IFTTT で出さない')
+    if re.search(r'失敗|欠け|できず|未了',ev) and not re.search(r'報告済\s*\d{1,2}:\d{2}',ev): sys.exit('STOP: 失敗・欠けを書くなら、先に SendUserMessage で本人へ伝え「報告済 HH:MM」を添える（12/19）')
     if k=='site_src' and not ev.startswith('対象外（'):
         p=W+'site_src.md'; n=len(set(re.findall(r'https?://[^\s）)」]+',open(p,encoding='utf-8').read()))) if os.path.exists(p) else 0
         if n<10: sys.exit(f'STOP: work/site_src.md の出典 URL が {n} 件（2本で10件以上）。承認①の前に集める（対策314）')

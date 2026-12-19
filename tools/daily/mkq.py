@@ -1,6 +1,6 @@
 import sys,subprocess,json
 l,n,prevtitle=sys.argv[1],sys.argv[2],sys.argv[3]
-t=subprocess.run(['python3','/home/claude/work/tools/arg.py',l,n],capture_output=True,text=True).stdout.strip()
+t=subprocess.run(['python3','/home/claude/work/tools/arg.py',l,n,'--via-chrome'],capture_output=True,text=True).stdout.strip()
 js='''await new Promise(r=>setTimeout(r,2500));await (async()=>{const T=%s;const P=%s;
 const art=document.querySelector('article');art.querySelector('[data-testid="retweet"]').click();await new Promise(r=>setTimeout(r,1200));
 const mi=[...document.querySelectorAll('[role="menuitem"]')].find(e=>['Quote','引用','引用する'].includes(e.innerText.trim()));mi&&mi.click();await new Promise(r=>setTimeout(r,2500));

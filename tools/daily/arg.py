@@ -22,6 +22,10 @@ if not CHECK:
     g='/home/claude/work/gate_post.ok'
     fpv=hashlib.sha256(b''.join(open('/home/claude/work/'+f,'rb').read() for f in ('ja.json','en.json','cn.json'))).hexdigest()
     if not os.path.exists(g) or open(g).read().strip()!=fpv: sys.exit('STOP: gate.py post を通っていない、または通った後に ja/en/cn.json が変わった（対策287）')
+# 12/19 #(シリーズ単独投稿)：シリーズは Chrome の mk2（#2）／mkq（#3〜）だけ。IFTTT 用の呼び出しでは出さない
+if l in ('ja','en','zh') and n.isdigit() and '--via-chrome' not in sys.argv:
+    _kk=[p.get('kind','') for p in json.load(open('/home/claude/work/ja.json')) if str(p['n'])==n]
+    if _kk and _kk[0]=='シリーズ': sys.exit('STOP: #'+n+' はシリーズ。IFTTT で出さない。mk2.py（#2）／mkq.py（#3〜#7・前の回を引用）で Chrome から出す')
 if l=='ja': t=[p['text'] for p in json.load(open('/home/claude/work/ja.json')) if str(p['n'])==n][0]
 else: t=json.load(open('/home/claude/work/'+('en.json' if l=='en' else 'cn.json')))[n]
 # 対策259：中国語の「约」の重なりを止める（24 #474）
