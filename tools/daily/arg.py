@@ -26,8 +26,16 @@ if not CHECK:
 if l in ('ja','en','zh') and n.isdigit() and '--via-chrome' not in sys.argv:
     _kk=[p.get('kind','') for p in json.load(open('/home/claude/work/ja.json')) if str(p['n'])==n]
     if _kk and _kk[0]=='シリーズ': sys.exit('STOP: #'+n+' はシリーズ。IFTTT で出さない。mk2.py（#2）／mkq.py（#3〜#7・前の回を引用）で Chrome から出す')
-if l=='ja': t=[p['text'] for p in json.load(open('/home/claude/work/ja.json')) if str(p['n'])==n][0]
-else: t=json.load(open('/home/claude/work/'+('en.json' if l=='en' else 'cn.json')))[n]
+# 12/20：告知（S1・S2・N1・N2）も arg.py から取り出す。直接ファイルを読んで IFTTT に渡さない
+_W='/home/claude/work/'
+if n in ('S1','S2') and not any(str(p['n'])==n for p in json.load(open(_W+'ja.json'))):
+    t=json.load(open(_W+'s.json'))[n][l]
+elif n in ('N1','N2') and not any(str(p['n'])==n for p in json.load(open(_W+'ja.json'))):
+    if l!='ja': sys.exit('STOP: note 告知は日本語だけ')
+    if not os.path.exists(_W+'note_pub_'+n+'.txt'): sys.exit('STOP: '+n+' は note の公開を API で確かめ、note_pub_'+n+'.txt に「HH:MM 題」を書いてから（対策276）')
+    t=json.load(open(_W+'notice.json'))[n]
+elif l=='ja': t=[p['text'] for p in json.load(open(_W+'ja.json')) if str(p['n'])==n][0]
+else: t=json.load(open(_W+('en.json' if l=='en' else 'cn.json')))[n]
 # 対策259：中国語の「约」の重なりを止める（24 #474）
 import re
 if l=='zh' and re.search(r'约[为合]?约|超过约|约为约',t): sys.exit('STOP: 约の重なり（#474）')
