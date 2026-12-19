@@ -1,0 +1,62 @@
+A=dict(title='How many times has the "Santa Claus rally" happened in the past 50 years? About 80% of the time, roughly 40 times. But it has missed three years running, and stocks rose over the year either way',
+lead=['As the year ends, the phrase "Santa Claus rally" comes up in the US stock market almost every year. It is the rule of thumb that stocks tend to rise over seven trading days: the last five trading days of December and the first two of January.',
+ 'December 2026 has been dull so far. As of December 18, the S&P 500 was still down a little under 1% for the month, and the Dow was down more than 2%. The S&P 500 stood at 7,301.33 that day. This year\'s window runs from December 24 to January 5, 2027.',
+ 'This article asks how many times the Santa Claus rally has happened in the past 50 years, and checks with numbers whether the market behaved differently in years when it happened and years when it did not.'],
+tldr=['Over the past 50 years, the Santa Claus rally happened in about 80% of years. Applied to 50 years, that is roughly 40 times, meaning it missed about once every four to five years. From 1950 to 2025 the average gain was 1.3%, and 78% of windows were positive.',
+ 'The average for all other seven-day periods is 0.24%, positive 58% of the time. The year-end window has risen about five times as much as other periods on average. But over the past 20 years the average was 0.7%, positive in 15 of 20 years, so the effect has faded.',
+ 'Late 2024 to early 2025 was -0.9%, and late 2025 to early 2026 was -0.3%: three negative windows in a row for the first time since 1950. Even in years without a rally, the S&P 500 rose 6.1% on average for the year.'],
+secs=[
+ ('Question and background',[
+  'The Santa Claus rally was named in 1972 by Yale Hirsch of the Stock Trader\'s Almanac. The window is the last five trading days of December plus the first two of January, seven trading days in all. It does not refer only to the days before Christmas.',
+  'The phrase has a sequel: "If Santa Claus should fail to call, bears may come to Broad and Wall." It has been told as a warning that if stocks do not rise over those seven days, the year will be bad.',
+  'This article tests the rule in two parts. First, how often has it happened? Second, were the years without it really bad years?']),
+ ('Data and method',[
+  'Frequency and average returns come from S&P 500 figures compiled by LPL Financial, The Motley Fool, CNBC, Fidelity, SmartAsset and others. Most use 1950 onward as the base.',
+  'The "past 50 years" figure uses the "about 80%" cited in a commentary republished by AOL. The "roughly 40 times" applied to 50 years is the author\'s calculation. Please read it as an estimate from the 80% share, not an exact count.',
+  'What followed in years with and without a rally comes from an analysis on Investing.com.',
+  'TABLE1',
+  'There are limits. Sources differ slightly in the years covered and the periods compared. The average for other seven-day periods is 0.24% in one analysis and 0.2% in LPL\'s comparison. This article lists numbers by source rather than mixing them.']),
+ ('Results',[
+  'The answer first. The Santa Claus rally happened in about 80% of years over the past 50 years. That is roughly 40 times, with about 10 misses.',
+  'Widening the period barely changes the share. In the 70 years from 1950 to 2020, 55 were positive and 15 negative. From 1950 to 2025, 78% were positive.',
+  'FIG2',
+  'The size of the gain differs too. From 1950 to 2025 the seven-day average was +1.3%. The average for other seven-day periods was +0.24%, positive 58% of the time. The year-end window has risen about five times as much as other periods on average (author\'s calculation). Going back to 1928, the average is +1.6%.',
+  'FIG1',
+  'On the other hand, the recent effect has faded. According to FactSet, the average over the past 20 years was +0.7%, positive in 15 of 20 years, or 75%. Then late 2024 to early 2025 was -0.9%, and late 2025 to early 2026 was -0.3%. For the first time since 1950, there were three negative windows in a row.',
+  'The last year with a gain above 1% was 2018. That year the S&P 500 fell 14.2% from Thanksgiving to Christmas, then recovered 4.1% in the seven trading days that followed. The rally on record that year was a rebound after a large fall.',
+  'TABLE2']),
+ ('Sensitivity analysis',[
+  'How well does "if Santa fails to call, bears may come" hold up in the numbers?',
+  'In the Investing.com analysis, in years with a rally January averaged +1.4% and the S&P 500 averaged +10.4% for the year. In years without one, January averaged -0.2% and the year averaged +6.1%.',
+  'FIG3',
+  'Years without a rally gained 4.3 points less over the year than years with one (author\'s calculation). There is a difference. But years without a rally still rose 6.1% on average. The gap is not large enough to call it a bear market.',
+  'Another way to look at it: if a miss has a probability of about 20%, two misses in a row have about 4%, and three in a row a little under 1% (author\'s calculation, assuming each year is independent). It did happen for the first time since 1950, so it is certainly rare. Still, the ups and downs of a short seven-day period can easily change with a single piece of news.']),
+ ('Discussion',[
+  'The Santa Claus rally happened in 80% of the past 50 years. Its frequency and size are too large to dismiss as chance. Reasons often cited include fewer sellers during the holidays, new money coming in at the start of the year, and the end of tax-related selling.',
+  'Even so, the rule is weakening. The 20-year average of +0.7% is about half the +1.3% since 1950, and it has now missed three times in a row. When a rule of thumb becomes widely known, more people act ahead of it, buying before the days that are supposed to rise. That happens to every rule of thumb.',
+  'Another important point is the figures for years without a rally. January fell slightly on average, but the year rose 6.1%. Judging a whole year by seven days is, in numerical terms, crude.',
+  'The 2026 window runs from December 24 to January 5, 2027, and December has started in negative territory. There are two benchmarks to check. One is whether these seven trading days turn positive and the rally returns after four years. The other is whether, even if it misses, the S&P 500 ends 2027 higher.']),
+ ('Conclusion',[
+  'The Santa Claus rally happened in about 80% of the past 50 years, roughly 40 times. The average from 1950 to 2025 was +1.3%, well above the +0.24% for other seven-day periods.',
+  'But the 20-year average has fallen to +0.7%, and the last three windows missed in a row for the first time since 1950.',
+  'Even in years without a rally, the S&P 500 rose 6.1% on average. Whether Santa comes does not decide the year\'s market.']),
+ ('How I see it',[
+  'I do nothing on index ups and downs. Whether Santa comes or not, I neither add nor sell. Seven trading days are no reason to change my allocation.',
+  'Still, I looked up these numbers because I wanted to know how far market folklore is backed by data. Even a rule that has been right 80% of the time can miss three years in a row. And in the years it missed, stocks still rose over the year.',
+  'So over the year-end holidays I choose time with my family over market screens. Rather than moving with folklore, waiting quietly with the allocation I have decided suits me better.'])],
+tables={'TABLE1':(['Period / source','Average return','Share positive','Source'],[
+  ['1950-2025 (7 days)','+1.3%','78%','LPL, Motley Fool'],
+  ['1950-2020 (70 years)','—','55 up, 15 down','SmartAsset'],
+  ['Past 50 years','—','About 80% (roughly 40 times, author\'s calculation)','AOL'],
+  ['Past 20 years','+0.7%','75% (15 of 20)','CNBC (FactSet)'],
+  ['Since 1928','+1.6%','—','TheStreet'],
+  ['Other 7-day periods (since 1950)','+0.24% (+0.2% in LPL\'s comparison)','58%','CNBC, Fidelity']]),
+ 'TABLE2':(['Year','7-day return','Note'],[
+  ['Late 2018 - early 2019','+4.1%','After -14.2% from Thanksgiving to Christmas; last year above 1%'],
+  ['Late 2024 - early 2025','-0.9%','Negative'],
+  ['Late 2025 - early 2026','-0.3%','Three negative windows in a row for the first time since 1950'],
+  ['Late 2026 - early 2027','—','Dec 24 - Jan 5 (market closed Dec 25, shortened session Dec 24)']])},
+figcap={'FIG1':'Figure 1: Average return over the seven trading days (% | S&P 500; author, from LPL, CNBC and TheStreet figures)',
+ 'FIG2':'Figure 2: Share of seven-day windows that were positive (% | S&P 500; author, from LPL and CNBC figures)',
+ 'FIG3':'Figure 3: January and full-year returns in years with and without a rally (% | S&P 500 averages; author, from Investing.com figures)'},
+credit='Charts by YUKI CAPITAL. The periods covered differ by source. This article is the author\'s own record and not investment advice.')

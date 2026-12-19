@@ -738,7 +738,7 @@
     "url": "https://x.com/capitallogs"
   },
   "media": {
-    "updated": "2026-12-18 11:00",
+    "updated": "2026-12-19 22:09",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -746,7 +746,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 200,
+        "count": 203,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -754,7 +754,7 @@
         "name": "X English",
         "handle": "@YUKICAPITALen",
         "url": "https://x.com/YUKICAPITALen",
-        "count": 137,
+        "count": 138,
         "name_en": "X English",
         "name_zh": "X 英文"
       },
@@ -781,22 +781,22 @@
           "name": "X 日本語",
           "name_en": "X Japanese",
           "name_zh": "X 日文",
-          "d7": 25692,
-          "d28": 165591
+          "d7": 27234,
+          "d28": 164033
         },
         {
           "name": "X English",
           "name_en": "X English",
           "name_zh": "X 英文",
-          "d7": 7105,
-          "d28": 32565
+          "d7": 7331,
+          "d28": 32898
         },
         {
           "name": "X 中文",
           "name_en": "X Chinese",
           "name_zh": "X 中文",
-          "d7": 4575,
-          "d28": 23492
+          "d7": 4549,
+          "d28": 23132
         },
         {
           "name": "note",
@@ -813,8 +813,8 @@
           "d28": 158
         }
       ],
-      "total_d7": 39212,
-      "total_d28": 222466
+      "total_d7": 40954,
+      "total_d28": 220881
     },
     "site": {
       "visits_24h": 13,
@@ -824,7 +824,6 @@
     },
     "daily": {
       "dates": [
-        "2026-11-21",
         "2026-11-22",
         "2026-11-23",
         "2026-11-24",
@@ -851,10 +850,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "x_ja": [
-        6321,
         5323,
         6941,
         7512,
@@ -881,10 +880,10 @@
         4107,
         1689,
         4527,
-        77
+        4467,
+        373
       ],
       "x_en": [
-        1118,
         1075,
         1124,
         1270,
@@ -911,10 +910,10 @@
         1234,
         419,
         1165,
-        20
+        1344,
+        127
       ],
       "x_zh": [
-        1170,
         1062,
         1295,
         1419,
@@ -941,10 +940,10 @@
         626,
         372,
         810,
-        11
+        747,
+        74
       ],
       "note": [
-        133,
         205,
         192,
         160,
@@ -971,23 +970,24 @@
         null,
         null,
         null,
+        null,
         null
       ]
     },
     "today": {
-      "date": "2026-12-18",
-      "x_ja": 77,
-      "x_en": 20,
-      "x_zh": 11,
+      "date": "2026-12-19",
+      "x_ja": 373,
+      "x_en": 127,
+      "x_zh": 74,
       "note": null,
       "site_visits_24h": 13,
       "site_pv_24h": 17,
-      "at": "2026-12-18 11:00"
+      "at": "2026-12-19 22:09"
     },
     "intraday": [
       {
-        "at": "2026-12-18 11:00",
-        "x": 108,
+        "at": "2026-12-19 22:09",
+        "x": 574,
         "site_pv_24h": 17,
         "site_visits_24h": 13
       }
@@ -1667,6 +1667,53 @@
     }
   ],
   "articles": [
+    {
+      "slug": "boj-three-hikes-next-year-nikkei-banks",
+      "date": "2026-12-19",
+      "image": "images/articles/boj-three-hikes-next-year-nikkei-banks/photo.jpg",
+      "category": "金融・銀行",
+      "category_en": "Finance & banks",
+      "category_zh": "金融·银行",
+      "tags": [
+        "finance",
+        "economy",
+        "markets"
+      ],
+      "title": "日銀が1年に3回以上利上げした翌年、日経平均・金利・銀行株はどう動いたか――1973・1979・1989年の3例は「翌年も上げ続けた年ほど株は崩れた」と言っている",
+      "lead": "日銀は12月18日、政策金利を1.25%から1.5%へ引き上げた。6月、9月に続いて年3回目である。1年に3回の利上げは37年ぶり、1.5%という水準は1995年以来31年ぶりになる。同じ日の日経平均は716円高の60,482円で引けた。市場は利上げを「予想どおり」として受け止めた。 問題は翌年である。1年に3回以上も金利を上げた日銀が、その次の年に何をしたのか。株と銀行株はどうなったのか。過去の公定歩合の記録をたどると、そういう年は1973年、1979年、1989年の3回しかない。 本稿の問いは、日銀が1年に3回以上利上げした翌年、日経平均・金利・銀行株がどう動いたかである。3つの例を2026年の日本に当てはめ、甘い見方を1つずつ潰していく。",
+      "title_en": "The year after the BOJ hiked three or more times: what happened to the Nikkei, rates and bank stocks? The three cases of 1973, 1979 and 1989 say stocks broke only when hikes kept going",
+      "lead_en": "On December 18 the Bank of Japan raised its policy rate from 1.25% to 1.5%. It was the third hike of the year, after June and September. Three hikes in one year is a first in 37 years, and 1.5% is the highest level since 1995, 31 years ago. The Nikkei Average closed that day 716 points higher at 60,482. The market treated the hike as expected. The real question is the following year. When the BOJ raised rates three or more times in a year, what did it do next, and what happened to stocks and bank shares? The record of the official discount rate shows only three such years: 1973, 1979 and 1989. This article asks how the Nikkei, rates and bank stocks moved in the year after the BOJ hiked three or more times. It applies the three cases to Japan in 2026 and knocks down the easy assumptions one by one.",
+      "title_zh": "日本央行一年加息3次以上的第二年，日经平均、利率和银行股怎么走？——1973、1979、1989年的3个例子说明：只有第二年继续加息时，股市才崩",
+      "lead_zh": "日本央行在12月18日把政策利率从1.25%上调至1.5%。这是继6月、9月之后的年内第3次加息。一年加息3次是37年来首次，1.5%的水平则是1995年以来、31年来的最高。当天日经平均上涨716点，收于60,482点。市场把这次加息视为“符合预期”。 真正的问题在第二年。一年加息3次以上的日本央行，第二年做了什么？股市和银行股又如何？翻查过去的公定贴现率记录，这样的年份只有3次：1973年、1979年和1989年。 本文的问题是：日本央行一年加息3次以上之后的第二年，日经平均、利率和银行股如何变动。本文把3个例子套用到2026年的日本，逐一排除过于乐观的看法。",
+      "photo_credit": {
+        "user": "robimoller",
+        "id": "eAlxjGt3tl0",
+        "url": "https://unsplash.com/photos/eAlxjGt3tl0"
+      }
+    },
+    {
+      "slug": "santa-claus-rally-50-years",
+      "date": "2026-12-19",
+      "image": "images/articles/santa-claus-rally-50-years/photo.jpg",
+      "category": "相場・株",
+      "category_en": "Markets",
+      "category_zh": "市场·股票",
+      "tags": [
+        "markets",
+        "economy"
+      ],
+      "title": "「サンタクロース・ラリー」は過去50年で何回起きたのか――およそ8割、約40回。ただし直近は3年続けて外れ、起きても起きなくても1年は上がっている",
+      "lead": "年末が近づくと、米国の株式市場では「サンタクロース・ラリー」という言葉が毎年のように出てくる。12月の最後の5営業日と、1月の最初の2営業日の計7営業日に、株が上がりやすいという経験則である。 2026年の12月は、今のところ冴えない。12月18日時点で、S&P500は12月の月間でまだ1%弱のマイナス、ダウは2%を超えるマイナスだった。S&P500のこの日の値は7,301.33である。今年の対象の期間は、12月24日から2027年1月5日までになる。 本稿の問いは、サンタクロース・ラリーが過去50年で何回起きたのかである。そして、起きた年と起きなかった年で、その後の相場に違いがあったのかを数字で確かめる。",
+      "title_en": "How many times has the \"Santa Claus rally\" happened in the past 50 years? About 80% of the time, roughly 40 times. But it has missed three years running, and stocks rose over the year either way",
+      "lead_en": "As the year ends, the phrase \"Santa Claus rally\" comes up in the US stock market almost every year. It is the rule of thumb that stocks tend to rise over seven trading days: the last five trading days of December and the first two of January. December 2026 has been dull so far. As of December 18, the S&P 500 was still down a little under 1% for the month, and the Dow was down more than 2%. The S&P 500 stood at 7,301.33 that day. This year's window runs from December 24 to January 5, 2027. This article asks how many times the Santa Claus rally has happened in the past 50 years, and checks with numbers whether the market behaved differently in years when it happened and years when it did not.",
+      "title_zh": "“圣诞老人行情”过去50年出现过几次？——约八成，约40次。但最近连续3年落空，而且无论出现与否，全年都在上涨",
+      "lead_zh": "每到年底，美国股市几乎每年都会出现“圣诞老人行情”这个说法。它指的是一条经验法则：在12月最后5个交易日和1月最初2个交易日、共7个交易日里，股市容易上涨。 2026年12月到目前为止表现平淡。截至12月18日，标普500指数12月全月仍下跌近1%，道琼斯指数下跌超过2%。当天标普500为7,301.33点。今年的统计区间是12月24日至2027年1月5日。 本文的问题是：圣诞老人行情在过去50年里出现过几次。并用数字检验，出现的年份和没出现的年份，之后的行情是否有差别。",
+      "photo_credit": {
+        "user": "austin_lin",
+        "id": "74Fa_EIeLsY",
+        "url": "https://unsplash.com/photos/74Fa_EIeLsY"
+      }
+    },
     {
       "slug": "ipo-2026-below-offer-price-ratio",
       "date": "2026-12-18",
