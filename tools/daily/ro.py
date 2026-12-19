@@ -92,6 +92,12 @@ elif c=='done':
         r2=__import__('subprocess').run('python3 '+W+'tools/selfcheck.py coverage '+W+'record.md',shell=True,capture_output=True,text=True)
         if r2.returncode: sys.exit('STOP: 対策の無い失敗がある（selfcheck.py に足す）\n'+r2.stdout[-500:])
     if k=='x':
+        import json as _j
+        _ser={str(p['n']) for p in _j.load(open(W+'ja.json')) if p.get('kind')=='シリーズ'}
+        for _ln in open('/home/claude/work/runs_all.txt'):
+            _p=_ln.split()
+            if len(_p)>=2 and _p[1] in _ser: sys.exit('STOP: runs_all.txt にシリーズ #'+_p[1]+' の IFTTT 投稿がある（引用で出す決まり）。本人へ報告して出し直す')
+            if len(_p)>=2 and not os.path.exists(W+'tickets/'+_p[0]+'_'+_p[1]): sys.exit('STOP: '+_p[0]+' #'+_p[1]+' に arg.py の切符が無い（本文を arg.py 以外から取った）。postlog.py で記録する')
         r='/home/claude/work/runs_all.txt'; nr=sum(1 for l in open(r) if l.strip()) if os.path.exists(r) else 0
         if str(nr) not in ev: sys.exit(f'STOP: runs_all.txt は {nr} 行。証拠にその数を書く')
     d[k]=ev; json.dump(d,open(F,'w'),ensure_ascii=False); print('済',k,ev)

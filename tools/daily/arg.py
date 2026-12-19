@@ -38,3 +38,6 @@ if l in('en','zh') and re.search(r'yuki-capital\.com/articles/',t): sys.exit('ST
 for bad,good in (('指针','指南'),):
     if l=='zh' and bad in t: sys.exit('STOP: 中国語「'+bad+'」は「'+good+'」（対策281・#480）')
 print(json.dumps(t))
+# 12/19：IFTTT に渡す本文は arg.py の出力だけ。取り出した証拠（切符）を残し、postlog.py が確かめる
+if not CHECK and '--via-chrome' not in sys.argv:
+    os.makedirs('/home/claude/work/tickets',exist_ok=True); open('/home/claude/work/tickets/'+l+'_'+n,'w').write(hashlib.sha256(t.encode()).hexdigest() if 'hashlib' in dir() else '1')
