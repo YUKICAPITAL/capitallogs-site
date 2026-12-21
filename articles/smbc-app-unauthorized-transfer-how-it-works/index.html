@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三井住友銀行アプリの不正出金はなぜ起きたのか――「更新しますか？」の後に何が必要だったのかを、送金の仕組みと補償の数字から考える</title>
+<meta name="description" content="原因は未公表である。銀行は12月21日、アプリの新しい版と、OSの更新の呼びかけは、この件と関係がないと説明した。「更新を押したから盗まれた」と決めるのは早い。 送金には、端末・本人の確認・限度額・送金の承認という扉がある。限度額が999万…">
+<meta property="og:title" content="三井住友銀行アプリの不正出金はなぜ起きたのか――「更新しますか？」の後に何が必要だったのかを、送金の仕組みと補償の数字から考える">
+<meta property="og:description" content="原因は未公表である。銀行は12月21日、アプリの新しい版と、OSの更新の呼びかけは、この件と関係がないと説明した。「更新を押したから盗まれた」と決めるのは早い。 送金には、端末・本人の確認・限度額・送金の承認という扉がある。限度額が999万円に変えられ、4回の送金が通ったという話が正しければ、扉は1枚ではなく全部が開いていた。ここが、この件のいちばん重い点になる。">
+<meta property="og:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/smbc-app-unauthorized-transfer-how-it-works/photo.jpg">
+<meta property="og:url" content="https://yuki-capital.com/articles/smbc-app-unauthorized-transfer-how-it-works/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@capitallogs">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/smbc-app-unauthorized-transfer-how-it-works/photo.jpg">
+<meta property="og:type" content="article">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../../assets/style.css?v=20261211e">
+<style>
+.art{max-width:760px;margin:0 auto;padding:24px 0 48px}
+.art .meta{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--muted)}
+.art h1{font-size:26px;line-height:1.45;margin:12px 0 16px}
+.art .lead{font-size:15px;line-height:1.9;color:var(--ink2);border-left:3px solid var(--accent);padding-left:14px;margin:0 0 20px}
+.art .lead p{margin:0}
+.art .card{padding:24px}
+.art h2{font-size:19px;margin:32px 0 12px;padding-top:4px}
+.art h2:first-child{margin-top:0}
+.art p{font-size:15.5px;line-height:2;margin:0 0 14px}
+.art figure{margin:20px 0;}
+.art figure img{width:100%;border-radius:12px;background:#fff}
+.art figcaption{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.6}
+.art .hero img{border-radius:18px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.art .tbl{overflow-x:auto;margin:12px 0 16px}
+.art table{border-collapse:collapse;font-size:13px;min-width:640px;width:100%}
+.art th,.art td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.art th{background:var(--accent-soft);font-weight:700}
+.art ol.src{font-size:12.5px;line-height:1.8;padding-left:18px;word-break:break-all}
+.art ol.src a{color:var(--accent)}
+.art .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.langsw{display:flex;gap:8px;font-size:12px}.langsw a{padding:4px 10px;border-radius:999px;background:var(--card)}.langsw a.on{background:var(--dark);color:#fff}
+@media(max-width:600px){.art h1{font-size:21px}.art .card{padding:18px}}
+</style>
+
+<!--seo-->
+<link rel="canonical" href="https://yuki-capital.com/articles/smbc-app-unauthorized-transfer-how-it-works/">
+<link rel="alternate" hreflang="ja" href="https://yuki-capital.com/articles/smbc-app-unauthorized-transfer-how-it-works/">
+<link rel="alternate" hreflang="en" href="https://yuki-capital.com/en/articles/smbc-app-unauthorized-transfer-how-it-works/">
+<link rel="alternate" hreflang="zh-Hans" href="https://yuki-capital.com/zh/articles/smbc-app-unauthorized-transfer-how-it-works/">
+<link rel="alternate" hreflang="x-default" href="https://yuki-capital.com/articles/smbc-app-unauthorized-transfer-how-it-works/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="YUKI CAPITAL">
+<meta property="article:published_time" content="2026-12-21">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "三井住友銀行アプリの不正出金はなぜ起きたのか――「更新しますか？」の後に何が必要だったのかを、送金の仕組みと補償の数字から考える", "description": "スマートフォンに「更新しますか？」と出て、「はい」を押した。画面が黒くなり、操作できない間に、口座のお金が4回に分けて送られていた。三井住友銀行のアプリの利用者に起きたとされるこの件が、2026年12月17日の夜から広く読まれている。 最初に断っておく。12月21日の時点で、原因は公表されていない。だから本稿は手口を断定しない。代わりに、銀行アプリからお金が出ていくまでに何段の扉があり、それが全部", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "ja", "image": ["https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/smbc-app-unauthorized-transfer-how-it-works/photo.jpg"], "author": {"@type": "Person", "name": "YUKI CAPITAL", "url": "https://yuki-capital.com/"}, "publisher": {"@type": "Organization", "name": "YUKI CAPITAL", "logo": {"@type": "ImageObject", "url": "https://yuki-capital.com/images/icon.png"}}, "mainEntityOfPage": "https://yuki-capital.com/articles/smbc-app-unauthorized-transfer-how-it-works/", "keywords": ["サイバーセキュリティ", "金融・銀行"]}</script>
+<!--/seo-->
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a href="../../" class="brand"><img class="avatar" src="../../images/icon.png" alt=""><span>YUKI CAPITAL</span></a>
+<nav class="nav"><a href="../../articles/" class="primary">記事</a><a href="../../#capital">今日の資本</a><a href="../../archive/">毎日の記録</a><a href="../../#diary">日記</a><a href="../../about/">プロフィール</a></nav>
+<div class="hdr-actions"><a class="x" href="https://x.com/capitallogs" aria-label="X"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3l-7.3 8.3L21.8 21h-6.6l-4.6-6-5.3 6H2.3l7.8-8.9L2 3h6.7l4.2 5.5L17.5 3zm-1.1 16.2h1.8L7.7 4.7H5.8l10.6 14.5z"/></svg></a><a class="note" href="https://note.com/capitallogs">note</a></div>
+</div></header>
+<main class="wrap"><article class="art">
+<div class="meta"><span class="chip">サイバーセキュリティ</span><span class="chip">金融・銀行</span><span class="num">2026年12月21日</span><span class="langsw" style="margin-left:auto"><a href="../../articles/smbc-app-unauthorized-transfer-how-it-works/" data-setlang="ja" class="on">日本語</a><a href="../../en/articles/smbc-app-unauthorized-transfer-how-it-works/" data-setlang="en">EN</a><a href="../../zh/articles/smbc-app-unauthorized-transfer-how-it-works/" data-setlang="zh">中文</a></span></div>
+<h1>三井住友銀行アプリの不正出金はなぜ起きたのか<span class="dek">「更新しますか？」の後に何が必要だったのかを、送金の仕組みと補償の数字から考える</span></h1>
+<figure class="hero"><img width="1600" height="900" src="../../images/articles/smbc-app-unauthorized-transfer-how-it-works/photo.jpg" alt="" fetchpriority="high"><figcaption>写真：<a href="https://unsplash.com/photos/2JJ3wBHu4_0?utm_source=yuki_capital&amp;utm_medium=referral" rel="noopener">@kevinache</a>／Unsplash</figcaption></figure>
+<div class="lead"><p>スマートフォンに「更新しますか？」と出て、「はい」を押した。画面が黒くなり、操作できない間に、口座のお金が4回に分けて送られていた。三井住友銀行のアプリの利用者に起きたとされるこの件が、2026年12月17日の夜から広く読まれている。</p><p>最初に断っておく。12月21日の時点で、原因は公表されていない。だから本稿は手口を断定しない。代わりに、銀行アプリからお金が出ていくまでに何段の扉があり、それが全部開くには何が必要なのかを順にたどる。</p><p>本稿の問いは2つある。なぜこういうことが起こりうるのか。そして、起きたときに誰が負担するのか。</p></div>
+<div class="tldr"><b>結論</b><ol><li>原因は未公表である。銀行は12月21日、アプリの新しい版と、OSの更新の呼びかけは、この件と関係がないと説明した。「更新を押したから盗まれた」と決めるのは早い。</li><li>送金には、端末・本人の確認・限度額・送金の承認という扉がある。限度額が999万円に変えられ、4回の送金が通ったという話が正しければ、扉は1枚ではなく全部が開いていた。ここが、この件のいちばん重い点になる。</li><li>2025年度は、補償された割合が78.9%から32.4%へ下がった。同じ年に平均の被害額は146万円から360万円へ増えている。防ぐことと同じくらい、早く届け出ることの値段が上がった。</li></ol></div>
+<div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 20px;font-size:13.5px">最新の判断は X で毎日 → <a href="https://x.com/capitallogs">@capitallogs</a></div>
+
+<div class="card">
+<h2>何が起きたとされているのか</h2>
+<p>報じられている流れはこうである。12月17日の21時30分ごろ、画面に「更新しますか？」という表示が出た。「はい」を押すと画面が黒くなり、操作を受け付けなくなった。21時45分ごろから、4回の送金と定期預金の解約が行われた。画面が戻ったのは、日付をまたいだ18日の3時ごろだったという。</p>
+<p>残高は千円台になっていた。振込の限度額は999万円に変えられていた。端末はiPhoneで、OSはiOS 16だったとされる。銀行のアプリが勧める環境はiOS 15.2以降なので、利用の条件からは外れていない。</p>
+<p>銀行は12月21日に説明を出した。19日に配信したアプリの新しい版（12.7.0）と、OSを新しくするよう求める呼びかけは、どちらもこの件とは関係がないという内容だった。原因そのものについての発表は、まだない。</p>
+<div class="tbl"><table><tr><th>分かっていること</th><th>まだ分かっていないこと</th></tr><tr><td>「更新しますか？」の表示の後、画面が黒くなったとされる</td><td>その表示を出したのが何だったのか</td></tr><tr><td>21時45分ごろから4回の送金と定期の解約</td><td>送金の承認がどう通ったのか</td></tr><tr><td>限度額が999万円に変わっていた</td><td>誰が、どの端末から変えたのか</td></tr><tr><td>アプリの新しい版と更新の呼びかけは無関係（銀行の説明）</td><td>本当の原因と、ほかに被害があるのか</td></tr></table></div>
+<p>表の右側が埋まらないうちは、どの説明も仮の話になる。SNSには「銀行のアプリが乗っ取られた」「古いiPhoneが悪い」という言い切りが並んでいるが、どちらも確かめられていない。</p>
+<h2>お金が出ていくまでの4つの扉</h2>
+<p>なぜ起きたのかを考えるには、ふだんの送金がどう守られているかを先に見るのが早い。銀行アプリからの送金は、大きく4つの扉を通る。</p>
+<p>1つ目は端末である。登録したスマートフォンでなければ、多くの操作ができない。2つ目は本人の確認で、暗証番号や顔・指紋を使う。3つ目は限度額で、1回や1日に動かせる金額に上限をかける。4つ目は送金の承認で、その送金だけに使う確認の番号などを求める。</p>
+<div class="tbl"><table><tr><th>扉</th><th>守っているもの</th><th>今回の話に当てはめると</th></tr><tr><td>1. 端末</td><td>登録したスマートフォンかどうか</td><td>本人の端末の上で起きたとされる</td></tr><tr><td>2. 本人の確認</td><td>暗証番号・顔・指紋</td><td>通っていたことになる</td></tr><tr><td>3. 限度額</td><td>動かせる金額の上限</td><td>999万円に変えられていた</td></tr><tr><td>4. 送金の承認</td><td>その送金を本人が認めたか</td><td>4回とも通っていたことになる</td></tr></table></div>
+<p>扉が4つあるのは、1つ破られても次で止めるためだ。暗証番号が漏れても、端末が違えば止まる。端末を盗まれても、本人の確認で止まる。全部そろって初めて、お金は外へ出ていく。</p>
+<p>今回の話が重いのは、ここである。限度額の変更と4回の送金と定期の解約が、短い時間に全部通っている。どれか1枚が弱かったというより、4枚を内側から開けられる場所に、誰かが立っていたことになる。</p>
+<h2>内側に立つ方法は、どれだけあるのか</h2>
+<p>内側に立つ道は、考え方として3つに分けられる。以下は、公開された情報をもとにした筆者の整理で、今回の原因を示すものではない。</p>
+<p>1つ目は、本人に開けさせる道である。偽の画面に暗証番号や確認の番号を入れさせ、同じ瞬間に犯人が本物の銀行へ入力する。リアルタイム型のフィッシングと呼ばれ、二段階認証を越えてくる。2025年の不正送金は、約9割がフィッシングによるものだった。数の上では、これが本命になる。</p>
+<p>2つ目は、端末を外から動かす道だ。画面を共有させたり、遠くから操作させたりする。ただしiPhoneには、アプリがほかのアプリを外から動かす正規の手段がない。黒い画面の裏で銀行アプリが動いていたという話が本当なら、ふつうのアプリの力では説明しにくい。</p>
+<p>3つ目は、OSやアプリの弱点を使う道である。神戸大学の森井昌克氏は、OSかアプリの弱点が使われた可能性も考えられるとしたうえで、原因は分からないと述べている。iOS 16に向けた最後の更新は2026年5月11日の16.7.16で、最新の系列はすでに27.3まで進んだ。古い系列は、直される回数が減っていく。</p>
+<div class="tbl"><table><tr><th>道</th><th>よくある例</th><th>説明しにくい点</th></tr><tr><td>本人に開けさせる</td><td>リアルタイム型のフィッシング</td><td>画面が黒くなり、操作できなかった点</td></tr><tr><td>端末を外から動かす</td><td>画面の共有・遠隔操作</td><td>iPhoneには、ほかのアプリを動かす正規の手段がない</td></tr><tr><td>OSやアプリの弱点を使う</td><td>更新が止まった古いOS</td><td>弱点が使われた証拠は公表されていない</td></tr></table></div>
+<p>この表で分かるのは、どの道にも説明のつかない部分が残ることだ。1つ目の道なら黒い画面の説明が要る。2つ目と3つ目の道なら、送金の承認をどう通したのかの説明が要る。答えは、銀行と警察が持つ記録の中にしかない。</p>
+<h2>数字で見る、不正送金の今</h2>
+<p>2025年のインターネットバンキングの不正送金は、4,747件、103億9,700万円だった。どちらかといえば特殊な事件に見えて、金額は過去で最も多い。</p>
+<p>内訳を見ると、個人が4,558件、法人が189件である。件数は個人が圧倒的に多い。ところが法人の被害額は、前の年の11億2,600万円から47億900万円へ増え、全体の約45%を占めた。1件あたりに直すと、個人は約125万円、法人は約2,490万円になる（筆者の計算）。</p>
+<figure><img width="1500" height="840" src="../../images/articles/smbc-app-unauthorized-transfer-how-it-works/chart-ja.png" alt="chart"><figcaption>図1 不正送金の1件あたりの金額 2025年（万円｜警察庁の数字の報道から筆者が計算。個人は全体から法人を引いて求めた）</figcaption></figure>
+<p>経営をしている側から見ると、この差は見過ごせない。会社の口座は限度額が高く、月末や年末には送金が続く。1件まぎれても気づきにくい時期に、いちばん大きな金額が動いている。</p>
+<h2>誰が負担するのか</h2>
+<p>全国銀行協会は2008年2月19日に、預金者に過失がなければ原則として補償すると申し合わせた。対象になるのは、銀行へ知らせた日から30日前までの被害である。過失があるとされれば、補償は4分の3になることがある。</p>
+<p>制度は変わっていないのに、実際の数字は大きく動いた。個人と法人を合わせて、方針が決まった件数のうち補償された割合は、2022年度が76.3%、2023年度が76.9%、2024年度が78.9%だった。それが2025年度は、3,649件のうち1,184件、32.4%まで下がっている。</p>
+<figure><img width="1500" height="840" src="../../images/articles/smbc-app-unauthorized-transfer-how-it-works/chart2-ja.png" alt="chart"><figcaption>図2 補償された割合の推移（%｜個人と法人、処理の方針が決まった件数のうち。2025年度は2026年4月末までの報告分）</figcaption></figure>
+<p>この32.4%には注意が要る。2026年4月末までの報告をもとにした数字で、後から変わりうる。それでも、4件に3件は戻るという感覚で構えていると、いまの現実とは合わない。</p>
+<p>もう1つ断っておく。上の件数は警察庁の暦年の数字で、補償の割合は金融庁の年度の数字になる。数え方が違うので、2つを割り算してはいけない。</p>
+<h2>感度分析：届け出の早さは、いくらの価値があるか</h2>
+<p>同じ被害でも、補償の扱いで手元に残る損は大きく変わる。2025年度の平均の被害額360万円を使って、3つの場合を並べてみた。</p>
+<div class="tbl"><table><tr><th>場合</th><th>補償される割合</th><th>360万円の被害で残る損</th></tr><tr><td>過失なし・30日以内</td><td>全額</td><td>0円</td></tr><tr><td>過失ありと見られた</td><td>4分の3</td><td>90万円</td></tr><tr><td>30日を過ぎた、または対象外</td><td>なし</td><td>360万円</td></tr></table></div>
+<p>全額が補償されれば損は0円で、4分の3なら90万円、補償されなければ360万円になる。過失があったと見られるかどうかだけで、90万円の差がつく。30日を過ぎて届け出れば、その360万円がまるごと自分の負担になりうる。</p>
+<p>年度どうしでも比べた。平均の被害額に、補償されなかった割合をかけてみる。2024年度は146万円の21.1%で約31万円、2025年度は360万円の67.6%で約243万円になる。およそ8倍である。補償の割合は件数で出した数字なので、金額の見積もりとしては粗い。それでも、方向を見誤るほどの差ではない。</p>
+<figure><img width="1500" height="840" src="../../images/articles/smbc-app-unauthorized-transfer-how-it-works/chart3-ja.png" alt="chart"><figcaption>図3 平均の被害額に「補償されなかった割合」をかけた金額（万円｜筆者の計算。50%の列は仮定）</figcaption></figure>
+<p>仮に2025年度の補償の割合が、後の集計で50%まで戻ったとしても、同じ計算は180万円になる。2024年度の約6倍だ。被害額そのものが増えているので、割合が戻るだけでは元の重さに戻らない。</p>
+<h2>結論</h2>
+<p>三井住友銀行アプリの件は、原因がまだ分かっていない。「更新を押したから」とも「古い端末だから」とも、今は言えない。</p>
+<p>言えるのは仕組みのほうだ。送金には4つの扉があり、限度額の変更と4回の送金が通ったのなら、扉は全部、内側から開いていた。銀行に求めたい説明は、どの扉がどうやって開いたのかである。</p>
+<p>使う側の備えは、限度額を下げておくこと、出どころの分からない画面で「はい」を押さないこと、気づいたらすぐ銀行へ知らせることの3つに絞られる。</p>
+<h2>僕はこう見ている</h2>
+<p>先に立場を書いておく。僕は三井住友フィナンシャルグループの株を持っている。銀行に甘くなりやすい側の人間なので、その分だけ厳しめに読んでほしい。</p>
+<p>僕自身、アプリの更新は基本的に大丈夫だと思って、何でも済ませてきた。押すときには公式なものかどうかを意識しているが、黒くなった画面の前で正しく動ける自信はない。使う人の注意だけに頼る守り方には、限界があると思う。</p>
+<p>限度額は、使う人が自分で動かせる唯一の扉になる。大きな振り込みがある日だけ上げて、終わったら戻す。手間はかかるが、破られた後に残る金額を先に決めておける。会社の口座にも同じ考えが使える。</p>
+<p>銀行には、原因と補償の考え方を先に示してほしい。便利さで選ばれてきたアプリが、安心でも選ばれるかどうか。株主としても利用者としても、僕が次に見るのは株価ではなく、その説明の中身である。</p>
+<h2>参考文献</h2><ol class="src"><li>chaen.ai（12月17日夜からの経過と、iPhoneの仕組み） <a href="https://chaen.ai/journal/2026-12-20-smbc-app-unauthorized-withdrawal-ai-era-634149/" rel="noopener">https://chaen.ai/journal/2026-12-20-smbc-app-unauthorized-withdrawal-ai-era-634149/</a></li><li>ITmedia NEWS（12月21日の銀行の説明） <a href="https://www.itmedia.co.jp/news/article/2612/21/2000004227/" rel="noopener">https://www.itmedia.co.jp/news/article/2612/21/2000004227/</a></li><li>BigGo ファイナンス（iOS 16の最後の更新と最新版） <a href="https://finance.biggo.jp/news/da90e425-e599-4668-9825-dec0705999d2" rel="noopener">https://finance.biggo.jp/news/da90e425-e599-4668-9825-dec0705999d2</a></li><li>Yahoo!ニュース エキスパート 森井昌克氏 <a href="https://news.yahoo.co.jp/expert/articles/98aacc8a4c9d6dad5e17fc50d9423d577ec34038" rel="noopener">https://news.yahoo.co.jp/expert/articles/98aacc8a4c9d6dad5e17fc50d9423d577ec34038</a></li><li>フィッシング対策協議会（2025年の不正送金・警察庁） <a href="https://www.antiphishing.jp/news/entry/npa_2026312.html" rel="noopener">https://www.antiphishing.jp/news/entry/npa_2026312.html</a></li><li>ニュートン・コンサルティング（個人と法人の内訳） <a href="https://www.newton-consulting.co.jp/itilnavi/flash/id=9062" rel="noopener">https://www.newton-consulting.co.jp/itilnavi/flash/id=9062</a></li><li>MediVerse（補償された割合の推移・金融庁） <a href="https://www.for-it.co.jp/mediverse/bank/netbanking-unauthorized-access/" rel="noopener">https://www.for-it.co.jp/mediverse/bank/netbanking-unauthorized-access/</a></li><li>LIMO（平均の被害額と補償の条件） <a href="https://limo.media/articles/-/149577" rel="noopener">https://limo.media/articles/-/149577</a></li><li>IncomeUp（全国銀行協会の2008年の申し合わせ） <a href="https://incomeup.co.jp/media/guides/online-banking-unauthorized-transfer/" rel="noopener">https://incomeup.co.jp/media/guides/online-banking-unauthorized-transfer/</a></li></ol>
+<p class="muted" style="font-size:12px">図はYUKI CAPITALが作成。原因は2026年12月21日の時点で公表されておらず、本稿は手口を特定するものではない。筆者は三井住友フィナンシャルグループの株式を保有している。本記事は筆者自身の記録であり、投資助言ではない。</p>
+<p>日々の数字と判断は X で、経営者としての実感は note で書いている。</p><div class="cta"><a class="btn-dark" href="https://x.com/capitallogs">Xで毎日の数字を見る</a><a class="btn-light" href="https://note.com/capitallogs" style="border:1px solid var(--line)">note</a></div></div>
+<!--related--><section class="related"><h2>関連する記事</h2><ul><li><a href="../megabank-core-systems/">メガバンク3行とりそなの勘定系システムは、本当に古くて危ないのか</a><span class="num">2026-10-25</span></li><li><a href="../cyber-crash-scenarios/">サイバー攻撃は世界同時株安の引き金になりうるか</a><span class="num">2026-10-24</span></li><li><a href="../boj-three-hikes-next-year-nikkei-banks/">日銀が1年に3回以上利上げした翌年、日経平均・金利・銀行株はどう動いたか――1973・1979・1989年の3例は「翌年も上げ続けた年ほど株は崩れた」と言っている</a><span class="num">2026-12-19</span></li></ul></section><!--/related-->
+</article>
+<footer class="site-footer" style="padding-bottom:48px"><span>© 2026 YUKI CAPITAL</span><span><a href="../../">トップへ</a></span></footer>
+</main>
+<script>document.querySelectorAll('[data-setlang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.getAttribute('data-setlang'))}catch(e){}})});</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "abf23c1820ac43539efd93c2112996da"}'></script><!-- End Cloudflare Web Analytics -->
+<script defer src="/assets/ux.js?v=20261211e"></script>
+<script defer src="/assets/s.js"></script>
+</body>
+</html>

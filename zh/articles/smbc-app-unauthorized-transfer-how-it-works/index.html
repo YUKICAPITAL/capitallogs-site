@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三井住友银行App的不明转账是怎么发生的？——从转账的4道门和补偿的数字，看“要更新吗？”之后需要发生什么</title>
+<meta name="description" content="原因尚未公布。银行在12月21日说明，App的新版本和更新系统的呼吁，都与这件事无关。现在就说“因为按了更新才被盗”，还太早。 转账要经过设备、本人确认、限额和转账批准。如果限额被改成约61,785美元、4次转账都通过的说法属实，那么打开的…">
+<meta property="og:title" content="三井住友银行App的不明转账是怎么发生的？——从转账的4道门和补偿的数字，看“要更新吗？”之后需要发生什么">
+<meta property="og:description" content="原因尚未公布。银行在12月21日说明，App的新版本和更新系统的呼吁，都与这件事无关。现在就说“因为按了更新才被盗”，还太早。 转账要经过设备、本人确认、限额和转账批准。如果限额被改成约61,785美元、4次转账都通过的说法属实，那么打开的不是一道门，而是全部。这是这件事最沉重的地方。">
+<meta property="og:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/smbc-app-unauthorized-transfer-how-it-works/photo.jpg">
+<meta property="og:url" content="https://yuki-capital.com/zh/articles/smbc-app-unauthorized-transfer-how-it-works/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@capitallogs">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/smbc-app-unauthorized-transfer-how-it-works/photo.jpg">
+<meta property="og:type" content="article">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../../images/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../../../assets/style.css?v=20261211e">
+<style>
+.art{max-width:760px;margin:0 auto;padding:24px 0 48px}
+.art .meta{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--muted)}
+.art h1{font-size:26px;line-height:1.45;margin:12px 0 16px}
+.art .lead{font-size:15px;line-height:1.9;color:var(--ink2);border-left:3px solid var(--accent);padding-left:14px;margin:0 0 20px}
+.art .lead p{margin:0}
+.art .card{padding:24px}
+.art h2{font-size:19px;margin:32px 0 12px;padding-top:4px}
+.art h2:first-child{margin-top:0}
+.art p{font-size:15.5px;line-height:2;margin:0 0 14px}
+.art figure{margin:20px 0;}
+.art figure img{width:100%;border-radius:12px;background:#fff}
+.art figcaption{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.6}
+.art .hero img{border-radius:18px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.art .tbl{overflow-x:auto;margin:12px 0 16px}
+.art table{border-collapse:collapse;font-size:13px;min-width:640px;width:100%}
+.art th,.art td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.art th{background:var(--accent-soft);font-weight:700}
+.art ol.src{font-size:12.5px;line-height:1.8;padding-left:18px;word-break:break-all}
+.art ol.src a{color:var(--accent)}
+.art .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.langsw{display:flex;gap:8px;font-size:12px}.langsw a{padding:4px 10px;border-radius:999px;background:var(--card)}.langsw a.on{background:var(--dark);color:#fff}
+@media(max-width:600px){.art h1{font-size:21px}.art .card{padding:18px}}
+</style>
+
+<!--seo-->
+<link rel="canonical" href="https://yuki-capital.com/zh/articles/smbc-app-unauthorized-transfer-how-it-works/">
+<link rel="alternate" hreflang="ja" href="https://yuki-capital.com/articles/smbc-app-unauthorized-transfer-how-it-works/">
+<link rel="alternate" hreflang="en" href="https://yuki-capital.com/en/articles/smbc-app-unauthorized-transfer-how-it-works/">
+<link rel="alternate" hreflang="zh-Hans" href="https://yuki-capital.com/zh/articles/smbc-app-unauthorized-transfer-how-it-works/">
+<link rel="alternate" hreflang="x-default" href="https://yuki-capital.com/articles/smbc-app-unauthorized-transfer-how-it-works/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="YUKI CAPITAL">
+<meta property="article:published_time" content="2026-12-21">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "三井住友银行App的不明转账是怎么发生的？——从转账的4道门和补偿的数字，看“要更新吗？”之后需要发生什么", "description": "手机上出现“要更新吗？”，用户按了“是”。画面变黑，在无法操作的时间里，账户里的钱分4次被转走。这件据说发生在日本三井住友银行App用户身上的事，从2026年12月17日夜里开始被广泛阅读。 先说明一点。截至12月21日，原因还没有公布，所以本文不断定手法。本文要做的，是按顺序看清：钱从银行App出去之前有几道门，全部打开又需要什么。 本文的问题有两个。为什么会发生这样的事？发生之后，由谁来承担？", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "inLanguage": "zh-Hans", "image": ["https://raw.githubusercontent.com/YUKICAPITAL/capitallogs-site/main/images/articles/smbc-app-unauthorized-transfer-how-it-works/photo.jpg"], "author": {"@type": "Person", "name": "YUKI CAPITAL", "url": "https://yuki-capital.com/"}, "publisher": {"@type": "Organization", "name": "YUKI CAPITAL", "logo": {"@type": "ImageObject", "url": "https://yuki-capital.com/images/icon.png"}}, "mainEntityOfPage": "https://yuki-capital.com/zh/articles/smbc-app-unauthorized-transfer-how-it-works/", "keywords": ["网络安全", "金融·银行"]}</script>
+<!--/seo-->
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a href="../../../zh/" class="brand"><img class="avatar" src="../../../images/icon.png" alt=""><span>YUKI CAPITAL</span></a>
+<nav class="nav"><a href="../../../zh/articles/" class="primary">文章</a><a href="../../../zh/#capital">今日资本</a><a href="../../../archive/">每日记录</a><a href="../../../zh/#diary">日记</a><a href="../../../zh/about/">简介</a></nav>
+<div class="hdr-actions"><a class="x" href="https://x.com/capitallogs" aria-label="X"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3l-7.3 8.3L21.8 21h-6.6l-4.6-6-5.3 6H2.3l7.8-8.9L2 3h6.7l4.2 5.5L17.5 3zm-1.1 16.2h1.8L7.7 4.7H5.8l10.6 14.5z"/></svg></a><a class="note" href="https://note.com/capitallogs">note</a></div>
+</div></header>
+<main class="wrap"><article class="art">
+<div class="meta"><span class="chip">网络安全</span><span class="chip">金融·银行</span><span class="num">2026年12月21日</span><span class="langsw" style="margin-left:auto"><a href="../../../articles/smbc-app-unauthorized-transfer-how-it-works/" data-setlang="ja">日本語</a><a href="../../../en/articles/smbc-app-unauthorized-transfer-how-it-works/" data-setlang="en">EN</a><a href="../../../zh/articles/smbc-app-unauthorized-transfer-how-it-works/" data-setlang="zh" class="on">中文</a></span></div>
+<h1>三井住友银行App的不明转账是怎么发生的？——从转账的4道门和补偿的数字，看“要更新吗？”之后需要发生什么</h1>
+<figure class="hero"><img width="1600" height="900" src="../../../images/articles/smbc-app-unauthorized-transfer-how-it-works/photo.jpg" alt="" fetchpriority="high"><figcaption>图片：<a href="https://unsplash.com/photos/2JJ3wBHu4_0?utm_source=yuki_capital&amp;utm_medium=referral" rel="noopener">@kevinache</a>／Unsplash</figcaption></figure>
+<div class="lead"><p>手机上出现“要更新吗？”，用户按了“是”。画面变黑，在无法操作的时间里，账户里的钱分4次被转走。这件据说发生在日本三井住友银行App用户身上的事，从2026年12月17日夜里开始被广泛阅读。</p><p>先说明一点。截至12月21日，原因还没有公布，所以本文不断定手法。本文要做的，是按顺序看清：钱从银行App出去之前有几道门，全部打开又需要什么。</p><p>本文的问题有两个。为什么会发生这样的事？发生之后，由谁来承担？</p></div>
+<div class="tldr"><b>结论</b><ol><li>原因尚未公布。银行在12月21日说明，App的新版本和更新系统的呼吁，都与这件事无关。现在就说“因为按了更新才被盗”，还太早。</li><li>转账要经过设备、本人确认、限额和转账批准。如果限额被改成约61,785美元、4次转账都通过的说法属实，那么打开的不是一道门，而是全部。这是这件事最沉重的地方。</li><li>2025年度，得到补偿的比例从78.9%降到32.4%。同一时期，平均受害金额从约9,030美元升到约22,265美元。尽早报告的价值，变得更高了。</li></ol></div>
+<div class="xnote" style="border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 20px;font-size:13.5px">每天的最新判断在 X → <a href="https://x.com/YUKICAPITALchin">@YUKICAPITALchin</a></div>
+
+<div class="card">
+<h2>据说发生了什么</h2>
+<p>报道的经过是这样的。12月17日21点30分左右，画面上出现“要更新吗？”。按下“是”之后，画面变黑，不再接受操作。从21点45分左右开始，发生了4次转账，定期存款也被解约。据说画面恢复，是在跨过日期之后的18日3点左右。</p>
+<p>余额只剩下10美元左右。转账限额被改成了999万日元（约61,785美元）。手机是iPhone，系统据说是iOS 16。银行为App推荐的环境是iOS 15.2以上，所以并没有偏离使用条件。</p>
+<p>银行在12月21日作了说明：19日发布的新版本（12.7.0）和更新系统的呼吁，都与这件事没有关系。至于原因本身，还没有公布。</p>
+<div class="tbl"><table><tr><th>已经知道的</th><th>还不知道的</th></tr><tr><td>据说出现“要更新吗？”之后画面变黑</td><td>是什么让那个提示出现的</td></tr><tr><td>21点45分左右起4次转账和定期解约</td><td>转账批准是怎么通过的</td></tr><tr><td>限额被改成约61,785美元</td><td>是谁、从哪台设备改的</td></tr><tr><td>App新版本和更新呼吁与此无关（银行说明）</td><td>真正的原因，以及是否还有其他受害者</td></tr></table></div>
+<p>在表的右边填满之前，任何说明都只是假设。社交网络上有“银行的App被劫持了”“旧iPhone不好”这样的断言，两者都没有得到确认。</p>
+<h2>钱出去之前的4道门</h2>
+<p>要想清楚为什么会发生，先看平时的转账是怎样被保护的，会比较快。从银行App转账，大致要经过4道门。</p>
+<p>第一道是设备，不是登记过的手机，多数操作做不了。第二道是本人确认，用密码、面部或指纹。第三道是限额，给能转动的金额设上限。第四道是转账批准，要求输入只用于那一次转账的确认码等。</p>
+<div class="tbl"><table><tr><th>门</th><th>检查什么</th><th>放到这件事里</th></tr><tr><td>1. 设备</td><td>是不是登记过的手机</td><td>据说发生在本人的手机上</td></tr><tr><td>2. 本人确认</td><td>密码、面部、指纹</td><td>等于已经通过</td></tr><tr><td>3. 限额</td><td>能转动金额的上限</td><td>被改成约61,785美元</td></tr><tr><td>4. 转账批准</td><td>本人是否同意这次转账</td><td>等于4次都通过</td></tr></table></div>
+<p>之所以有4道门，是为了一道被突破时由下一道挡住。密码泄露了，设备不同就会停下。手机被偷了，本人确认会挡住。全部凑齐，钱才会出去。</p>
+<p>这件事沉重的地方就在这里。更改限额、4次转账、解约定期，在很短的时间里全部通过。与其说是某一道门太弱，不如说有人站在了能从里面打开4道门的位置。</p>
+<h2>站到里面的方法有哪些</h2>
+<p>从思路上看，站到里面的路可以分成3类。以下是我根据公开信息所作的整理，并不表示这次的原因。</p>
+<p>第一类，是让本人来开门。用假画面骗取密码和确认码，犯人在同一时刻输入到真正的银行。这叫实时型钓鱼，能越过两步验证。2025年日本的不明转账，约9成来自钓鱼。从数量上看，这是主要的路。</p>
+<p>第二类，是从外面操纵设备，比如共享画面或远程操作。不过，iPhone没有让一个App从外面操纵另一个App的正规手段。如果黑屏背后银行App还在运行的说法属实，普通App的能力很难解释。</p>
+<p>第三类，是利用系统或App的弱点。神户大学的森井昌克先生说，系统或App的弱点被利用的可能性也可以考虑，但原因不明。面向iOS 16的最后一次更新，是2026年5月11日的16.7.16，而最新的系列已经到了27.3。旧的系列，被修补的次数会越来越少。</p>
+<div class="tbl"><table><tr><th>路</th><th>常见的例子</th><th>难以解释的地方</th></tr><tr><td>让本人来开门</td><td>实时型钓鱼</td><td>画面变黑、无法操作</td></tr><tr><td>从外面操纵设备</td><td>共享画面、远程操作</td><td>iPhone没有操纵其他App的正规手段</td></tr><tr><td>利用系统或App的弱点</td><td>不再更新的旧系统</td><td>没有公布弱点被利用的证据</td></tr></table></div>
+<p>这张表说明，无论哪条路，都留有解释不了的部分。如果是第一条，需要解释黑屏。如果是第二、第三条，需要解释转账批准是怎么通过的。答案只在银行和警察手里的记录之中。</p>
+<h2>用数字看不明转账的现状</h2>
+<p>2025年，日本网上银行的不明转账是4,747起，103亿9,700万日元（约6,430万美元）。看起来像是少见的案件，金额却是历史最高。</p>
+<p>其中个人4,558起，法人189起。从件数看，个人压倒性地多。可是法人的受害金额，从前一年的11亿2,600万日元（约696万美元）增加到47亿900万日元（约2,912万美元），约占全体的45%。折算成每起，个人约7,700美元，法人约15.4万美元（笔者计算）。</p>
+<figure><img width="1500" height="840" src="../../../images/articles/smbc-app-unauthorized-transfer-how-it-works/chart-zh.png" alt="chart"><figcaption>图1 2025年每起不明转账的金额（千美元｜笔者根据警察厅数字的报道计算，个人为全体减去法人）</figcaption></figure>
+<p>从经营者的角度看，这个差距不能忽视。公司账户的限额高，月底和年底转账接连不断。在最不容易发现多出一笔的时期，流动的正是最大的金额。</p>
+<h2>由谁来承担</h2>
+<p>日本全国银行协会在2008年2月19日约定，存款人没有过失时，原则上予以补偿。对象是从通知银行那天往前30天之内的损失。如果被认为有过失，补偿有时会变成四分之三。</p>
+<p>制度没有变，实际的数字却变化很大。个人和法人合计，在已经决定处理方针的件数里，得到补偿的比例在2022年度是76.3%，2023年度是76.9%，2024年度是78.9%。到了2025年度，3,649起中只有1,184起，降到32.4%。</p>
+<figure><img width="1500" height="840" src="../../../images/articles/smbc-app-unauthorized-transfer-how-it-works/chart2-zh.png" alt="chart"><figcaption>图2 得到补偿的比例（%｜个人和法人，已决定处理方针的件数之中。2025年度为截至2026年4月底的报告）</figcaption></figure>
+<p>看这个32.4%需要小心。它依据的是截至2026年4月底的报告，以后可能会变。即便如此，如果还以为4起里有3起能拿回来，就和现在的现实不符了。</p>
+<p>再说明一点。上面的件数是警察厅按自然年的数字，补偿比例是金融厅按年度的数字。统计方法不同，不能把两者相除。</p>
+<h2>敏感度分析：早报告值多少钱</h2>
+<p>同样的损失，补偿的处理不同，留在自己身上的金额就差很多。我用2025年度的平均受害金额360万日元（约22,265美元），排出了3种情况。</p>
+<div class="tbl"><table><tr><th>情况</th><th>补偿的比例</th><th>约22,265美元受害后剩下的损失</th></tr><tr><td>没有过失、30天以内</td><td>全额</td><td>0美元</td></tr><tr><td>被认为有过失</td><td>四分之三</td><td>约5,566美元</td></tr><tr><td>超过30天，或不在对象内</td><td>无</td><td>约22,265美元</td></tr></table></div>
+<p>全额补偿时损失为0，四分之三时约5,566美元，没有补偿时约22,265美元。是否被认为有过失，就相差约5,566美元。超过30天才报告，这约22,265美元可能全部由自己承担。</p>
+<p>我也比较了不同年度，用平均受害金额乘以没有得到补偿的比例。2024年度约1,900美元，2025年度约15,050美元，约为8倍。补偿比例是按件数算的，所以作为金额的估计比较粗略。即便如此，方向是清楚的。</p>
+<figure><img width="1500" height="840" src="../../../images/articles/smbc-app-unauthorized-transfer-how-it-works/chart3-zh.png" alt="chart"><figcaption>图3 平均受害金额乘以“没有得到补偿的比例”（千美元｜笔者计算，50%一栏为假设）</figcaption></figure>
+<p>假设2025年度的补偿比例在之后的统计中回到50%，同样的计算是约11,132美元，约为2024年度的6倍。因为受害金额本身在增加，光是比例恢复，也回不到原来的重量。</p>
+<h2>结论</h2>
+<p>三井住友银行App这件事，原因还不清楚。现在既不能说是“按了更新”，也不能说是“旧手机”。</p>
+<p>能说的是机制。转账有4道门，如果限额被改、4次转账都通过，那么门是从里面全部打开的。我希望银行说明的，是哪一道门、怎样被打开的。</p>
+<p>使用者的准备可以归为3件：把限额调低，不在来历不明的画面上按“是”，发现之后马上通知银行。</p>
+<h2>我是这样看的</h2>
+<p>先写明立场。我持有三井住友金融集团的股票，属于容易对银行宽松的一方，请把这一点也考虑进去再读。</p>
+<p>我自己一直觉得App的更新基本没问题，什么都会更新。按的时候会留意是不是官方的，但在黑掉的画面前，我没有自信能做对。单靠使用者的注意来防守，我认为是有限度的。</p>
+<p>限额，是使用者自己能动的那一道门。我会在有大额转账的日子调高，结束之后再调回来。虽然费事，却能事先决定被突破之后会剩下多少。公司的账户也可以用同样的思路。</p>
+<p>希望银行先拿出原因和补偿的想法。因为便利而被选择的App，能不能也因为安心而被选择？作为股东，也作为用户，我接下来先看的是那份说明的内容，然后才是股价。</p>
+<h2>参考文献</h2><ol class="src"><li>chaen.ai（12月17日夜からの経過と、iPhoneの仕組み） <a href="https://chaen.ai/journal/2026-12-20-smbc-app-unauthorized-withdrawal-ai-era-634149/" rel="noopener">https://chaen.ai/journal/2026-12-20-smbc-app-unauthorized-withdrawal-ai-era-634149/</a></li><li>ITmedia NEWS（12月21日の銀行の説明） <a href="https://www.itmedia.co.jp/news/article/2612/21/2000004227/" rel="noopener">https://www.itmedia.co.jp/news/article/2612/21/2000004227/</a></li><li>BigGo ファイナンス（iOS 16の最後の更新と最新版） <a href="https://finance.biggo.jp/news/da90e425-e599-4668-9825-dec0705999d2" rel="noopener">https://finance.biggo.jp/news/da90e425-e599-4668-9825-dec0705999d2</a></li><li>Yahoo!ニュース エキスパート 森井昌克氏 <a href="https://news.yahoo.co.jp/expert/articles/98aacc8a4c9d6dad5e17fc50d9423d577ec34038" rel="noopener">https://news.yahoo.co.jp/expert/articles/98aacc8a4c9d6dad5e17fc50d9423d577ec34038</a></li><li>フィッシング対策協議会（2025年の不正送金・警察庁） <a href="https://www.antiphishing.jp/news/entry/npa_2026312.html" rel="noopener">https://www.antiphishing.jp/news/entry/npa_2026312.html</a></li><li>ニュートン・コンサルティング（個人と法人の内訳） <a href="https://www.newton-consulting.co.jp/itilnavi/flash/id=9062" rel="noopener">https://www.newton-consulting.co.jp/itilnavi/flash/id=9062</a></li><li>MediVerse（補償された割合の推移・金融庁） <a href="https://www.for-it.co.jp/mediverse/bank/netbanking-unauthorized-access/" rel="noopener">https://www.for-it.co.jp/mediverse/bank/netbanking-unauthorized-access/</a></li><li>LIMO（平均の被害額と補償の条件） <a href="https://limo.media/articles/-/149577" rel="noopener">https://limo.media/articles/-/149577</a></li><li>IncomeUp（全国銀行協会の2008年の申し合わせ） <a href="https://incomeup.co.jp/media/guides/online-banking-unauthorized-transfer/" rel="noopener">https://incomeup.co.jp/media/guides/online-banking-unauthorized-transfer/</a></li></ol>
+<p class="muted" style="font-size:12px">图由YUKI CAPITAL制作。截至2026年12月21日原因尚未公布，本文不指认手法。笔者持有三井住友金融集团的股票。汇率：1 USD = 161.69 JPY（截至2026年12月21日）。本文是笔者自己的记录，并非投资建议。</p>
+<p>每天的数字和判断写在 X，作为经营者的感受写在 note。</p><div class="cta"><a class="btn-dark" href="https://x.com/YUKICAPITALchin">在X上看每天的数字</a><a class="btn-light" href="https://note.com/capitallogs" style="border:1px solid var(--line)">note</a></div></div>
+<!--related--><section class="related"><h2>相关文章</h2><ul><li><a href="../megabank-core-systems/">日本三大银行与里索那的核心系统，真的又旧又危险吗</a><span class="num">2026-10-25</span></li><li><a href="../cyber-crash-scenarios/">网络攻击会成为全球股市同时下跌的导火索吗</a><span class="num">2026-10-24</span></li><li><a href="../boj-three-hikes-next-year-nikkei-banks/">日本央行一年加息3次以上的第二年，日经平均、利率和银行股怎么走？——1973、1979、1989年的3个例子说明：只有第二年继续加息时，股市才崩</a><span class="num">2026-12-19</span></li></ul></section><!--/related-->
+</article>
+<footer class="site-footer" style="padding-bottom:48px"><span>© 2026 YUKI CAPITAL</span><span><a href="../../../zh/">返回首页</a></span></footer>
+</main>
+<script>document.querySelectorAll('[data-setlang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.getAttribute('data-setlang'))}catch(e){}})});</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "abf23c1820ac43539efd93c2112996da"}'></script><!-- End Cloudflare Web Analytics -->
+<script defer src="/assets/ux.js?v=20261211e"></script>
+<script defer src="/assets/s.js"></script>
+</body>
+</html>
