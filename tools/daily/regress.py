@@ -9,6 +9,7 @@ import selfcheck as s
 
 # (失敗#, 関数名, 実物＝止まるべき文, 正しい文＝止まってはいけない文)
 CASES=[
+ ('#571','f_bare_domain','キャピタル・ワンは12月21日、Cars.comを全額現金で買うと発表した。','キャピタル・ワンは車の売買サイトを買うと発表した。\nhttps://yuki-capital.com/articles/capital-one/'),
  ('#562','f_news_fmt','ニュースの候補は16個用意しています。14本を選んでください。\n1【日経平均】12/16 財経\n一文目。二文目。三文目。\nA 甲／B 乙／C 丙／D 丁\nhttps://example.com/a','ニュースの候補は14個用意しています。\n1【日経平均】12/16 財経\n一文目。二文目。三文目。\nA 甲／B 乙／C 丙／D 丁\nhttps://example.com/a'),
  ('#560','f_kana_choice','原油安：効いてくるところは？ ア 光熱費 イ 仕入れ','原油安：効いてくるところは？ A 光熱費／B 仕入れ'),
  ('#556','f_news_fmt','■ニュース候補\nP1 ANA、会員サービスを停止（12/13）','ニュースの候補は1個用意しています。\n1【ANA、会員サービスを停止】12/13 Impress Watch\n一文目。二文目。三文目。\nA 甲／B 乙／C 丙／D 丁\nhttps://example.com/a'),

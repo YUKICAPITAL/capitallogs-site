@@ -42,6 +42,10 @@ if l=='zh' and re.search(r'约[为合]?约|超过约|约为约',t): sys.exit('ST
 # 12/13 #553：f 文字列でない段に置いた換算の式がそのまま残る
 if re.search(r'\{(usd|usdb|cnyp|cnyb|jpy)\(',t): sys.exit('STOP: 換算の式 {usd…(…)} が本文に残っている。en_src／cn_src の段を f 文字列にするか値を入れて再固定（#553）')
 if l in('en','zh') and re.search(r'yuki-capital\.com/articles/',t): sys.exit('STOP: 英中のサイト告知が日本語版の記事を指している。/'+('en' if l=='en' else 'zh')+'/articles/ に直して gate.py post から（#534）')
+# 12/22：本文に裸のドメイン（Cars.com など）があると X がリンクと見なし、カードが相手のサイトになる（S1・3言語で発生）
+_b=re.sub(r'https?://[!-~]+','',t)
+_m=re.findall(r'[A-Za-z0-9-]+\.(?:com|net|org|co|jp|ai|io|me|tv|app|dev|info|biz)(?![A-Za-z0-9])',_b)
+if _m: sys.exit('STOP: 裸のドメイン '+'、'.join(_m)+' が本文にある。カードが相手のサイトになるので、カタカナか「カーズ・ドット・コム」のように書き換える（12/22 S1）')
 # 対策281：中国語の固定訳（24 #480）
 for bad,good in (('指针','指南'),):
     if l=='zh' and bad in t: sys.exit('STOP: 中国語「'+bad+'」は「'+good+'」（対策281・#480）')

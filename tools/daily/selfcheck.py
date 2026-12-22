@@ -23,6 +23,19 @@ def past_titles():
         d=json.load(open(S+'data/site.json')); return [a.get('title','') for a in d.get('articles',[]) if a.get('date')!=TODAY]+[n.get('title','') for n in d.get('note',[]) if n.get('date')!=TODAY]
     except Exception: return []
 
+def bare_domains(t):
+    b=re.sub(r'https?://[!-~]+','',t)
+    return re.findall(r'[A-Za-z0-9-]+\.(?:com|net|org|co|jp|ai|io|me|tv|app|dev|info|biz)(?![A-Za-z0-9])',b)
+def f_bare_domain(t=None):
+    # 12/22 #571：本文の裸のドメイン（Cars.com など）を X がリンクと見なし、告知のカードが相手のサイトになる
+    if t is not None: return [(0,x) for x in bare_domains(t)]
+    out=[]
+    for f in ('ja.json','en.json','cn.json'):
+        if not os.path.exists(W+f): continue
+        P=json.load(open(W+f,encoding='utf-8')); it=[(str(p['n']),p['text']) for p in P] if isinstance(P,list) else list(P.items())
+        out+=[f'{f} #{n} {"・".join(bare_domains(x))}' for n,x in it if bare_domains(x)]
+    return out
+
 # ── ルール：(番号, 対象, 何を見るか, 見つける関数 → [(行, 中身)], 直す関数 or None)
 # 見つける関数は本文 t を受け取り、ミスの一覧を返す。直す関数は t を受け取り、直した t を返す。
 def f_fence(t): return [(i,l) for i,l in enumerate(t.split('\n'),1) if l.strip().startswith('```')]
@@ -196,6 +209,7 @@ RULES=[
  ('#543','posts','内訳の合計が前日比と合わない日に、区分ごとの増減を概算と断らずに書く',f_breakdown,None),
  ('#545','q','返信案に「心強い」「1円単位」など（淡々と答えて丁寧に｜継続事項347）',f_reply_style,None),
  ('#534','posts','英中のサイト告知が日本語版の記事を指す（/en/・/zh/ に直す）',f_site_lang,x_site_lang),
+ ('#571','posts','本文に裸のドメイン（Cars.com など）。告知のカードが相手のサイトになる。カタカナに直す',f_bare_domain,None),
  ('#519','posts','中国語の日付の0埋め（12月07日）',f_cn_date,x_cn_date),
  ('#343・#474','posts','中国語の「约」の重なり',f_yueyue,x_yueyue),
  ('#480','posts','中国語の誤訳「指针」（指南）',f_zhizhen,x_zhizhen),
@@ -223,6 +237,10 @@ RULES=[
 ]
 # 道具では止められず、手順と本人の設定で止めるもの（番号と理由。coverage はここにある番号も「対策あり」と数える）
 NO_TOOL={
+ '#569':'IFTTT の一時的な接続切れ（環境）：Chrome で未投稿を確かめて1回だけ再送し、その場で本人へ報告（対策216・★36）',
+ '#570':'note の見出し画像の保存漏れ：Chrome の操作で道具では止められない。予約のたびに API の eyecatch が空でないことを確かめてから ro.py を済にする（対策250）',
+ '#572':'サイト記事の一次資料の不足：ro.py site_src が出典の本数を数える。1本ごとの本数は 31 SITE 3章を見て手で確かめる',
+ '#573':'下書きの出典の無い数字：note_check.py は数字の出典までは見ない。site_src.md・src.md・fixed.json に無い数字を python で洗い出してから下書き保存する',
  '#563':'承認①の後の停止（エージェントの許可確認・投稿の受け渡し）：agent_check.py が指示を渡す前に止める（35aa5f4）。自動の安全確認そのものは道具では止められないので、X の投稿は本体だけ（00 ★35）',
  '#553':'換算の式 {usd…(…)} の残り：arg.py が本文に残っていれば止める（134ab41）',
  '#554':'X の新しい入力欄での execCommand の崩れ：Chrome の操作で道具では止められない。00 起動パック 13章「本文は paste で入れる」・N2 は予約一覧で本文を確かめる',
@@ -325,7 +343,7 @@ def run(kind,path=None,fix=False):
         if find is f_weekday:
             for h in find(None): print('NG',num,name,'←',h); bad+=1
             continue
-        if kind=='posts' and find in (f_rate_csv,f_site_charts,f_site_daily,f_daily_counts):
+        if kind=='posts' and find in (f_rate_csv,f_site_charts,f_site_daily,f_daily_counts,f_bare_domain):
             hits=find(None)
             for h in hits: print('NG',num,name,'←',h); bad+=1
             continue
