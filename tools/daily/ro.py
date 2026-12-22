@@ -59,6 +59,8 @@ elif c=='done':
     if k=='reply' and not re.search(r'(YUKICAPITAL\w*|capitallogs)/status/\d+|返信なし',ev): sys.exit('STOP: reply は送った返信の status URL（自分のアカウント）か「返信なし」。案を便2で聞き、OK を受けたら投稿の前に送る（#523）')
     if k=='reply' and re.search(r'承認待ち|未送信',ev): sys.exit('STOP: 承認待ち・未送信の返信があるうちは済にしない（#523）')
     if k=='verify' and not re.search(r'カード',ev): sys.exit('STOP: verify は告知のカード（英中は /en/・/zh/ の記事の題）を Chrome で見た結果も書く（#534）')
+    # 12/22 継続事項359：告知のカード・リンクが違う先なら、消して出し直すまで済にしない（fixcard.md の手順）
+    if k=='verify' and re.search(r'カード[^／。]*(違|別の|相手の|トップ)|リンク切れ|404',ev) and '出し直し済' not in ev: sys.exit('STOP: 告知のカードかリンクが違う先。tools/fixcard.md の手順で消して出し直し、「出し直し済 言語 番号 新しい status URL」を書く（継続事項359）')
     if k=='wake' and not re.search(r'trig_\w+.*\d{4}-\d{2}-\d{2}|\d{4}-\d{2}-\d{2}.*trig_\w+',ev): sys.exit('STOP: wake は send_later の trigger_id（trig_…）と翌朝の日付を書く（claude/61）')
     if k=='pre' and not re.search(r'マガジン|magazine',ev): sys.exit('STOP: pre は マガジン・Cloudflare・X の確認結果を書く')
     # 12/7 対策299〜301
