@@ -1552,6 +1552,54 @@
   ],
   "articles": [
     {
+      "slug": "capital-one-cars-com-bank-buys-entrance",
+      "date": "2026-12-22",
+      "image": "images/articles/capital-one-cars-com-bank-buys-entrance/photo.jpg",
+      "category": "金融・銀行",
+      "category_en": "Finance & banks",
+      "category_zh": "金融·银行",
+      "tags": [
+        "finance",
+        "company",
+        "business"
+      ],
+      "title": "キャピタル・ワンは、なぜ9.93億ドルで Cars.com を買うのか――JPモルガンのFrank、ゴールドマンのGreenSkyと並べて、銀行が「客の入口」を買う値段を確かめる",
+      "lead": "米国の銀行キャピタル・ワンは2026年12月21日、車の売買サイト Cars.com を約9.93億ドルで買うと発表した。1株17ドル、全額現金である。月に2,400万人を超える人が車を探しに来る場所が、銀行の持ち物になる。 銀行が欲しいのは、広告の売上だけではないはずだ。車を買う人の多くはお金を借りる。その人たちが最初に開くページを、銀行が自分で持とうとしている。 本稿の問いは1つである。銀行が客の入口を買うとき、その値段は何で取り戻せるのか。過去に入口を買った銀行の結末と、今回の値段を同じ表に並べて確かめる。",
+      "title_en": "Why is Capital One paying $993 million for Cars.com? A bank buys the door its customers come through, compared with JPMorgan's Frank and Goldman's GreenSky",
+      "lead_en": "On December 21, 2026, the US bank Capital One announced that it would buy the car shopping site Cars.com for about $993 million. The price is $17 a share, all in cash. A place where more than 24 million people a month come to look for a car will belong to a bank. The bank probably wants more than advertising revenue. Many people who buy a car borrow money to do it. A bank is trying to own the first page those people open. This article asks one question. When a bank buys the door its customers come through, what earns the price back? I put what happened to earlier buyers in the same table as this deal.",
+      "title_zh": "第一资本为什么用9.93亿美元收购 Cars.com？与摩根大通的Frank、高盛的GreenSky放在一起，看银行买下“客户入口”的价格",
+      "lead_zh": "2026年12月21日，美国的银行第一资本宣布，用约9.93亿美元收购汽车买卖网站 Cars.com。每股17美元，全部用现金支付。每月有超过2,400万人来找车的地方，将归一家银行所有。 银行想要的，应该不仅仅是广告收入。买车的人很多都要借钱。这些人最先打开的那个页面，银行想自己来拥有。 本文只有一个问题：银行买下客户的入口时，这笔钱靠什么收回来？我把过去买下入口的银行的结局，和这一次的价格放在同一张表里来确认。",
+      "photo_credit": {
+        "user": "winstonchen",
+        "id": "VdXnpwrp1qc",
+        "url": "https://unsplash.com/photos/VdXnpwrp1qc"
+      }
+    },
+    {
+      "slug": "nvidia-china-revenue-export-controls",
+      "date": "2026-12-22",
+      "image": "images/articles/nvidia-china-revenue-export-controls/photo.jpg",
+      "category": "テクノロジー",
+      "category_en": "Technology",
+      "category_zh": "科技",
+      "tags": [
+        "tech",
+        "ai",
+        "economy"
+      ],
+      "title": "エヌビディアの中国の売上比率は何%か――輸出規制のたびに21.9%から5.2%へ落ち、2026年8〜10月期に9.5%まで戻った数字を、会社の提出書類から並べる",
+      "lead": "エヌビディアの2026年8〜10月期の売上のうち、中国（香港を含む）に本社を置く客の分は110.5億ドルだった。全体の9.5%にあたる。1年前の同じ時期は5.2%まで落ちていた。 米国の輸出規制は、2022年から何度も強まってきた。そのたびに「中国の売上が消える」と報じられる。では、会社が国に出した書類の数字は、実際にどう動いてきたのか。 本稿の問いは、規制のたびに中国の比率がどう変わったのか、である。四半期の報告書から比率を拾い、途中で変わった数え方も分けて並べる。",
+      "title_en": "What share of Nvidia's revenue comes from China? From 21.9% down to 5.2% under export controls and back to 9.5% in August to October 2026, taken from the company's filings",
+      "lead_en": "Of Nvidia's revenue in August to October 2026, customers headquartered in China, including Hong Kong, accounted for $11.05 billion. That is 9.5% of the total. A year earlier the share had fallen to 5.2%. US export controls have been tightened several times since 2022. Each time, reports said sales in China would disappear. How have the figures in the company's own filings moved? This article asks how China's share changed each time the rules were tightened. I took the shares from the quarterly reports, and kept apart two ways of counting that changed along the way.",
+      "title_zh": "英伟达在中国的营收占比是多少？在出口管制下从21.9%降到5.2%，2026年8至10月又回到9.5%，用公司提交的文件来排列",
+      "lead_zh": "在英伟达2026年8至10月的营收里，总部设在中国（含香港）的客户占110.5亿美元，相当于整体的9.5%。一年前的同一时期，这个比例曾降到5.2%。 从2022年起，美国的出口管制多次收紧。每一次都有报道说“中国的营收会消失”。那么，公司提交给政府的文件里，数字实际上是怎么变动的？ 本文的问题是：每次管制之后，中国的占比是怎样变化的。我从季度报告里挑出占比，并把中途改变的两种计算方法分开排列。",
+      "photo_credit": {
+        "user": "brechtcorbeel",
+        "id": "N4QlfVGS93o",
+        "url": "https://unsplash.com/photos/N4QlfVGS93o"
+      }
+    },
+    {
       "slug": "smbc-app-unauthorized-transfer-how-it-works",
       "date": "2026-12-21",
       "image": "images/articles/smbc-app-unauthorized-transfer-how-it-works/photo.jpg",
