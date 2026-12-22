@@ -1,7 +1,7 @@
 // Run on https://x.com/i/account_analytics (logged in with the 3 accounts). Returns JSON for JA/EN/ZH.
 window.__hdrs=window.__hdrs||{};
 if(!window.__hk){window.__hk=1;const sh=XMLHttpRequest.prototype.setRequestHeader;XMLHttpRequest.prototype.setRequestHeader=function(k,v){if(!/cookie/i.test(k))window.__hdrs[k]=v;return sh.apply(this,arguments)};}
-for(const t of ['2W','7D']){ if(window.__hdrs.authorization) break; const b=[...document.querySelectorAll('main *')].find(e=>e.children.length==0&&e.textContent.trim()===t); b&&b.click(); await new Promise(r=>setTimeout(r,2500)); }
+for(const t of ['4週間','7日','2W','7D']){ if(window.__hdrs.authorization) break; const b=[...document.querySelectorAll('main *')].find(e=>e.children.length==0&&e.textContent.trim()===t); b&&b.click(); await new Promise(r=>setTimeout(r,2500)); }
 const day=86400000, to=Math.floor(Date.now()/day)*day+day, from=to-29*day;
 const v={current_from:from,current_from_iso:new Date(from).toISOString(),current_to:to,current_to_iso:new Date(to).toISOString(),prev_from:from-29*day,prev_from_iso:new Date(from-29*day).toISOString(),prev_to:from,prev_to_iso:new Date(from).toISOString(),backfill_from:to-2*day,backfill_to:to,show_realtime_active_followers:true,show_verified_followers:true};
 const base={...window.__hdrs}; ['x-client-transaction-id','Content-Type','x-web-auth-multi-user-id'].forEach(k=>delete base[k]);
