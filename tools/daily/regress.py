@@ -40,6 +40,8 @@ a=open(os.path.join(D,'arg.py'),encoding='utf-8').read()
 if not re.search(r"l in\('en','zh'\).*yuki-capital",a): ng.append('#534 arg.py の英中サイト告知の止めが消えている')
 # ro.py verify がカードの証拠を求めるか（#534）
 if 'カード' not in open(os.path.join(D,'ro.py'),encoding='utf-8').read(): ng.append('#534 ro.py verify のカード確認が消えている')
+# サイトの訪問者数は記録係で取る（#580）
+if '記録係.*訪問者' not in open(os.path.join(D,'ro.py'),encoding='utf-8').read(): ng.append('#580 ro.py ana_cf の記録係の止めが消えている')
 # 採番（#532）：nextnum.py が動くか
 r=subprocess.run(['python3',os.path.join(D,'nextnum.py')],capture_output=True,text=True)
 if r.returncode or '次は #' not in r.stdout: ng.append('#532 nextnum.py が番号を出さない')

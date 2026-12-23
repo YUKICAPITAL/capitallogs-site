@@ -3,7 +3,7 @@ Usage: python3 tools/update_media.py /path/to/media_in.json
 media_in.json = {
   "x": {"ja": {"followers":N,"daily":{"YYYY-MM-DD":n},"backfill":{"YYYY-MM-DD":n}}, "en": {...}, "zh": {...}},   # output of tools/x_collect.js
   "note": {"d28":N, "daily":{"YYYY-MM-DD":n}},           # note dashboard (過去28日間) table; optional
-  "site": {"visits_24h":N,"pv_24h":N,"pv_7d":N,"pv_30d":N} # Cloudflare Web Analytics; optional
+  "site": {"visits_24h":N,"pv_24h":N,"pv_7d":N,"pv_30d":N} # 記録係 https://api.yuki-capital.com/s（h24.visitors・h24.pv・d7.visitors=visits_7d・d7.pv・d28.pv=pv_30d）
 }
 Missing parts keep the previous values."""
 import json,sys,datetime

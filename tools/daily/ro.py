@@ -5,7 +5,7 @@ TODAY=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9))
 F='/home/claude/work/ro.json'
 # 12/10 対策313：並びは承認①の後の順番。note → X → Threads → 解析 → サイト → サイト告知。サイトがそろうまで X を待たせない
 ITEMS=[
-('pre', '朝の前提の確認（note のマガジン3つが実在・Cloudflare にログイン済み・X の安全確認なし｜便1の直後に Chrome で。欠けは便1の直後に本人へ1行｜対策289）'),
+('pre', '朝の前提の確認（note のマガジン3つが実在・X の安全確認なし｜Cloudflare のログインは要らない（訪問者数は記録係で取る｜#580）｜便1の直後に Chrome で。欠けは便1の直後に本人へ1行｜対策289）'),
 ('trend', 'X のトレンド・ニュースタブを便1の直後に Chrome で取った（work/trend_x.txt｜対策299）'),
 ('rate', 'レートを 01 WORKFLOW【1-Y】の出典で取った（work/rate.txt に値・出典・時刻。CSV の評価レートは不可｜対策301）'),
 ('prevcnt', '前日の X 本数を from: で数えた（3言語）'),
@@ -28,7 +28,7 @@ ITEMS=[
 ('ana_xen', '解析 X 英語'),
 ('ana_xzh', '解析 X 中国語'),
 ('ana_note', '解析 note（PV・スキ）'),
-('ana_cf', '解析 Cloudflare（サイト）'),
+('ana_cf', '解析 サイト：記録係 https://api.yuki-capital.com/s を Chrome で開き 24時間・7日・28日の訪問者と PV を取る（ログイン不要。Cloudflare の画面は使わない｜#580）'),
 ('site', 'サイト 記事2本×3言語＋日々の値 同じ commit・本番確認'),
 ('note_prev', '前日の note 2本目をサイトの note 欄へ'),
 ('n2', 'note告知 N2 予約 20:05'),
@@ -62,7 +62,9 @@ elif c=='done':
     # 12/22 継続事項359：告知のカード・リンクが違う先なら、消して出し直すまで済にしない（fixcard.md の手順）
     if k=='verify' and re.search(r'カード[^／。]*(違|別の|相手の|トップ)|リンク切れ|404',ev) and '出し直し済' not in ev: sys.exit('STOP: 告知のカードかリンクが違う先。tools/fixcard.md の手順で消して出し直し、「出し直し済 言語 番号 新しい status URL」を書く（継続事項359）')
     if k=='wake' and not re.search(r'trig_\w+.*\d{4}-\d{2}-\d{2}|\d{4}-\d{2}-\d{2}.*trig_\w+',ev): sys.exit('STOP: wake は send_later の trigger_id（trig_…）と翌朝の日付を書く（claude/61）')
-    if k=='pre' and not re.search(r'マガジン|magazine',ev): sys.exit('STOP: pre は マガジン・Cloudflare・X の確認結果を書く')
+    if k=='pre' and not re.search(r'マガジン|magazine',ev): sys.exit('STOP: pre は マガジン・X の確認結果を書く')
+    # 12/23 #580：訪問者数は記録係で必ず取れる。Cloudflare の未ログインを理由に「取れず」にしない
+    if k=='ana_cf' and not re.search(r'記録係.*訪問者\s*\d+',ev): sys.exit('STOP: ana_cf は「記録係 24h 訪問者N・PV N／7日…」を書く（https://api.yuki-capital.com/s・ログイン不要｜#580）')
     # 12/7 対策299〜301
     W='/home/claude/work/'
     # 12/10 対策314：資料は承認①の前に。1本5件以上の URL が無ければ済にしない

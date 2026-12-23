@@ -693,18 +693,18 @@
           "name": "サイト",
           "name_en": "Site",
           "name_zh": "网站",
-          "d7": 138,
-          "d28": 158
+          "d7": 106,
+          "d28": 291
         }
       ],
-      "total_d7": 31591,
-      "total_d28": 207932
+      "total_d7": 31559,
+      "total_d28": 208065
     },
     "site": {
-      "visits_24h": 13,
-      "pv_24h": 17,
-      "visits_7d": null,
-      "at": "2026-12-15 17:32"
+      "visits_24h": 12,
+      "pv_24h": 14,
+      "visits_7d": 91,
+      "at": "2026-12-23 15:37"
     },
     "daily": {
       "dates": [
@@ -864,16 +864,16 @@
       "x_en": 215,
       "x_zh": null,
       "note": 59,
-      "site_visits_24h": 13,
-      "site_pv_24h": 17,
+      "site_visits_24h": 12,
+      "site_pv_24h": 14,
       "at": "2026-12-23 15:06"
     },
     "intraday": [
       {
         "at": "2026-12-23 14:33",
         "x": 0,
-        "site_pv_24h": 17,
-        "site_visits_24h": 13
+        "site_pv_24h": 14,
+        "site_visits_24h": 12
       }
     ]
   },
