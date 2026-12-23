@@ -1,0 +1,86 @@
+A=dict(
+title='How often have tender offers for J-REITs succeeded? From 9% for Starwood and 0.3% for Hankyu Hanshin to 143% for Sankei, five results to read Oasis\'s 274 billion yen bid',
+lead=['On December 22, 2026, the Hong Kong investment fund Oasis Management launched tender offers for three Japanese real estate investment trusts (J-REITs) at the same time. The targets are Tokyu REIT, Comforia Residential REIT and Fukuoka REIT, and the total could reach about 274 billion yen.',
+ 'A REIT is a structure that hands out rent, so it is hard to picture one being bought like a company. Yet this is not the first time such offers have been made. Since 2021 alone, there are five whose results I could confirm for this article.',
+ 'This article asks how many units were tendered in those five cases, and what separated success from failure. I use the number of tenders to check whether price alone decided it.'],
+tldr=['Of the five cases with confirmed results, two succeeded and three failed. Tenders as a share of the buyer\'s minimum ranged from 0.3% at Hankyu Hanshin REIT to 143% at Sankei Real Estate.',
+ 'The three failures fell short of the minimum. In two of them the price was about 72% and about 82% of net asset value (NAV) per unit. In the third, the price was above NAV, but a higher rival offer appeared and tenders reached only 9%.',
+ 'The three Oasis offers have no minimum. Oasis buys whatever comes in, so failing for lack of units, as the past three did, is unlikely. The figure to watch moves from whether the offer succeeds to how many units are tendered.'],
+secs=[
+ ('The question and the background',[
+  'A REIT collects money from investors, buys buildings and housing, and pays out the rent as distributions. Those traded on the Japanese market are called J-REITs. Ownership is counted in units, which work much like shares in a company.',
+  'A tender offer announces a price and a period in advance and buys from many holders outside the market. The buyer may set a minimum, meaning it buys nothing unless that many units are tendered. It may also set a maximum so that it does not buy too many.',
+  'REITs become targets because of how they are priced. What is inside a REIT is buildings, so if you take the value of the buildings, subtract the debt and divide by the number of units, you can work out what one unit contains. This is NAV, net asset value per unit. If the market price is 0.8 times NAV, contents worth 100 are being sold for 80.',
+  'In December 2026 the J-REIT market as a whole is in that position. The average is reported at 0.74 to about 0.8 times, depending on how it is counted. If a buyer can purchase a large amount below the value of the contents, it has a reason to wait for the price to move toward that value.']),
+ ('Data and method',[
+  'The sample is five tender offers for J-REIT units made between 2021 and December 2026 whose results I could confirm in documents. The three Oasis offers are still open, so they are not part of the comparison of results.',
+  'TABLE1',
+  'I use two measures. One is the tender ratio: units tendered divided by the minimum the buyer set. Above 100%, the minimum was reached. The other is the ratio of the offer price to NAV.',
+  'There are three limits. Five cases are too few to treat as statistics. NAV was calculated at different times and in different ways, so the ratios cannot be compared strictly. And offers made in the same period whose results I could not confirm are left out of the table, so this does not mean that there have been only five tender offers for J-REITs.']),
+ ('Result 1: two of the five reached the minimum',[
+  'Here is how many units came in against the minimum, for the four cases with figures.',
+  'FIG1',
+  'In the offer for Hankyu Hanshin REIT, only 152 units were tendered against a minimum of 60,208. That is 0.3%. For NTT UD REIT it was 65,678 against 115,279, or 57%, which was still short. Starwood\'s offer for Invesco Office J-REIT drew 348,378 against 3,877,247, or 9%.',
+  'The one that got there was Sankei Real Estate in 2026. City Index Fifth offered 125,000 yen, and 169,544 units were tendered against a minimum of 118,732. That is 143%. The purchase came to 21.19 billion yen, and the buyer\'s holding afterward was 36.30%.',
+  'The other success was the 2021 offer by the Invesco group. It was made at 22,750 yen to counter Starwood. The holding reached 65.07%, and the REIT was delisted in November of that year.']),
+ ('Result 2: a price above the contents can still fail to draw units',[
+  'Next, the ratio of price to NAV.',
+  'FIG2',
+  'TABLE2',
+  'The two cases of 2025 are easy to read. Hankyu Hanshin was about 72% and NTT UD about 82%, both below the value of the contents. To a holder who knows the NAV, that looks like a request to sell cheaply. The tender ratio was also lower where the price ratio was lower.',
+  'Starwood does not fit this explanation. Its price was raised twice, from 20,000 yen to 21,750 yen and then 22,500 yen. The last price was about 127% of the NAV of 17,684 yen as of the period ending October 2020. It was more than 20% above the contents, and still only 9% of the minimum came in.',
+  'The reason was that another price stood next to it. The sponsor side, Invesco, offered 22,750 yen. The gap was 250 yen, only about 1.1%. But when holders choose one of two, it is natural to go to the side that pays a little more and has been managing the assets all along.',
+  'Between the first 20,000 yen and the 22,750 yen that went through, there is a gap of 13.8%. Holders gained by not accepting the first offer at once. The first price is not always the last price, and holders today probably remember that.']),
+ ('How the three Oasis offers differ from the past',[
+  'These are the terms this time.',
+  'TABLE3',
+  'Multiplying the maximum units by the price gives about 89.0 billion yen for Tokyu REIT, about 110.4 billion yen for Comforia and about 74.3 billion yen for Fukuoka REIT. The total is about 273.7 billion yen, close to the reported figure. It is about 13 times the 21.19 billion yen spent on Sankei.',
+  'The largest difference is that there is no minimum. The three past failures all ended because the units fell short of one. This time, if even one unit is tendered, the buyer takes it. An ending in which everything is cancelled for lack of units is unlikely.',
+  'The maximum is reported as 49% in all three cases. The design stops just short of a majority. If more than the maximum is tendered, each holder\'s units are cut back in proportion and some are returned.',
+  'I could calculate the ratio of price to NAV only for Fukuoka REIT. The offer of 187,600 yen is about 96% of the NAV of 195,977 yen per unit. That is much closer to the contents than the 72% and 82% of 2025, though it does not reach 100%.']),
+ ('Sensitivity: how many years of distributions is the premium, and what if everyone tenders?',[
+  'I ran two calculations from the holder\'s side. The first divides the premium by the distribution yield to express it in years. Selling brings the premium at once, but the holder gives up the distributions that follow. Knowing how many years the premium covers shows what it is worth to sell in a hurry.',
+  'FIG3',
+  'The average J-REIT yield is put at 5.5%. At that yield, a premium of 9.2% is about 1.7 years, 12.0% is about 2.2 years and 12.8% is about 2.3 years. With a yield of 4.5% the range is 2.0 to 2.8 years, and with 6.5% it is 1.4 to 2.0 years. These are rough guides that use the market average, not the yield of each REIT.',
+  'The second is what a holder receives when too many units are tendered. Suppose everyone tenders and only 49% is bought. The remaining 51% comes back and is valued at the market price after the offer. I used a premium of 12%.',
+  'TABLE4',
+  'If the returned units are worth the same as before the offer, the overall gain is 5.9%. If they are 5% lower it is 3.3%, and if they are 10% lower it shrinks to 0.8%. The 12% in the headline is received only when every tendered unit is bought.',
+  'On the other hand, if few holders tender, all their units are bought. When everyone sells, your own gain falls, and when no one sells, it rises. This guessing among holders makes the number of tenders even harder to predict.']),
+ ('Discussion: price, and the option standing next to it',[
+  'Two things can be said from the five cases. Units are hard to gather at a price far below the contents. And even at a price above the contents, they do not come if a better offer appears next door. Holders compare the price not only with the contents, but also with what they may get by waiting.',
+  'There may also be factors other than price. A REIT has a company called a sponsor, which often supplies buildings, runs the management and holds units itself. If that company and its partners do not tender, the number of units that can be gathered is limited from the start. The 0.3% at Hankyu Hanshin seems hard to explain by price alone. The documents used here do not show who held back.',
+  'I should write down the opposite view as well. One could argue that Sankei succeeded because of units the buyer already held or because the minimum was set low, and that it should not be treated as a case where many holders tendered. The minimum of 118,732 units did not ask for a majority. With a different minimum, the same number of tenders could turn from success to failure.',
+  'Seen that way, the word success itself carries a different weight. For the Oasis offers, which have no minimum, it is better to look at the percentage held afterward. Above one third, the holder comes close to being able to block special resolutions at a unitholder meeting on its own. Near a majority, its voice on management policy grows louder still.',
+  'The dates for checking are set: February 8, 2027 for Tokyu REIT, February 12 for Comforia and February 17 for Fukuoka REIT. Whether a rival price appears before then, and whether the REITs come out against the offers, will also move the count.']),
+ ('Conclusion',[
+  'Tender offers for J-REITs have been made before. In the five cases with confirmed results, two succeeded and three failed. The tender ratio was spread from 0.3% to 143%, so the average means little.',
+  'The failures fall into two groups: a price below the contents, and a higher rival price. By removing the minimum, Oasis has closed off the path in which everything is cancelled for lack of units. The price for Fukuoka REIT is about 96% of the contents, closer than the two cases of 2025.',
+  'What remains uncertain is the number of tenders and whether a rival buyer appears. With only five cases, the outcome this time cannot be put as a probability.']),
+ ('How I see it',[
+  'I do not own any J-REITs, and I have no plan to buy because of these offers. I expect property prices in Japan to fall further from here.',
+  'My company owns one building. It is about 30 years old, and we are waiting for an estimate for repairs to the outer walls. So when I hear the words value of the contents, damage to the building comes to mind before the figures. I wonder how much of the repair money still to be paid is counted in NAV.',
+  'There are people who buy because it is cheap, and people who know the contents and do not sell. The units tendered in February will be a count of the two. I stand on neither side, and will quietly record the number.'])],
+tables={'TABLE1':(['Year','Buyer / target','Price','Minimum','Tendered','Result'],[
+  ['2021','Starwood / Invesco Office J-REIT','22,500 yen (first 20,000 yen)','3,877,247 units','348,378 units','Failed'],
+  ['2021','Invesco side / Invesco Office J-REIT','22,750 yen','Not confirmed here','65.07% held afterward','Succeeded, delisted in November'],
+  ['2025','3D Investment Partners / NTT UD REIT','131,890 yen','115,279 units','65,678 units','Failed'],
+  ['2025','3D Investment Partners / Hankyu Hanshin REIT','143,770 yen','60,208 units','152 units','Failed'],
+  ['2026','City Index Fifth / Sankei Real Estate','125,000 yen','118,732 units','169,544 units','Succeeded, 36.30% held afterward']]),
+ 'TABLE2':(['Case','Tenders / minimum','Price / NAV','What happened'],[
+  ['3D / Hankyu Hanshin','0.3%','about 72%','Price far below the contents'],
+  ['Starwood / Invesco','9.0%','about 127%','Rival offer 250 yen higher'],
+  ['3D / NTT UD','57.0%','about 82%','Premium of about 10%'],
+  ['City Index Fifth / Sankei','142.8%','Not confirmed here','Passed the minimum'],
+  ['Invesco side / Invesco','Not confirmed','about 129%','Succeeded as the rival price']]),
+ 'TABLE3':(['Target','Price','Premium','Maximum units','Deadline'],[
+  ['Tokyu REIT','203,000 yen','about 12.0%','438,473','February 8, 2027'],
+  ['Comforia Residential REIT','99,600 yen','about 12.8%','1,108,157','February 12, 2027'],
+  ['Fukuoka REIT','187,600 yen','about 9.2%','396,199','February 17, 2027']]),
+ 'TABLE4':(['Price of returned units','49% bought','70% bought','All bought'],[
+  ['Same as before the offer','+5.9%','+8.4%','+12.0%'],
+  ['5% below','+3.3%','+6.9%','+12.0%'],
+  ['10% below','+0.8%','+5.4%','+12.0%']])},
+figcap={'FIG1':'Figure 1. Units tendered as a share of the buyer\'s minimum (%, 100% means the minimum was reached; from company announcements and reports)',
+ 'FIG2':'Figure 2. Offer price as a share of net asset value (NAV) per unit (%, NAV dates and methods differ by case)',
+ 'FIG3':'Figure 3. How many years of distributions the premium equals (years, author\'s calculation at the market average yield of 5.5%)'},
+credit='Charts by YUKI CAPITAL. Tender ratios, price to NAV, years of distributions and take-home gains are the author\'s calculations. The author holds no units of the REITs in this article. This is the author\'s own record, not investment advice.')
