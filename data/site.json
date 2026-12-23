@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T10:11",
+  "updated": "2026-12-23T14:33",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -16,38 +16,38 @@
     "note": "https://note.com/capitallogs"
   },
   "capital": {
-    "date": "2026-12-22",
-    "label": "12.22（火）",
-    "total": 386527787,
-    "diff": 7069689,
-    "diff_pct": 1.86,
-    "unreal": 51381324,
-    "unreal_pct": 15.47,
+    "date": "2026-12-23",
+    "label": "12.23（水）",
+    "total": 381216182,
+    "diff": -5311605,
+    "diff_pct": -1.37,
+    "unreal": 46069719,
+    "unreal_pct": 13.87,
     "cash": 3017738,
-    "cash_pct": 0.78,
+    "cash_pct": 0.79,
     "trade": "売買なし",
     "alloc": [
       {
         "name": "国内株",
-        "pct": 43.75,
+        "pct": 43.81,
         "name_en": "JP stocks",
         "name_zh": "日本股票"
       },
       {
         "name": "投信",
-        "pct": 27.12,
+        "pct": 27.48,
         "name_en": "Funds",
         "name_zh": "基金"
       },
       {
         "name": "外国株",
-        "pct": 28.35,
+        "pct": 27.91,
         "name_en": "Foreign stocks",
         "name_zh": "海外股票"
       },
       {
         "name": "現金",
-        "pct": 0.78,
+        "pct": 0.79,
         "name_en": "Cash",
         "name_zh": "现金"
       }
@@ -228,6 +228,10 @@
       {
         "date": "2026-12-22",
         "total": 386527787
+      },
+      {
+        "date": "2026-12-23",
+        "total": 381216182
       }
     ],
     "label_en": "Dec 22 (Tue)",
@@ -245,7 +249,7 @@
     {
       "title": "SpaceX を +500株",
       "rule": "終値が 100ドルを割ったら",
-      "now": "154 ドル（12/18）",
+      "now": "150.35ドル（12/22）",
       "status": "未達",
       "title_en": "Add 500 SpaceX",
       "rule_en": "if the close falls below $100",
@@ -253,13 +257,13 @@
       "title_zh": "SpaceX 加仓500股",
       "rule_zh": "收盘价跌破100美元时",
       "status_zh": "未达",
-      "now_en": "$154 (Dec 18)",
-      "now_zh": "154美元（12/18）"
+      "now_en": "$150.35 (Dec 22)",
+      "now_zh": "150.35美元（12/22）"
     },
     {
       "title": "IonQ を +500株",
       "rule": "20ドルを割ったら",
-      "now": "36.72ドル（12/18）・3,000株",
+      "now": "32.70ドル（12/22）・3,000株",
       "status": "未達",
       "title_en": "Add 500 IonQ",
       "rule_en": "if it falls below $20",
@@ -267,13 +271,13 @@
       "title_zh": "IonQ 加仓500股",
       "rule_zh": "跌破20美元时",
       "status_zh": "未达",
-      "now_en": "$36.72 (Dec 18); 3,000 shares",
-      "now_zh": "36.72美元（12/18）；共3,000股"
+      "now_en": "$32.70 (Dec 22); 3,000 shares",
+      "now_zh": "32.70美元（12/22）；共3,000股"
     },
     {
       "title": "三井住友FG を買い増し",
       "rule": "3,000円をしっかり割ったら",
-      "now": "2,981.5円（12/22）",
+      "now": "2,940.5円（12/23）",
       "status": "3,000円を下回る。売買なし",
       "title_en": "Add SMFG (8316)",
       "rule_en": "if it clearly breaks below ¥3,000",
@@ -281,35 +285,35 @@
       "title_zh": "加仓三井住友FG",
       "rule_zh": "明确跌破3,000日元时",
       "status_zh": "低于3,000日元；未交易",
-      "now_en": "¥2,981.5 (Dec 22)",
-      "now_zh": "2,981.5日元（12/22）"
+      "now_en": "¥2,940.5 (Dec 23)",
+      "now_zh": "2,940.5日元（12/23）"
     },
     {
       "title": "SpaceX の積み立て",
       "rule": "外壁補修の見積もりが出るまで",
-      "now": "154 ドル（12/18）",
-      "status": "外壁補修の見積もり待ち（12月中）",
+      "now": "150.35ドル（12/22）",
+      "status": "外壁補修の見積もり待ち（2027年2月）",
       "title_en": "Monthly SpaceX purchases",
       "rule_en": "until the exterior-wall repair estimate is in",
-      "status_en": "Waiting for the wall-repair estimate (due in December)",
+      "status_en": "Waiting for the wall-repair estimate (due February 2027)",
       "title_zh": "SpaceX 定投",
       "rule_zh": "等外墙维修报价出来",
-      "status_zh": "等待外墙维修报价（12月内）",
-      "now_en": "$154 (Dec 18)",
-      "now_zh": "154美元（12/18）"
+      "status_zh": "等待外墙维修报价（2027年2月）",
+      "now_en": "$150.35 (Dec 22)",
+      "now_zh": "150.35美元（12/22）"
     },
     {
       "title": "Anthropic を +500株（法人の口座）",
       "rule": "公開価格83ドルを割ったら",
-      "now": "144.09ドル（12/21 取引中の安値）",
+      "now": "137.85ドル（12/22）",
       "status": "未達（個人の口座で1,500株は約定済み）",
       "title_en": "Add 500 Anthropic (company account)",
       "rule_en": "if it falls below the $83 offer price",
-      "now_en": "$144.09 (Dec 21 intraday low)",
+      "now_en": "$137.85 (Dec 22)",
       "status_en": "Not yet (1,500 shares filled in my personal account)",
       "title_zh": "Anthropic 加仓500股（公司账户）",
       "rule_zh": "跌破83美元发行价时",
-      "now_zh": "144.09美元（12/21盘中低点）",
+      "now_zh": "137.85美元（12/22）",
       "status_zh": "未达（个人账户的1,500股已成交）"
     }
   ],
@@ -412,7 +416,7 @@
     }
   ],
   "posts": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "count": 27,
     "items": [
       {
@@ -420,56 +424,62 @@
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.22",
+        "time": "12.23",
         "kind": "判断枠",
         "kind_en": "Decision",
         "kind_zh": "判断",
-        "title": "今年よかったのは、家とジムの両方",
-        "title_en": "What was good this year: both the home and the gym",
-        "title_zh": "今年买得好的，是家和健身房这两样"
+        "title": "経費、売上、士気。3つがぶつかったとき、僕が先に取るもの",
+        "title_en": "Expenses, sales, morale. What I take first when the 3 collide",
+        "title_zh": "经费、销售额、士气。3项冲突时，我先选什么"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.22",
+        "time": "12.23",
         "kind": "日記",
         "kind_en": "Diary",
         "kind_zh": "日记",
-        "title": "段ボールに乗る双子と、引っ越しの日",
-        "title_en": "Twins riding on boxes, and our moving day",
-        "title_zh": "坐在纸箱上的双胞胎，与搬家的一天"
+        "title": "1,000m泳いで、頭に鍼を打った日。夜は妻とすれ違った",
+        "title_en": "The day I swam 1,000 m and had needles in my head. At night, my wife and I were out of step",
+        "title_zh": "游了1,000米、头上扎了针的一天。晚上和妻子有了摩擦"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.22",
+        "time": "12.23",
         "kind": "長文",
         "kind_en": "Essay",
         "kind_zh": "长文",
-        "title": "CVCと不動産会社が聞いてくれた、古いビルの話",
-        "title_en": "A CVC and a real estate company listened to our story of old buildings",
-        "title_zh": "企业创投和不动产公司，听了我们老建筑的故事"
+        "title": "見栄で会社が傾く前に。僕が見栄のために使わない4つの出費",
+        "title_en": "Before vanity tilts a company. 4 expenses I do not make for the sake of appearances",
+        "title_zh": "在公司因虚荣倾斜之前。我不为面子花的4种钱"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.22",
+        "time": "12.23",
         "kind": "ニュース",
         "kind_en": "News",
         "kind_zh": "新闻",
-        "title": "三井住友信託の377万件、株主として知りたい2つ",
-        "title_en": "3.77 million records at Sumitomo Mitsui Trust, and 2 things I want as a shareholder",
-        "title_zh": "三井住友信托377万条信息，作为股东想知道的2件事"
+        "title": "IonQが9.7%安。3,000株持っていて、もう忘れてます",
+        "title_en": "IonQ falls 9.7%. I hold 3,000 shares, and I have already forgotten about them",
+        "title_zh": "IonQ下跌9.7%。我持有3,000股，已经忘了"
       }
     ]
   },
   "note": [
+    {
+      "date": "2026-12-22",
+      "title": "バフェット指数で見る東証は188%、バブルの135%を超えた。割高のサインを、僕が売り買いに使わない理由",
+      "url": "https://note.com/capitallogs/n/n6322ae8eb6ba",
+      "image": "https://assets.st-note.com/production/uploads/images/353633214/rectangle_large_type_2_83a59f23e2704d3d5f3b2900d20c2687.png"
+    },
     {
       "date": "2026-12-22",
       "title": "三井住友信託で最大377万件の漏えい。ベネッセの前例を見ても、26,000株を売らずに会社へ求める2つのこと",
@@ -598,15 +608,15 @@
     }
   ],
   "diary": {
-    "date": "2026-12-21（月）",
-    "place": "品川",
-    "title": "段ボールに乗る双子と、引っ越しの日",
-    "text": "朝から引っ越し。新居は段ボールの山で、双子はその箱に乗って遊んでいた。夜は寿司とケンタッキーとステーキ弁当で、妻と妻の母と3人でお祝いをした。",
+    "date": "2026-12-22（火）",
+    "place": "三田・五反田",
+    "title": "1,000m泳いで、頭に鍼を打った日。夜は妻とすれ違った",
+    "text": "朝は12月の締めの経理。三田のジムで1,000m泳ぎ、先輩の経営者を案内して一緒に食事とプール。夕方は頭に鍼を打ってもらい、首がすごく楽になった。",
     "image": "",
     "url": "https://x.com/capitallogs"
   },
   "media": {
-    "updated": "2026-12-22 10:11",
+    "updated": "2026-12-23 14:33",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -614,7 +624,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 204,
+        "count": 202,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -622,7 +632,7 @@
         "name": "X English",
         "handle": "@YUKICAPITALen",
         "url": "https://x.com/YUKICAPITALen",
-        "count": 138,
+        "count": 140,
         "name_en": "X English",
         "name_zh": "X 英文"
       },
@@ -630,7 +640,7 @@
         "name": "X 中文",
         "handle": "@YUKICAPITALchin",
         "url": "https://x.com/YUKICAPITALchin",
-        "count": 95,
+        "count": 94,
         "name_en": "X Chinese",
         "name_zh": "X 中文"
       },
@@ -649,29 +659,29 @@
           "name": "X 日本語",
           "name_en": "X Japanese",
           "name_zh": "X 日文",
-          "d7": 18371,
-          "d28": 151572
+          "d7": 16682,
+          "d28": 146310
         },
         {
           "name": "X English",
           "name_en": "X English",
           "name_zh": "X 英文",
-          "d7": 4930,
-          "d28": 31304
+          "d7": 4511,
+          "d28": 30200
         },
         {
           "name": "X 中文",
           "name_en": "X Chinese",
           "name_zh": "X 中文",
-          "d7": 3652,
-          "d28": 21005
+          "d7": 3280,
+          "d28": 19805
         },
         {
           "name": "note",
           "name_en": "note",
           "name_zh": "note",
-          "d7": 1865,
-          "d28": 7264
+          "d7": 1758,
+          "d28": 7326
         },
         {
           "name": "サイト",
@@ -681,8 +691,8 @@
           "d28": 158
         }
       ],
-      "total_d7": 28956,
-      "total_d28": 211303
+      "total_d7": 26369,
+      "total_d28": 203799
     },
     "site": {
       "visits_24h": 13,
@@ -692,7 +702,6 @@
     },
     "daily": {
       "dates": [
-        "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
@@ -719,10 +728,10 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "x_ja": [
-        5262,
         5921,
         4211,
         3853,
@@ -749,10 +758,10 @@
         3206,
         983,
         3456,
-        43
+        43,
+        null
       ],
       "x_en": [
-        1104,
         1476,
         1089,
         1395,
@@ -779,10 +788,10 @@
         880,
         287,
         808,
-        27
+        27,
+        null
       ],
       "x_zh": [
-        1200,
         863,
         816,
         826,
@@ -809,10 +818,10 @@
         661,
         184,
         876,
-        2
+        2,
+        null
       ],
       "note": [
-        159,
         159,
         185,
         85,
@@ -839,29 +848,41 @@
         234,
         274,
         330,
-        40
+        202,
+        59
       ]
     },
     "today": {
-      "date": "2026-12-22",
-      "x_ja": 43,
-      "x_en": 27,
-      "x_zh": 2,
-      "note": 40,
+      "date": "2026-12-23",
+      "x_ja": null,
+      "x_en": null,
+      "x_zh": null,
+      "note": 59,
       "site_visits_24h": 13,
       "site_pv_24h": 17,
-      "at": "2026-12-22 10:11"
+      "at": "2026-12-23 14:33"
     },
     "intraday": [
       {
-        "at": "2026-12-22 10:11",
-        "x": 72,
+        "at": "2026-12-23 14:33",
+        "x": 0,
         "site_pv_24h": 17,
         "site_visits_24h": 13
       }
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-23",
+      "label": "12.23（水）",
+      "label_en": "Dec 23 Wed",
+      "label_zh": "12.23 周三",
+      "total": 381216182,
+      "diff_pct": -1.37,
+      "memo": "27本×3言語 ｜ 売買なし ｜ note 2本 ｜ 記事 2本",
+      "memo_en": "27 posts x 3 languages ｜ No trades ｜ 2 notes ｜ 2 articles",
+      "memo_zh": "27条×3种语言 ｜ 无交易 ｜ note 2篇 ｜ 文章 2篇"
+    },
     {
       "date": "2026-12-22",
       "label": "12.22（火）",
