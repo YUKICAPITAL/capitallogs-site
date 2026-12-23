@@ -28,7 +28,7 @@ ITEMS=[
 ('ana_xen', '解析 X 英語'),
 ('ana_xzh', '解析 X 中国語'),
 ('ana_note', '解析 note（PV・スキ）'),
-('ana_cf', '解析 サイト：記録係 https://api.yuki-capital.com/s を Chrome で開き 24時間・7日・28日の訪問者と PV を取る（ログイン不要。Cloudflare の画面は使わない｜#580）'),
+('ana_cf', '解析 サイト：記録係 https://api.yuki-capital.com/s を WebFetch で読む（Chrome でも可・取れないときは両方試す）。24時間・7日・28日の訪問者と PV を取る（ログイン不要。Cloudflare の画面は使わない｜#580）'),
 ('site', 'サイト 記事2本×3言語＋日々の値 同じ commit・本番確認'),
 ('note_prev', '前日の note 2本目をサイトの note 欄へ'),
 ('n2', 'note告知 N2 予約 20:05'),
