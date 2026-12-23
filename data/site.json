@@ -475,6 +475,12 @@
   },
   "note": [
     {
+      "date": "2026-12-23",
+      "title": "オアシスが2,740億円で東急リアル・エステートなど3つのJ-REITを狙う理由。ビルを持つ僕が見る、安さの正体と3つの線",
+      "url": "https://note.com/capitallogs/n/nfa7a4a8ef75c",
+      "image": "https://assets.st-note.com/production/uploads/images/354273395/rectangle_large_type_2_2b63a1720fbb4d968fd8229fceee317b.png"
+    },
+    {
       "date": "2026-12-22",
       "title": "バフェット指数で見る東証は188%、バブルの135%を超えた。割高のサインを、僕が売り買いに使わない理由",
       "url": "https://note.com/capitallogs/n/n6322ae8eb6ba",
@@ -616,7 +622,7 @@
     "url": "https://x.com/capitallogs"
   },
   "media": {
-    "updated": "2026-12-23 14:33",
+    "updated": "2026-12-23 15:06",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -624,7 +630,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 202,
+        "count": 203,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -648,7 +654,7 @@
         "name": "note",
         "handle": "capitallogs",
         "url": "https://note.com/capitallogs",
-        "count": 2,
+        "count": 7,
         "name_en": "note",
         "name_zh": "note"
       }
@@ -659,14 +665,14 @@
           "name": "X 日本語",
           "name_en": "X Japanese",
           "name_zh": "X 日文",
-          "d7": 16682,
-          "d28": 146310
+          "d7": 20815,
+          "d28": 150443
         },
         {
           "name": "X English",
           "name_en": "X English",
           "name_zh": "X 英文",
-          "d7": 4511,
+          "d7": 5600,
           "d28": 30200
         },
         {
@@ -691,8 +697,8 @@
           "d28": 158
         }
       ],
-      "total_d7": 26369,
-      "total_d28": 203799
+      "total_d7": 31591,
+      "total_d28": 207932
     },
     "site": {
       "visits_24h": 13,
@@ -758,8 +764,8 @@
         3206,
         983,
         3456,
-        43,
-        null
+        3468,
+        708
       ],
       "x_en": [
         1476,
@@ -788,8 +794,8 @@
         880,
         287,
         808,
-        27,
-        null
+        null,
+        215
       ],
       "x_zh": [
         863,
@@ -818,7 +824,7 @@
         661,
         184,
         876,
-        2,
+        null,
         null
       ],
       "note": [
@@ -854,13 +860,13 @@
     },
     "today": {
       "date": "2026-12-23",
-      "x_ja": null,
-      "x_en": null,
+      "x_ja": 708,
+      "x_en": 215,
       "x_zh": null,
       "note": 59,
       "site_visits_24h": 13,
       "site_pv_24h": 17,
-      "at": "2026-12-23 14:33"
+      "at": "2026-12-23 15:06"
     },
     "intraday": [
       {
