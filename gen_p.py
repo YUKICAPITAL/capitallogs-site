@@ -5,7 +5,7 @@ a="dlabel={'ja':'2026年12月8日','en':'December 8, 2026','zh':'2026年12月8�
 assert a in src
 src=src.replace(a,"dlabel={'ja':'2026年12月24日','en':'December 24, 2026','zh':'2026年12月24日'}[lang]")
 exec(src)
-import shutil
+import shutil; plt.rcParams['axes.ymargin']=0.09
 HERO={'p1':('housing-starts-construction-cost','Dbn68nqrA14','tisfortroy'),'p2':('japan-trade-deficit-oct-2026','yx20mpDyr2I','timelabpro')}
 P_,N_,G_='#3b6ea5','#c0504d','#a9c1dc'
 def t(lang,ja,en,zh): return {'ja':ja,'en':en,'zh':zh}[lang]
