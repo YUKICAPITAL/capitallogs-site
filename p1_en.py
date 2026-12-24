@@ -1,0 +1,81 @@
+A=dict(
+title='What is the difference between PCE and CPI? Reading November 2026, when core PCE at 3.4% passed core CPI at 2.9%, through rent, hospital costs and the Fed\'s 2% goal',
+lead=['On December 23, 2026, the US Bureau of Economic Analysis (BEA) reported that the personal consumption expenditures (PCE) price index rose 3.8% in November from a year earlier. Core PCE, which leaves out food and energy, rose 3.4%.',
+ 'Measured by the consumer price index (CPI) of the Bureau of Labor Statistics (BLS), the same November shows 3.7% overall and 2.9% for the core. It is the same country and the same month, yet the core figures are 0.5 points apart.',
+ 'This article asks two questions. What separates the two indexes? And why is PCE higher now, when CPI usually runs higher? I line up the published numbers and follow them as far as arithmetic can confirm.'],
+tldr=['The gap between PCE and CPI splits into four parts: formula, weights, scope and other effects. In the example of the third quarter of 2006, weights were the largest, and the center of that was the rent homeowners are assumed to pay themselves.',
+ 'Shelter makes up about 45% of core CPI. It rose 3.7% in November, faster than the core at 2.9%. Give shelter less weight and the core works out to about 2.5%. So the weight of rent cannot explain the reversal we see now.',
+ 'The Fed\'s 2% goal is set in terms of PCE. The distance to the goal is 0.9 points by core CPI and 1.4 points by core PCE. How far rate hikes still have to go looks different depending on which number is in the headline.'],
+secs=[
+ ('The question and the background',[
+  'A price index shows how much the cost of the same shopping basket has changed over a year. The United States has two that are widely used, CPI and PCE.',
+  'CPI follows the money households pay out of their own pockets: rent, gasoline, groceries, what they pay at a clinic. It comes out around the 10th of each month, so markets react to it first.',
+  'PCE follows, more broadly, the money spent on behalf of households. According to BLS research, it also includes medical costs that employers cover for their workers. Even if the patient did not pay, the spending counts because it was for that person.',
+  'In January 2012 the Federal Reserve set its longer-run inflation goal at 2%. The yardstick is PCE, and the Fed reaffirmed the same goal in January 2026. The Atlanta Fed explains that the Fed moved its main focus from CPI to PCE in February 2000.']),
+ ('Data and method',[
+  'PCE figures come from the BEA release of December 23, and CPI figures from the BLS release of December 10. Both are changes from a year earlier for November 2026. For how the gap arises, I use the BEA\'s explanation and a 2007 paper.',
+  'TABLE1',
+  'The item-by-item figures are my calculations from the weights and yearly changes in the CPI tables. I did not obtain item weights for PCE, so where I use assumed figures I say so.',
+  'One more caution. In the BLS table, the yearly change for car insurance is blank. Government funding lapsed in 2025 and the figure from a year ago could not be collected. Yearly comparisons still carry holes like this.']),
+ ('Result 1: 0.1 points apart overall, 0.5 points in the core',[
+  'Here are the two indexes, overall and core.',
+  'FIG1',
+  'Overall, the gap is only 0.1 points. Take out food and energy and it opens to 0.5. Energy rose 13.9% in November. Its weight in CPI is 7.602%, so multiplying the two shows that energy pushed the overall figure up by about 1.1 points.',
+  'That rise in energy lifted both headline figures in the same way and hid the difference. Remove it and the difference in contents appears. Read only the 3.8% and 3.7% in the headlines, and the two look almost like the same index.',
+  'The monthly move is also worth a look. Core PCE rose 0.2% from October to November. If that continued for 12 months, it would come to about 2.4% a year, lower than the 3.4% yearly change. The Dallas Fed\'s trimmed mean, which drops extreme items, was also 2.4% in November. The current pace may be calmer than the yearly figure suggests.']),
+ ('Result 2: four sources of the gap, and the example of 2006',[
+  'The BEA explains the gap between the indexes in four parts. In the third quarter of 2006, PCE was 3.0% and CPI was 3.7%. The opposite of today, CPI was 0.7 points higher. This is the breakdown.',
+  'TABLE2',
+  'The four add up to 0.79 points, slightly off from the simple subtraction. Rounding is a likely reason.',
+  'The largest is weights. Of its 0.84 points, 0.56 came from the rent that homeowners would pay for their own homes. Owners do not pay rent, but the cost is estimated as if they rented the house to themselves, and counted as the cost of living there. CPI gives this part far more weight than PCE does.',
+  'Scope works the other way. Spending that only PCE covers, such as hospital and nursing home costs, narrowed the gap by 0.5 points. Rent pushes CPI up and medical care pushes PCE up. The two indexes always sit on this tug of war.',
+  'A 2007 BEA paper also reports that CPI rose 0.4 points a year faster from early 2002 to mid-2007. The main reason was again the weight of rent. The sense that CPI usually runs higher matches the record of that period.']),
+ ('Can rent explain the reversal now?',[
+  'In CPI, shelter accounts for 35.232%. The core is 78.919% of the whole, so within the core it is about 45%. Nearly half of core CPI is decided by the cost of a place to live.',
+  'If rent growth slowed, core CPI would fall a lot. PCE, with less rent, would not fall as much. As a path to a reversal, this is the easiest to understand.',
+  'The November figures say something else. Shelter rose 3.7%, faster than the core at 2.9%. Rent is still on the side pushing core CPI up.',
+  'FIG2',
+  'What holds it down is other items. Used cars fell 4.9%, and goods other than food and energy rose only 0.7%. By my calculation, the core without shelter rose about 2.3%.',
+  'There are also items that rose a lot but count for little in CPI. Hospital costs rose 5.7%, with a weight of 2.177%. Software rose 25.4%, with a weight of only 0.030%. If PCE counts such spending more heavily, PCE will come out higher.']),
+ ('Sensitivity: change the weight of rent and see where the core goes',[
+  'I checked this with arithmetic. I held shelter at 3.7% and the rest of the core at about 2.3%, and moved only the weight of shelter. The weights of 30% and 17% are assumptions, not the actual PCE weights.',
+  'FIG3',
+  'At about 45% the result is 2.9%, the same as core CPI. At 30% it is 2.7%, and at 17% it is 2.5%. The lighter the rent, the lower the core. It moves away from the actual core PCE of 3.4%, not toward it.',
+  'Now solve it backward. With shelter at 17%, getting to 3.4% requires everything else to rise about 3.3%. That is a full point above the 2.3% calculated from CPI items. Most of the gap lies outside rent.',
+  'Next, what a lasting gap of 0.5 points weighs.',
+  'TABLE3',
+  'A purchase of 10,000 dollars becomes about 13,970 dollars after 10 years at 3.4%, and about 13,310 dollars at 2.9%. The difference is about 660 dollars. Half a point looks small in a single year, but in long promises such as pensions and leases it grows into an amount that cannot be ignored.']),
+ ('Discussion: which view is the Fed looking at?',[
+  'For those who set policy, the yardstick is fixed as PCE. By the core, 1.4 points remain to the 2% goal. Someone watching only core CPI sees 0.9 points, and will tend to expect the end of rate hikes sooner.',
+  'The St. Louis Fed gives three reasons for choosing PCE: it better reflects people switching to cheaper items, it covers a wider range, and past data can be revised. If the index that counts broadly is the higher one now, price rises may also be spreading outside the household wallet.',
+  'I should write down the opposite view. Core PCE rose 0.2% on the month and the trimmed mean was 2.4%. The yearly 3.4% is the sum of what piled up over a year, not necessarily the speed today. The argument that the lower CPI shows what lies ahead also holds together.',
+  'My calculation has limits too. I did not use item figures for PCE, so I cannot identify which spending the one point came from. Hospitals and software are candidates, not answers. I also do not know how much the gap in the 2025 statistics distorts the yearly changes.',
+  'Still, the point that rent does not explain it can be confirmed from published numbers alone. The rule of thumb that CPI is high because of rent and PCE is low because it has less rent does not work in this phase.']),
+ ('Conclusion',[
+  'PCE and CPI differ in formula, weights, scope and other effects. Historically CPI tended to run higher, and in the 2006 example the weight of rent was at the center.',
+  'In November 2026 this was reversed, with core PCE at 3.4% and core CPI at 2.9%. Shelter is rising faster than the core average, so the weight of rent is not the reason. By arithmetic, spending outside housing has to be rising about one point faster in PCE.',
+  'The distance to the goal is measured by PCE. What remains uncertain is what that one point contains, and how long it takes for the calmer monthly pace to show up in the yearly figure.']),
+ ('How I see it',[
+  'I expect US rate hikes to continue, because I read some economic strength in the height of prices. Real growth for the third quarter, reported the same day, was 4.3% at an annual rate.',
+  'Had I looked only at core CPI, the figure of 2.9% might have reassured me a little. The yardstick of those who decide was pointing somewhat higher. I have no borrowings, so news of a hike does not make me hurry. Even so, I want to measure the distance on the same scale as they do.',
+  'I am not moving my US stocks or bank stocks on this number. On the day the next core PCE comes out, I will line the two up again and see whether the gap with CPI has narrowed.'])],
+tables={'TABLE1':(['Item','PCE','CPI'],[
+  ['Compiled by','Bureau of Economic Analysis (BEA)','Bureau of Labor Statistics (BLS)'],
+  ['Money it follows','Spending on behalf of households, including medical costs paid by employers','Spending households pay themselves'],
+  ['November, overall (yearly)','3.8%','3.7%'],
+  ['November, core (yearly)','3.4%','2.9%'],
+  ['Release date','December 23, 2026','December 10, 2026'],
+  ['The Fed\'s 2% goal','Measured with this','Not used']]),
+ 'TABLE2':(['Type of difference','Effect on CPI over PCE','Main contents'],[
+  ['Weights','+0.84 points','Rent equivalent of owned homes 0.56; motor fuel 0.19'],
+  ['Formula','+0.16 points','Motor fuel 0.07; video and audio equipment 0.05'],
+  ['Scope','−0.50 points','Spending only in PCE, such as hospitals and nursing homes'],
+  ['Other','+0.29 points','Seasonal adjustment 0.22']]),
+ 'TABLE3':(['Yearly rise','Meaning','A 10,000-dollar purchase after 10 years'],[
+  ['2.0%','The Fed\'s goal','About 12,190 dollars'],
+  ['2.9%','Core CPI in November','About 13,310 dollars'],
+  ['3.4%','Core PCE in November','About 13,970 dollars']])},
+figcap={'FIG1':'Figure 1. Change from a year earlier, November 2026 (%; from BEA and BLS releases)',
+ 'FIG2':'Figure 2. Change from a year earlier by CPI item (%; November 2026, from the BLS release)',
+ 'FIG3':'Figure 3. The core rate when the weight of shelter changes (%; my calculation with shelter fixed at 3.7% and the rest at about 2.3%; the last bar is actual core PCE)'},
+credit='Charts by YUKI CAPITAL. The core excluding shelter, the contribution of energy, the test with different shelter weights and the 10-year amounts are the author\'s calculations. This article is the author\'s own record and not investment advice.')
