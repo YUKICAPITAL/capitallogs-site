@@ -480,6 +480,12 @@
   "note": [
     {
       "date": "2026-12-23",
+      "title": "東京エレクトロンの中国向けは売上の36.4%。米国の「150日」を前に、半導体を1株も持たない僕が見ている3つの数字",
+      "url": "https://note.com/capitallogs/n/na75e57b4a55a",
+      "image": "https://assets.st-note.com/production/uploads/images/354276846/rectangle_large_type_2_43e28f465a7329cdd142692b0c72be63.png"
+    },
+    {
+      "date": "2026-12-23",
       "title": "オアシスが2,740億円で東急リアル・エステートなど3つのJ-REITを狙う理由。ビルを持つ僕が見る、安さの正体と3つの線",
       "url": "https://note.com/capitallogs/n/nfa7a4a8ef75c",
       "image": "https://assets.st-note.com/production/uploads/images/354273395/rectangle_large_type_2_2b63a1720fbb4d968fd8229fceee317b.png"
@@ -626,7 +632,7 @@
     "url": "https://x.com/capitallogs"
   },
   "media": {
-    "updated": "2026-12-23 15:06",
+    "updated": "2026-12-24 10:18",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -634,7 +640,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 203,
+        "count": 202,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -650,7 +656,7 @@
         "name": "X 中文",
         "handle": "@YUKICAPITALchin",
         "url": "https://x.com/YUKICAPITALchin",
-        "count": 94,
+        "count": 95,
         "name_en": "X Chinese",
         "name_zh": "X 中文"
       },
@@ -669,50 +675,49 @@
           "name": "X 日本語",
           "name_en": "X Japanese",
           "name_zh": "X 日文",
-          "d7": 20815,
-          "d28": 150443
+          "d7": 18280,
+          "d28": 146514
         },
         {
           "name": "X English",
           "name_en": "X English",
           "name_zh": "X 英文",
-          "d7": 5600,
-          "d28": 30200
+          "d7": 5233,
+          "d28": 30611
         },
         {
           "name": "X 中文",
           "name_en": "X Chinese",
           "name_zh": "X 中文",
-          "d7": 3280,
-          "d28": 19805
+          "d7": 3833,
+          "d28": 20305
         },
         {
           "name": "note",
           "name_en": "note",
           "name_zh": "note",
-          "d7": 1758,
-          "d28": 7326
+          "d7": 1668,
+          "d28": 7405
         },
         {
           "name": "サイト",
           "name_en": "Site",
           "name_zh": "网站",
-          "d7": 106,
-          "d28": 291
+          "d7": 101,
+          "d28": 298
         }
       ],
-      "total_d7": 31559,
-      "total_d28": 208065
+      "total_d7": 29115,
+      "total_d28": 205133
     },
     "site": {
-      "visits_24h": 12,
+      "visits_24h": 11,
       "pv_24h": 14,
-      "visits_7d": 91,
-      "at": "2026-12-23 15:37"
+      "visits_7d": 85,
+      "at": "2026-12-24 10:18"
     },
     "daily": {
       "dates": [
-        "2026-11-26",
         "2026-11-27",
         "2026-11-28",
         "2026-11-29",
@@ -739,10 +744,10 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "x_ja": [
-        5921,
         4211,
         3853,
         4926,
@@ -769,10 +774,10 @@
         983,
         3456,
         3468,
-        708
+        2661,
+        39
       ],
       "x_en": [
-        1476,
         1089,
         1395,
         1140,
@@ -798,11 +803,11 @@
         880,
         287,
         808,
-        null,
-        215
+        952,
+        940,
+        22
       ],
       "x_zh": [
-        863,
         816,
         826,
         770,
@@ -828,11 +833,11 @@
         661,
         184,
         876,
-        null,
-        null
+        652,
+        702,
+        11
       ],
       "note": [
-        159,
         185,
         85,
         117,
@@ -859,25 +864,26 @@
         274,
         330,
         202,
-        59
+        270,
+        27
       ]
     },
     "today": {
-      "date": "2026-12-23",
-      "x_ja": 708,
-      "x_en": 215,
-      "x_zh": null,
-      "note": 59,
-      "site_visits_24h": 12,
+      "date": "2026-12-24",
+      "x_ja": 39,
+      "x_en": 22,
+      "x_zh": 11,
+      "note": 27,
+      "site_visits_24h": 11,
       "site_pv_24h": 14,
-      "at": "2026-12-23 15:06"
+      "at": "2026-12-24 10:18"
     },
     "intraday": [
       {
-        "at": "2026-12-23 14:33",
-        "x": 0,
+        "at": "2026-12-24 10:18",
+        "x": 72,
         "site_pv_24h": 14,
-        "site_visits_24h": 12
+        "site_visits_24h": 11
       }
     ]
   },
