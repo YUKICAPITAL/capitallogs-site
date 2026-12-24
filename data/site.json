@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:33",
+  "updated": "2026-12-24T10:20",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -16,32 +16,32 @@
     "note": "https://note.com/capitallogs"
   },
   "capital": {
-    "date": "2026-12-23",
-    "label": "12.23（水）",
-    "total": 381216182,
-    "diff": -5311605,
-    "diff_pct": -1.37,
-    "unreal": 46069719,
-    "unreal_pct": 13.87,
+    "date": "2026-12-24",
+    "label": "12.24（木）",
+    "total": 382114116,
+    "diff": 897934,
+    "diff_pct": 0.24,
+    "unreal": 46967653,
+    "unreal_pct": 14.14,
     "cash": 3017738,
     "cash_pct": 0.79,
     "trade": "売買なし",
     "alloc": [
       {
         "name": "国内株",
-        "pct": 43.81,
+        "pct": 43.95,
         "name_en": "JP stocks",
         "name_zh": "日本股票"
       },
       {
         "name": "投信",
-        "pct": 27.48,
+        "pct": 27.42,
         "name_en": "Funds",
         "name_zh": "基金"
       },
       {
         "name": "外国株",
-        "pct": 27.91,
+        "pct": 27.83,
         "name_en": "Foreign stocks",
         "name_zh": "海外股票"
       },
@@ -232,10 +232,14 @@
       {
         "date": "2026-12-23",
         "total": 381216182
+      },
+      {
+        "date": "2026-12-24",
+        "total": 382114116
       }
     ],
-    "label_en": "Dec 22 (Tue)",
-    "label_zh": "12.22（周二）",
+    "label_en": "Dec 24 (Thu)",
+    "label_zh": "12.24（周四）",
     "trade_en": "No trades",
     "trade_zh": "无交易",
     "week": {
@@ -277,7 +281,7 @@
     {
       "title": "三井住友FG を買い増し",
       "rule": "3,000円をしっかり割ったら",
-      "now": "2,940.5円（12/23）",
+      "now": "2,954円（12/24）",
       "status": "3,000円を下回る。売買なし",
       "title_en": "Add SMFG (8316)",
       "rule_en": "if it clearly breaks below ¥3,000",
@@ -285,8 +289,8 @@
       "title_zh": "加仓三井住友FG",
       "rule_zh": "明确跌破3,000日元时",
       "status_zh": "低于3,000日元；未交易",
-      "now_en": "¥2,940.5 (Dec 23)",
-      "now_zh": "2,940.5日元（12/23）"
+      "now_en": "¥2,954 (Dec 24)",
+      "now_zh": "2,954日元（12/24）"
     },
     {
       "title": "SpaceX の積み立て",
@@ -305,15 +309,15 @@
     {
       "title": "Anthropic を +500株（法人の口座）",
       "rule": "公開価格83ドルを割ったら",
-      "now": "137.85ドル（12/22）",
+      "now": "152.91ドル（12/23）",
       "status": "未達（個人の口座で1,500株は約定済み）",
       "title_en": "Add 500 Anthropic (company account)",
       "rule_en": "if it falls below the $83 offer price",
-      "now_en": "$137.85 (Dec 22)",
+      "now_en": "$152.91 (Dec 23)",
       "status_en": "Not yet (1,500 shares filled in my personal account)",
       "title_zh": "Anthropic 加仓500股（公司账户）",
       "rule_zh": "跌破83美元发行价时",
-      "now_zh": "137.85美元（12/22）",
+      "now_zh": "152.91美元（12/23）",
       "status_zh": "未达（个人账户的1,500股已成交）"
     }
   ],
@@ -416,7 +420,7 @@
     }
   ],
   "posts": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "count": 27,
     "items": [
       {
@@ -424,52 +428,52 @@
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.23",
+        "time": "12.24",
         "kind": "判断枠",
         "kind_en": "Decision",
         "kind_zh": "判断",
-        "title": "経費、売上、士気。3つがぶつかったとき、僕が先に取るもの",
-        "title_en": "Expenses, sales, morale. What I take first when the 3 collide",
-        "title_zh": "经费、销售额、士气。3项冲突时，我先选什么"
+        "title": "脳を休ませるのも、僕の資本の守り方",
+        "title_en": "Resting my brain is also how I protect my capital",
+        "title_zh": "让大脑休息，也是我守护资本的方式"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.23",
+        "time": "12.24",
         "kind": "日記",
         "kind_en": "Diary",
         "kind_zh": "日记",
-        "title": "1,000m泳いで、頭に鍼を打った日。夜は妻とすれ違った",
-        "title_en": "The day I swam 1,000 m and had needles in my head. At night, my wife and I were out of step",
-        "title_zh": "游了1,000米、头上扎了针的一天。晚上和妻子有了摩擦"
+        "title": "ロイヤルホストの大きなパフェを、家族4人で",
+        "title_en": "A big parfait at Royal Host, shared by the 4 of us",
+        "title_zh": "Royal Host的大芭菲，一家4口一起吃"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.23",
+        "time": "12.24",
         "kind": "長文",
         "kind_en": "Essay",
         "kind_zh": "长文",
-        "title": "見栄で会社が傾く前に。僕が見栄のために使わない4つの出費",
-        "title_en": "Before vanity tilts a company. 4 expenses I do not make for the sake of appearances",
-        "title_zh": "在公司因虚荣倾斜之前。我不为面子花的4种钱"
+        "title": "新居から会社まで自転車15分。頭が切り替わる距離",
+        "title_en": "15 minutes by bicycle from my new home to the office. The distance at which my head switches over",
+        "title_zh": "从新家骑车到公司15分钟。让头脑切换的距离"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.23",
+        "time": "12.24",
         "kind": "ニュース",
         "kind_en": "News",
         "kind_zh": "新闻",
-        "title": "IonQが9.7%安。3,000株持っていて、もう忘れてます",
-        "title_en": "IonQ falls 9.7%. I hold 3,000 shares, and I have already forgotten about them",
-        "title_zh": "IonQ下跌9.7%。我持有3,000股，已经忘了"
+        "title": "Anthropic10.9%高。僕が助けられたメールと議事録",
+        "title_en": "Anthropic jumps 10.9%. The email and meeting notes that have helped me",
+        "title_zh": "Anthropic上涨10.9%。帮了我大忙的邮件和会议记录"
       }
     ]
   },
@@ -614,10 +618,10 @@
     }
   ],
   "diary": {
-    "date": "2026-12-22（火）",
-    "place": "三田・五反田",
-    "title": "1,000m泳いで、頭に鍼を打った日。夜は妻とすれ違った",
-    "text": "朝は12月の締めの経理。三田のジムで1,000m泳ぎ、先輩の経営者を案内して一緒に食事とプール。夕方は頭に鍼を打ってもらい、首がすごく楽になった。",
+    "date": "2026-12-23（水）",
+    "place": "品川・五反田",
+    "title": "ロイヤルホストの大きなパフェを、家族4人で",
+    "text": "新居でご飯を炊き、自転車で会社へ。ジムで40分走り、夜は家族4人でロイヤルホストの大きなパフェ。双子は大きいお風呂にトミカを持ち込んで遊んだ。",
     "image": "",
     "url": "https://x.com/capitallogs"
   },
@@ -878,6 +882,17 @@
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-24",
+      "label": "12.24（木）",
+      "label_en": "Dec 24 Thu",
+      "label_zh": "12.24 周四",
+      "total": 382114116,
+      "diff_pct": 0.24,
+      "memo": "27本×3言語 ｜ 売買なし ｜ note 2本 ｜ 記事 2本",
+      "memo_en": "27 posts x 3 languages ｜ No trades ｜ 2 notes ｜ 2 articles",
+      "memo_zh": "27条×3种语言 ｜ 无交易 ｜ note 2篇 ｜ 文章 2篇"
+    },
     {
       "date": "2026-12-23",
       "label": "12.23（水）",
