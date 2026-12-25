@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:20",
+  "updated": "2026-12-25T22:47",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -16,32 +16,32 @@
     "note": "https://note.com/capitallogs"
   },
   "capital": {
-    "date": "2026-12-24",
-    "label": "12.24（木）",
-    "total": 382114116,
-    "diff": 897934,
-    "diff_pct": 0.24,
-    "unreal": 46967653,
-    "unreal_pct": 14.14,
+    "date": "2026-12-25",
+    "label": "12.25（金）",
+    "total": 381905891,
+    "diff": -208225,
+    "diff_pct": -0.05,
+    "unreal": 46759428,
+    "unreal_pct": 14.08,
     "cash": 3017738,
     "cash_pct": 0.79,
     "trade": "売買なし",
     "alloc": [
       {
         "name": "国内株",
-        "pct": 43.95,
+        "pct": 43.79,
         "name_en": "JP stocks",
         "name_zh": "日本股票"
       },
       {
         "name": "投信",
-        "pct": 27.42,
+        "pct": 27.46,
         "name_en": "Funds",
         "name_zh": "基金"
       },
       {
         "name": "外国株",
-        "pct": 27.83,
+        "pct": 27.95,
         "name_en": "Foreign stocks",
         "name_zh": "海外股票"
       },
@@ -236,10 +236,14 @@
       {
         "date": "2026-12-24",
         "total": 382114116
+      },
+      {
+        "date": "2026-12-25",
+        "total": 381905891
       }
     ],
-    "label_en": "Dec 24 (Thu)",
-    "label_zh": "12.24（周四）",
+    "label_en": "Dec 25 Fri",
+    "label_zh": "12.25 周五",
     "trade_en": "No trades",
     "trade_zh": "无交易",
     "week": {
@@ -253,7 +257,7 @@
     {
       "title": "SpaceX を +500株",
       "rule": "終値が 100ドルを割ったら",
-      "now": "150.35ドル（12/22）",
+      "now": "155.15ドル（12/24）",
       "status": "未達",
       "title_en": "Add 500 SpaceX",
       "rule_en": "if the close falls below $100",
@@ -261,13 +265,13 @@
       "title_zh": "SpaceX 加仓500股",
       "rule_zh": "收盘价跌破100美元时",
       "status_zh": "未达",
-      "now_en": "$150.35 (Dec 22)",
-      "now_zh": "150.35美元（12/22）"
+      "now_en": "$155.15 (Dec 24)",
+      "now_zh": "155.15美元（12/24）"
     },
     {
       "title": "IonQ を +500株",
       "rule": "20ドルを割ったら",
-      "now": "32.70ドル（12/22）・3,000株",
+      "now": "31.02ドル（12/24）・3,000株",
       "status": "未達",
       "title_en": "Add 500 IonQ",
       "rule_en": "if it falls below $20",
@@ -275,13 +279,13 @@
       "title_zh": "IonQ 加仓500股",
       "rule_zh": "跌破20美元时",
       "status_zh": "未达",
-      "now_en": "$32.70 (Dec 22); 3,000 shares",
-      "now_zh": "32.70美元（12/22）；共3,000股"
+      "now_en": "$31.02 (Dec 24); 3,000 shares",
+      "now_zh": "31.02美元（12/24）；共3,000股"
     },
     {
       "title": "三井住友FG を買い増し",
       "rule": "3,000円をしっかり割ったら",
-      "now": "2,954円（12/24）",
+      "now": "2,945円（12/25）",
       "status": "3,000円を下回る。売買なし",
       "title_en": "Add SMFG (8316)",
       "rule_en": "if it clearly breaks below ¥3,000",
@@ -289,13 +293,13 @@
       "title_zh": "加仓三井住友FG",
       "rule_zh": "明确跌破3,000日元时",
       "status_zh": "低于3,000日元；未交易",
-      "now_en": "¥2,954 (Dec 24)",
-      "now_zh": "2,954日元（12/24）"
+      "now_en": "¥2,945 (Dec 25)",
+      "now_zh": "2,945日元（12/25）"
     },
     {
       "title": "SpaceX の積み立て",
       "rule": "外壁補修の見積もりが出るまで",
-      "now": "150.35ドル（12/22）",
+      "now": "155.15ドル（12/24）",
       "status": "外壁補修の見積もり待ち（2027年2月）",
       "title_en": "Monthly SpaceX purchases",
       "rule_en": "until the exterior-wall repair estimate is in",
@@ -303,8 +307,8 @@
       "title_zh": "SpaceX 定投",
       "rule_zh": "等外墙维修报价出来",
       "status_zh": "等待外墙维修报价（2027年2月）",
-      "now_en": "$150.35 (Dec 22)",
-      "now_zh": "150.35美元（12/22）"
+      "now_en": "$155.15 (Dec 24)",
+      "now_zh": "155.15美元（12/24）"
     },
     {
       "title": "Anthropic を +500株（法人の口座）",
@@ -420,7 +424,7 @@
     }
   ],
   "posts": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "count": 27,
     "items": [
       {
@@ -428,56 +432,62 @@
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.24",
+        "time": "12.25",
         "kind": "判断枠",
         "kind_en": "Decision",
         "kind_zh": "判断",
-        "title": "脳を休ませるのも、僕の資本の守り方",
-        "title_en": "Resting my brain is also how I protect my capital",
-        "title_zh": "让大脑休息，也是我守护资本的方式"
+        "title": "飲食と不動産は見送り。来年、広げないと決めた2つ",
+        "title_en": "No new restaurants, no new buildings. The 2 things I will not expand next year",
+        "title_zh": "餐饮和不动产先放过。明年决定不扩大的2件事"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.24",
+        "time": "12.25",
         "kind": "日記",
         "kind_en": "Diary",
         "kind_zh": "日记",
-        "title": "ロイヤルホストの大きなパフェを、家族4人で",
-        "title_en": "A big parfait at Royal Host, shared by the 4 of us",
-        "title_zh": "Royal Host的大芭菲，一家4口一起吃"
+        "title": "サンタに気づいた子どもたち。親戚が集まった聖夜",
+        "title_en": "The children saw through Santa. A Christmas Eve with the whole family",
+        "title_zh": "孩子们认出了圣诞老人。亲戚聚在一起的平安夜"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.24",
+        "time": "12.25",
         "kind": "長文",
         "kind_en": "Essay",
         "kind_zh": "长文",
-        "title": "新居から会社まで自転車15分。頭が切り替わる距離",
-        "title_en": "15 minutes by bicycle from my new home to the office. The distance at which my head switches over",
-        "title_zh": "从新家骑车到公司15分钟。让头脑切换的距离"
+        "title": "双子の1.5時間おきのミルク。空になった前の家で",
+        "title_en": "Milk for twins every 1.5 hours. In our old home, now empty",
+        "title_zh": "双胞胎每1.5小时一次的奶。在变空的旧家里"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.24",
+        "time": "12.25",
         "kind": "ニュース",
         "kind_en": "News",
         "kind_zh": "新闻",
-        "title": "Anthropic10.9%高。僕が助けられたメールと議事録",
-        "title_en": "Anthropic jumps 10.9%. The email and meeting notes that have helped me",
-        "title_zh": "Anthropic上涨10.9%。帮了我大忙的邮件和会议记录"
+        "title": "日産にホンダとトヨタが打診。1社では重い開発費",
+        "title_en": "Honda and Toyota approach Nissan. Development costs too heavy for 1 company",
+        "title_zh": "本田和丰田向日产伸手。1家公司扛不动的开发费"
       }
     ]
   },
   "note": [
+    {
+      "date": "2026-12-24",
+      "title": "米国の新築住宅は26%減。図面を200件見て1件を買った僕の、家と現金の考え方",
+      "url": "https://note.com/capitallogs/n/nd07fa345f6f1",
+      "image": "https://assets.st-note.com/production/uploads/images/354715537/rectangle_large_type_2_630049a4e19107d1eddf25d270b1145c.png"
+    },
     {
       "date": "2026-12-24",
       "title": "株主提案は議決権1%以上に。銀行4行の株主の僕が、投票もしないのに1つだけ頼みたいこと",
@@ -630,15 +640,15 @@
     }
   ],
   "diary": {
-    "date": "2026-12-23（水）",
-    "place": "品川・五反田",
-    "title": "ロイヤルホストの大きなパフェを、家族4人で",
-    "text": "新居でご飯を炊き、自転車で会社へ。ジムで40分走り、夜は家族4人でロイヤルホストの大きなパフェ。双子は大きいお風呂にトミカを持ち込んで遊んだ。",
+    "date": "2026-12-24（木）",
+    "place": "渋谷・西麻布",
+    "title": "サンタに気づいた子どもたち。親戚が集まった聖夜",
+    "text": "前の家の退去確認に行き、共同創業者とテルマー湯のサウナへ。夜は両親の家で、サンタの格好をして双子にケーキを届け、パスタを3種類作った。",
     "image": "",
     "url": "https://x.com/capitallogs"
   },
   "media": {
-    "updated": "2026-12-24 10:18",
+    "updated": "2026-12-25 22:47",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -646,7 +656,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 202,
+        "count": 204,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -662,7 +672,7 @@
         "name": "X 中文",
         "handle": "@YUKICAPITALchin",
         "url": "https://x.com/YUKICAPITALchin",
-        "count": 95,
+        "count": 92,
         "name_en": "X Chinese",
         "name_zh": "X 中文"
       },
@@ -681,50 +691,49 @@
           "name": "X 日本語",
           "name_en": "X Japanese",
           "name_zh": "X 日文",
-          "d7": 18280,
-          "d28": 146514
+          "d7": 16736,
+          "d28": 145226
         },
         {
           "name": "X English",
           "name_en": "X English",
           "name_zh": "X 英文",
-          "d7": 5233,
-          "d28": 30611
+          "d7": 4865,
+          "d28": 30498
         },
         {
           "name": "X 中文",
           "name_en": "X Chinese",
           "name_zh": "X 中文",
-          "d7": 3833,
-          "d28": 20305
+          "d7": 3629,
+          "d28": 20032
         },
         {
           "name": "note",
           "name_en": "note",
           "name_zh": "note",
-          "d7": 1668,
-          "d28": 7405
+          "d7": 1627,
+          "d28": 7510
         },
         {
           "name": "サイト",
           "name_en": "Site",
           "name_zh": "网站",
-          "d7": 101,
-          "d28": 298
+          "d7": 90,
+          "d28": 315
         }
       ],
-      "total_d7": 29115,
-      "total_d28": 205133
+      "total_d7": 26947,
+      "total_d28": 203581
     },
     "site": {
-      "visits_24h": 11,
-      "pv_24h": 14,
-      "visits_7d": 85,
-      "at": "2026-12-24 10:18"
+      "visits_24h": 8,
+      "pv_24h": 8,
+      "visits_7d": 77,
+      "at": "2026-12-25 22:47"
     },
     "daily": {
       "dates": [
-        "2026-11-27",
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
@@ -751,10 +760,10 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "x_ja": [
-        4211,
         3853,
         4926,
         5136,
@@ -781,10 +790,10 @@
         3456,
         3468,
         2661,
-        39
+        2569,
+        393
       ],
       "x_en": [
-        1089,
         1395,
         1140,
         1691,
@@ -811,10 +820,10 @@
         808,
         952,
         940,
-        22
+        844,
+        154
       ],
       "x_zh": [
-        816,
         826,
         770,
         926,
@@ -841,10 +850,10 @@
         876,
         652,
         702,
-        11
+        501,
+        53
       ],
       "note": [
-        185,
         85,
         117,
         119,
@@ -871,29 +880,47 @@
         330,
         202,
         270,
-        27
+        227,
+        90
       ]
     },
     "today": {
-      "date": "2026-12-24",
-      "x_ja": 39,
-      "x_en": 22,
-      "x_zh": 11,
-      "note": 27,
-      "site_visits_24h": 11,
-      "site_pv_24h": 14,
-      "at": "2026-12-24 10:18"
+      "date": "2026-12-25",
+      "x_ja": 393,
+      "x_en": 154,
+      "x_zh": 53,
+      "note": 90,
+      "site_visits_24h": 8,
+      "site_pv_24h": 8,
+      "at": "2026-12-25 22:47"
     },
     "intraday": [
       {
-        "at": "2026-12-24 10:18",
-        "x": 72,
-        "site_pv_24h": 14,
-        "site_visits_24h": 11
+        "at": "2026-12-25 22:43",
+        "x": 600,
+        "site_pv_24h": 8,
+        "site_visits_24h": 8
+      },
+      {
+        "at": "2026-12-25 22:47",
+        "x": 600,
+        "site_pv_24h": 8,
+        "site_visits_24h": 8
       }
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-25",
+      "label": "12.25（金）",
+      "label_en": "Dec 25 Fri",
+      "label_zh": "12.25 周五",
+      "total": 381905891,
+      "diff_pct": -0.05,
+      "memo": "27本×3言語 ｜ 売買なし ｜ note 2本 ｜ 記事 2本",
+      "memo_en": "27 posts x 3 languages ｜ No trades ｜ 2 notes ｜ 2 articles",
+      "memo_zh": "27条×3种语言 ｜ 无交易 ｜ note 2篇 ｜ 文章 2篇"
+    },
     {
       "date": "2026-12-24",
       "label": "12.24（木）",
