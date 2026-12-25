@@ -36,6 +36,17 @@ if '表A' in rows:
         if ty.count(k)>cap: ng.append(f'発見の型{k} {ty.count(k)}本（上限 {cap}）')
     if '?' in ty: ng.append('発見の型（A／B／C）が書いていない行がある')
 if not re.search(r'U1',t): ng.append('URL の一覧（U1〜）が表の外に無い')
+import datetime,os
+# 12/25 #585 対策329：サイト2本の資料（出典 URL 10件以上・当日の版）がそろうまで設計表を通さない（承認①の後に集めない）
+def site_src_ng(path,today):
+    if not os.path.exists(path): return 'site_src.md が無い（サイト2本の資料を承認①の前に集める）'
+    s=open(path,encoding='utf-8').read(); n=len(set(re.findall(r'https?://[^\s）)」]+',s)))
+    if n<10: return f'site_src.md の出典 URL が {n} 件（2本で10件以上）'
+    m=datetime.datetime.fromtimestamp(os.path.getmtime(path),datetime.timezone.utc)+datetime.timedelta(hours=9)
+    if m.strftime('%Y-%m-%d')!=today: return 'site_src.md が当日の版ではない'
+    return ''
+_x=site_src_ng(W+'site_src.md',(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d'))
+if _x: ng.append('#585 '+_x)
 if ng: print('\n'.join('NG '+x for x in ng)); sys.exit('design NG（05 POST「■ 設計表」を開いて作り直す｜対策295）')
 open(W+'design.ok','w').write(hashlib.sha256(t.encode()).hexdigest())
 print(f'design OK 表2枚・14列・{N}行×2・40字以内・発見 A{ty.count("A")} B{ty.count("B")} C{ty.count("C")}・学びと持ち帰りの同文0 → design.ok')

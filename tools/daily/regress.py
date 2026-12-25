@@ -42,6 +42,8 @@ if not re.search(r"l in\('en','zh'\).*yuki-capital",a): ng.append('#534 arg.py �
 if 'カード' not in open(os.path.join(D,'ro.py'),encoding='utf-8').read(): ng.append('#534 ro.py verify のカード確認が消えている')
 # サイトの訪問者数は記録係で取る（#580）
 if '記録係.*訪問者' not in open(os.path.join(D,'ro.py'),encoding='utf-8').read(): ng.append('#580 ro.py ana_cf の記録係の止めが消えている')
+# サイトの資料は承認①の前（#585）：design_check.py の止めが残っているか
+if '#585' not in open(os.path.join(D,'design_check.py'),encoding='utf-8').read(): ng.append('#585 design_check.py のサイト資料の止めが消えている')
 # 採番（#532）：nextnum.py が動くか
 r=subprocess.run(['python3',os.path.join(D,'nextnum.py')],capture_output=True,text=True)
 if r.returncode or '次は #' not in r.stdout: ng.append('#532 nextnum.py が番号を出さない')
