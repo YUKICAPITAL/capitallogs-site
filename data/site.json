@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:47",
+  "updated": "2026-12-25T22:48",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -482,6 +482,12 @@
     ]
   },
   "note": [
+    {
+      "date": "2026-12-25",
+      "title": "日産にホンダとトヨタが接近。株価は1日で12.75%高。「一緒にやろう」を1回しか選ばなかった僕の、組む相手の決め方",
+      "url": "https://note.com/capitallogs/n/nd5c734ab0d04",
+      "image": "https://assets.st-note.com/production/uploads/images/355652095/rectangle_large_type_2_0c07f0cdd4eb0d38dd6cc909b9734063.png"
+    },
     {
       "date": "2026-12-24",
       "title": "米国の新築住宅は26%減。図面を200件見て1件を買った僕の、家と現金の考え方",
@@ -1638,6 +1644,53 @@
     }
   ],
   "articles": [
+    {
+      "slug": "budget-2027-151-trillion-where-money-goes",
+      "date": "2026-12-25",
+      "image": "images/articles/budget-2027-151-trillion-where-money-goes/photo.jpg",
+      "category": "経済",
+      "category_en": "Economy",
+      "category_zh": "经济",
+      "tags": [
+        "economy",
+        "finance"
+      ],
+      "title": "2027年度予算案151.7兆円は、何にいくら使うのか――2019年度から増えた50.2兆円の行き先と、補正込みで比べた「本当の伸び」7.9%を計算する",
+      "lead": "政府は2026年12月25日、2027年度の予算案を閣議で決めた。一般会計の総額は151兆6,587億円で、過去最大になる。2026年度の当初予算122兆3,092億円より、29兆3,495億円多い。 見出しだけを読むと、1年で24.0%も膨らんだことになる。家計にたとえれば、月30万円だった支出がいきなり37万円を超える計算だ。いったい何に使うのだろうか。 本稿の問いは2つある。増えたお金はどこへ向かったのか。そして、24.0%という伸びは、去年と同じ物差しで測った数字なのか。財務省の資料で2019年度・2026年度と並べ、計算で確かめる。",
+      "title_en": "Where does Japan's 151.7 trillion yen budget for fiscal 2027 go? Tracing the 50.2 trillion yen added since 2019, and the 'real' growth of 7.9% once extra budgets are counted",
+      "lead_en": "On December 25, 2026, Japan's cabinet approved the draft budget for fiscal 2027. The general account comes to 151.6587 trillion yen, the largest ever. That is 29.3495 trillion yen more than the initial budget for fiscal 2026, which was 122.3092 trillion. Read only the headline and spending has swollen by 24.0% in a single year. For a household, it would be like going from 300,000 yen a month to more than 370,000. What is it all for? This article asks two questions. Where did the added money go? And was the 24.0% measured with the same ruler as last year? I line up fiscal 2019, 2026 and 2027 using Ministry of Finance documents and check by calculation.",
+      "title_zh": "日本2027年度预算案151.7万亿日元，花在哪里、花多少――追踪2019年度以来增加的50.2万亿日元，并计算加上补充预算后的“真正增幅”7.9%",
+      "lead_zh": "2026年12月25日，日本政府在内阁会议上决定了2027年度的预算案。一般会计总额为151兆6,587亿日元（1兆等于1万亿），历史最高。比2026年度的当初预算122兆3,092亿日元多29兆3,495亿日元。 只读标题的话，1年膨胀了24.0%。打个比方，这等于每月30万日元的家庭支出，一下子超过37万日元。到底要用在什么地方？ 本文提出两个问题。增加的钱去了哪里？24.0%这个增幅，是用和去年同一把尺子量出来的吗？我用日本财务省的资料，把2019年度、2026年度和2027年度并排，用计算来确认。",
+      "photo_credit": {
+        "user": "thetalkinglens",
+        "id": "IocJwyqRv3M",
+        "url": "https://unsplash.com/photos/IocJwyqRv3M"
+      }
+    },
+    {
+      "slug": "boj-hike-one-year-later-nikkei-yen-banks",
+      "date": "2026-12-25",
+      "image": "images/articles/boj-hike-one-year-later-nikkei-yen-banks/photo.jpg",
+      "category": "金融・銀行",
+      "category_en": "Finance & banks",
+      "category_zh": "金融·银行",
+      "tags": [
+        "finance",
+        "markets",
+        "economy"
+      ],
+      "title": "日銀が利上げした1年後、株・円・銀行株はどうなっていたか――2000年からの7回を同じ日付で並べると、5回は1年後のほうが円安だった",
+      "lead": "日本銀行は2026年12月18日、政策金利を1.25%から1.5%へ引き上げた。この日は、前の年の12月19日に0.75%へ上げた決定から、ちょうど1年の節目でもあった。 利上げの直後に株や円がどう動くかは、毎回くわしく報じられる。ところが、1年たった後にどうなっていたかを、同じ数え方で並べた記事は少ない。持ち続ける人にとって知りたいのは、むしろこちらだろう。 本稿では、2000年から2025年までの7回の利上げについて、決定の日と1年後の日経平均、ドル円、銀行株を並べる。問いは3つある。株は上がっていたのか。円は高くなっていたのか。銀行株は恩恵を受けたのか。",
+      "title_en": "What happened to stocks, the yen and banks one year after the BOJ raised rates? Seven hikes since 2000, lined up by date: in five of them the yen was weaker a year later",
+      "lead_en": "On December 18, 2026, the Bank of Japan raised its policy rate from 1.25% to 1.5%. The day also marked one year since the decision of December 19, 2025, which took the rate to 0.75%. How stocks and the yen move right after a hike is reported in detail every time. Few articles line up, with the same method, where they stood a year later. For people who hold for years, that is the more useful question. Here I take the seven hikes from 2000 to 2025 and compare the Nikkei, the dollar-yen rate and a bank stock on the day of the decision and one year on. Did stocks rise? Did the yen get stronger? Did banks benefit?",
+      "title_zh": "日本央行加息1年之后，股票、日元、银行股怎么样了――把2000年以来的7次按同样的日期并排，有5次是1年后的日元更弱",
+      "lead_zh": "2026年12月18日，日本央行把政策利率从1.25%提高到1.5%。这一天，也正好是2025年12月19日把利率提高到0.75%的决定满1年的时候。 加息之后股票和日元马上怎么动，每次都有详细的报道。可是，用同样的算法并排1年之后情况的文章很少。对一直持有的人来说，想知道的其实是后面这个。 本文把2000年到2025年的7次加息，按决定当天和1年之后，并排日经平均、美元兑日元和银行股。问题有3个。股票涨了吗？日元变强了吗？银行股得到好处了吗？",
+      "photo_credit": {
+        "user": "snowjam",
+        "id": "QBELhJJHcIw",
+        "url": "https://unsplash.com/photos/QBELhJJHcIw"
+      }
+    },
     {
       "slug": "pce-vs-cpi-difference-core-november-2026",
       "date": "2026-12-24",
