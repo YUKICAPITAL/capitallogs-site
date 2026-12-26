@@ -44,6 +44,10 @@ if 'カード' not in open(os.path.join(D,'ro.py'),encoding='utf-8').read(): ng.
 if '記録係.*訪問者' not in open(os.path.join(D,'ro.py'),encoding='utf-8').read(): ng.append('#580 ro.py ana_cf の記録係の止めが消えている')
 # サイトの資料は承認①の前（#585）：design_check.py の止めが残っているか
 if '#585' not in open(os.path.join(D,'design_check.py'),encoding='utf-8').read(): ng.append('#585 design_check.py のサイト資料の止めが消えている')
+# 本人が恒久で禁じた一文（#589・対策330）：gate.py と arg.py の止めが残り、実物3本を拾うか
+for _f in ('gate.py','arg.py'):
+    _s=open(os.path.join(D,_f),encoding='utf-8').read()
+    if '#589' not in _s or '全公開している' not in _s or 'Every day I publish my total assets' not in _s or '每天公开' not in _s: ng.append('#589 '+_f+' の禁止の一文の止めが消えている')
 # 採番（#532）：nextnum.py が動くか
 r=subprocess.run(['python3',os.path.join(D,'nextnum.py')],capture_output=True,text=True)
 if r.returncode or '次は #' not in r.stdout: ng.append('#532 nextnum.py が番号を出さない')
