@@ -14,6 +14,10 @@ if sys.argv[1]=='post':
     for nm,d_ in (('en',en),('cn',cn)):
         miss=sorted(want-set(d_)); extra=sorted(set(d_)-jn)
         if miss or extra: ng.append(f'{nm}.json の番号が ja と違う：不足{miss} 余分{extra}')
+    # ★恒久 12/26 #589（対策330）：本人が禁じた一文（英中も同じ）
+    _pr=re.compile(r'全公開している|→\s*(プロフィール|Profile|个人主页)|Every day I publish my total assets, holdings and decisions|每天公开(全部)?总资产、持仓和判断')
+    _h=[f'ja{p["n"]}' for p in ja if _pr.search(p['text'])]+[f'en{k}' for k,v in en.items() if _pr.search(v)]+[f'cn{k}' for k,v in cn.items() if _pr.search(v)]
+    if _h: ng.append('本人が恒久で禁じた一文「毎日…全公開している。→ プロフィール」が入っている：'+'・'.join(_h))
     bad=[p['n'] for p in ja if p.get('err')]
     if bad: ng.append(f'ja.json に add() の不合格 {bad}')
     for l in ('en','zh'):

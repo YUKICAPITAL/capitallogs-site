@@ -1,0 +1,72 @@
+A=dict(title="SB Energy postpones its IPO. How long did it take other companies to list after a delay? Months and price changes at Kioxia, WeWork, Klarna and StubHub",
+lead=["SB Energy, part of Japan's SoftBank Group, is reported to have halted preparations for its U.S. listing. The plan was to raise $5 billion to $7 billion at a valuation of $50 billion to $60 billion. It would have been one of the large listings of 2026.",
+ "The company is said to want to list once market conditions are right. How long did it actually take others to come back after putting a listing off?",
+ "This article lines up four companies that listed after a delay, with the months it took and how the price changed in between. It then uses the published loss to calculate how much money SB Energy would need while it waits."],
+tldr=["The time from delay to listing split in two. Klarna and StubHub took about 5 months, WeWork about 25 and Kioxia about 51. The median is about 15 months.",
+ "Even companies that returned often could not keep their price. StubHub came to market about 48% below its earlier valuation, Kioxia also about 48% and WeWork about 81%.",
+ "SB Energy's loss works out to about $210 million a month. At that speed, the $5 billion to $7 billion it planned to raise covers 24 to 33 months. Waiting 15 months would take about $3.2 billion."],
+secs=[
+ ("The question and the background",[
+  "Listing means selling shares widely and gathering money from the market. The price is set just before the listing, after seeing how investors respond. If the response is weak, a company chooses between lowering the price and putting off the date.",
+  "SB Energy builds large data centers for AI and the power plants that feed them. It filed to list in September 2026. From January to September its sales were $177.1 million and its net loss $1.91 billion. Signed contracts not yet turned into sales come to about $439 billion.",
+  "None of its data centers is reported to be running yet. A large promise and a small record. It can be read that the market and the company drifted apart over how to price the gap."]),
+ ("Data and method",[
+  "I looked at four companies that were reported to have stopped a listing and later did list. I counted the time from the report of the delay to the day of listing, in months.",
+  "TABLE1",
+  "The reasons differ. For Kioxia it was the conflict between the U.S. and China over chips. For WeWork it was distrust of its governance and price. For Klarna and StubHub it was the market plunge after the tariff announcement of April 2025.",
+  "The way prices are compared is uneven too. I use the \"target\" reported before the delay, or the valuation in an earlier funding round. These are not comparisons between two officially set prices."]),
+ ("Result 1: a 5-month group and a group of 2 years or more",[
+  "Line up the months and the middle is empty.",
+  "FIG1",
+  "Klarna stopped in April 2025 and listed on September 10. StubHub stopped in the same April and came out on September 17. Both had stopped because the whole market plunged. When share prices recovered, they were back in line within months.",
+  "WeWork withdrew in September 2019 and listed in October 2021 by merging with another company. Kioxia announced its delay on September 28, 2020, and listed in Tokyo on December 18, 2024. About 4 years and 3 months had passed.",
+  "The average is about 22 months and the median about 15. No company actually took either length. Rather than plan by the average, it helps more to tell which group a company belongs to.",
+  "The dividing line seems to be whether the reason lay outside the company or inside it. A storm outside passes, and the company can return. When the price or the business itself is doubted, it cannot return until the doubt clears."]),
+ ("Result 2: the price on returning",[
+  "Next, what happened to the price during the wait.",
+  "FIG2",
+  "Kioxia had been expected at about 1.5 trillion yen before the delay. At its actual offer price it was worth about 784 billion yen, 47.7% lower. WeWork went from $47 billion to about $9 billion, a fall of 80.9%.",
+  "StubHub, back after 5 months, had once been valued at $16.5 billion and listed at $8.6 billion, 47.9% lower. Klarna is reported to have come out near its $15 billion target. Of the four, one kept its price.",
+  "Nor can the fall be blamed on the wait. The figure before the delay was a target that held the hopes of the company and its investors, and it may have been too high to begin with. A delay can also be read as the moment when the gap between those hopes and the market's price came into view.",
+  "Waiting does not mean selling for more. Most of the companies that did list came back by accepting a lower price.",
+  "After listing, the paths split again. WeWork filed for bankruptcy in November 2023. StubHub ended its first day below its offer price of $23.50."]),
+ ("Result 3: how much does waiting cost?",[
+  "Now I apply this to SB Energy. A loss of $1.91 billion in 9 months is about $212 million a month. I assume the same speed continues and calculate the total for the lengths of time the four companies waited.",
+  "FIG3",
+  "It is about $1.1 billion for 5 months and about $3.2 billion for 15. For 25 months, as at WeWork, it is about $5.3 billion, above the lower end of what the company planned to raise.",
+  "The planned $5 billion to $7 billion equals 24 to 33 months of the present loss. The money from the listing was closer to about 2 years of running costs than to a cushion.",
+  "I also compare it with a company that came back. StubHub raised about $800 million in its listing. Its loss in the first half of 2025 was $76 million, so the money covers more than 5 years. Both listed while losing money, yet the time they could buy is very different.",
+  "Not all of the loss is cash going out. On the other hand, the money to build data centers comes on top of the loss. The real need is likely to be larger than this calculation."]),
+ ("Sensitivity: if the speed of the loss changes",[
+  "I also calculate the loss at half the speed and at 1.5 times.",
+  "TABLE2",
+  "Even at half the speed, 25 months take about $2.7 billion. At 1.5 times, 15 months take about $4.8 billion, almost level with the lower end of the planned raise.",
+  "The price deserves a look too. Nine months of sales become about $236 million over a full year, and a valuation of $50 billion to $60 billion is 212 to 254 times that. For StubHub at its listing, the same calculation gives about 5 times. Present sales do not explain such a price; what holds it up is about $439 billion in contracts. Until the first building runs and those contracts start turning into sales, the market will find it hard to settle on a price."]),
+ ("Discussion: is stopping a strength or a weakness?",[
+  "It can be seen as strength. With SoftBank Group behind it, the company does not need to sell in a hurry at a low price. A company chased by its bills would have to go ahead even at a discount.",
+  "There is material for seeing weakness too. On the morning of December 25, when the report came out, SoftBank Group's shares fell 3.7%. Investors probably took it that the parent might have to put in the money the listing was meant to bring.",
+  "Three things will help tell which it is. How does the valuation range change in the papers the company files next? When is the first data center switched on? And is the money for the wait covered by the parent's capital or by loans? The more it leans on loans, the more strictly the next price is likely to be judged, by the amount of the interest.",
+  "Research is severe as well. A paper on companies that withdrew U.S. listings is cited as finding that about 10% later tried again and succeeded. The four companies here come from that 10%.",
+  "That is the limit of this article. Companies that did not manage to list are not counted, so the months look shorter than they really are. Four is a small number. I used the dates of reports, which may differ from the days the companies decided."]),
+ ("Conclusion",[
+  "The four companies that listed after a delay took about 5, 5, 25 and 51 months. It is quick when the reason is a storm in the market and slow when the reason is the company's price.",
+  "For SB Energy, the pricing of AI data centers is itself in question. The reason is close to the inside of the company. As a precaution, it is better to see it as resembling the group of 2 years or more than the 5-month group. On price too, it is safer not to assume that $50 billion to $60 billion will simply return. Three of the four came to market at about half of their earlier valuation, or far less.",
+  "Two uncertainties remain: when the first data center starts running, and how far the parent will support it."]),
+ ("How I see it",[
+  "I would list when the numbers are ready. I think the time is when the highest sales and the highest profit come out. If the price is based on the size of a promise, one late promise shakes its roots.",
+  "Raising money for a shared office in Tokyo, I feel keenly that waiting costs money too. So before negotiating the price, I want to count how many months of waiting I can pay for.",
+  "The order is the same when I look at the shares of a company about to list. Before my eyes are caught by the size of the valuation, I divide the cash on hand by one month's loss. A company whose answer is under 24 months is, in my view, not in a position to choose its price."])],
+tables={'TABLE1':(["Company","Delay reported","Listed","Months","Valuation before the delay","Valuation at listing"],[
+  ["Klarna (pay later)","April 2025","September 10, 2025","About 5","Target of $15 billion","Near the target ($40 a share)"],
+  ["StubHub (ticket resale)","April 2025","September 17, 2025","About 5","$16.5 billion","$8.6 billion ($23.50 a share)"],
+  ["WeWork (shared offices)","September 2019","October 21, 2021","About 25","$47 billion","About $9 billion"],
+  ["Kioxia (memory chips)","September 28, 2020","December 18, 2024","About 51","About 1.5 trillion yen","About 784 billion yen (1,455 yen a share)"]]),
+ 'TABLE2':(["Length of wait","Half the speed","Present speed","1.5 times"],[
+  ["5 months","About $0.5 billion","About $1.1 billion","About $1.6 billion"],
+  ["15 months","About $1.6 billion","About $3.2 billion","About $4.8 billion"],
+  ["25 months","About $2.7 billion","About $5.3 billion","About $8.0 billion"],
+  ["51 months","About $5.4 billion","About $10.8 billion","About $16.2 billion"]])},
+figcap={'FIG1':"Figure 1. Months from the report of the delay to listing (calculated by the author from the dates of reports)",
+ 'FIG2':"Figure 2. Change in valuation at listing compared with before the delay (%; Klarna is left out because it was reported near its target and no exact gap was calculated)",
+ 'FIG3':"Figure 3. Loss built up by length of wait ($ billion; author's estimate assuming about $212 million a month continues)"},
+credit="Charts by YUKI CAPITAL. Months, changes in valuation, the monthly loss and the cost of waiting are the author's calculations. This article is a personal record and not investment advice.")

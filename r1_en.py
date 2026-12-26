@@ -1,0 +1,78 @@
+A=dict(title="Junglia Okinawa lost 8.9 billion yen in its first year. In what year did Universal Studios Japan and Huis Ten Bosch turn a profit? Calculating how many visitors would be enough",
+lead=["The company that runs Junglia Okinawa, a theme park in Japan, posted a net loss of 8.942 billion yen for the year to June 2026. It was the first full year since the park opened in July 2025. Sales were 10.374 billion yen.",
+ "Theme parks are said to lose money for their first few years. So how many years did it take the parks that came before in Japan?",
+ "This article lines up three of them: Tokyo Disneyland, Universal Studios Japan (USJ) and Huis Ten Bosch. It then splits Junglia's loss into stages and calculates how many visitors would be needed to cover it."],
+tldr=["Tokyo Disneyland took about 3 years to turn a profit. USJ reached its first net profit in its 6th fiscal year, and Huis Ten Bosch its first operating profit after about 19 years. Popularity in the opening year did not settle the speed.",
+ "Junglia's loss equals 86.2% of its sales. That is a different weight from the roughly 7% at USJ in its hard years. Sales per visitor are about 10,850 yen, which is hard to call low. What is short is the number of people.",
+ "If serving each added visitor costs 30% of sales, the park needs about 1.31 million visitors to stop losing money on daily operations and about 2.13 million to erase the net loss. The original target of 1.5 million would not erase it."],
+secs=[
+ ("The question and the background",[
+  "Junglia Okinawa opened on July 25, 2025, in the north of Okinawa's main island. The project cost about 70 billion yen, and 13 financial institutions lent roughly 36.6 billion of it. About 960,000 people came in the first year, short of the target of 1.5 million.",
+  "The parent company's loss was reported at about 17.3 billion yen, and that number has spread more widely. But the gap includes a write-down on the shares of its own subsidiary. To judge the park itself, the operating company's 8.9 billion yen is the better figure. Adding the two would count the same loss twice.",
+  "A government-affiliated lender is reported to be providing 3 billion yen in bridge financing while a new investor is sought. How many years one has to wait is probably the question that lenders and possible investors most want answered."]),
+ ("Data and method",[
+  "Junglia's figures come from an article on the statutory notice of accounts published in the official gazette on December 25, 2026. For USJ I used material from its listing, and for Huis Ten Bosch and Tokyo Disneyland business magazines and a database of company histories.",
+  "TABLE1",
+  "The kinds of profit are not the same. USJ is counted by net profit, after taxes and interest. Huis Ten Bosch is counted by operating profit, from the business alone. Some sources put the cost of Tokyo Disneyland at about 180 billion yen. Differences in price levels have not been adjusted."]),
+ ("Result 1: from 3 years to 19",[
+  "Line the three up and the width of the range is surprising.",
+  "FIG1",
+  "Tokyo Disneyland opened in April 1983 and was profitable in about 3 years. Visitors reached 13.38 million in fiscal 1988. It can be read as a park that turned a profit early because people kept coming in growing numbers.",
+  "USJ opened in 2001 and drew 11.029 million people in its first year. The next year it was 7.64 million, a fall of 30%. It lost 5.172 billion yen in the year to March 2005 and 4.634 billion the year after. Its first net profit came in the year to March 2007, when it listed. That was its 6th fiscal year.",
+  "Huis Ten Bosch took longer still. It opened in March 1992 and drew 3.8 million people in 1996, yet did not reach a profit. In 2003 it filed for court-led reorganization. Its operating profit came in 2011, after the travel company H.I.S. joined its management. About 19 years had passed since the opening.",
+  "Early popularity and early profit were separate things. Even USJ, with 11 million people in year one, needed 6 fiscal years.",
+  "Next I divide the money spent by the number of people gathered. It comes to about 11,000 yen per person at Tokyo Disneyland, about 53,000 at Huis Ten Bosch and about 73,000 at Junglia. The first two use years with many visitors, so the comparison is harsh on Junglia's first year. Even so, the weight of facilities on each visitor seems to line up well with the time taken to reach a profit."]),
+ ("Result 2: where does Junglia's loss come from?",[
+  "Seen as one lump, 8.9 billion yen offers no clue about what to do. I split it from the top down.",
+  "TABLE2",
+  "Against 10.374 billion yen in sales from tickets, food and the like, direct costs were 10.566 billion. At this point the park is already 192 million yen in the red. On top come 6.146 billion yen for advertising and the head office.",
+  "The loss before taxes, interest and depreciation is reported as 2.65 billion yen. Put back the costs that do not take cash out, such as depreciation, and the loss shrinks to about 30% of its size.",
+  "Between the operating loss and the net loss there is a gap of about 2.6 billion yen. That is large to be explained by interest on 36.6 billion of loans alone, and the notice does not show what is inside. In talks on a turnaround, this will probably be one of the points in focus.",
+  "I also compare the weight. Net loss as a share of sales was 86.2% at Junglia. At USJ it was 7.4% in the year to March 2005 and 6.8% in the year to March 2006.",
+  "FIG2",
+  "Both are \"theme parks in the red\", but the figures differ by a whole digit. The starting points are too far apart to cite USJ and say that a few years of waiting will bring a profit."]),
+ ("Result 3: how many visitors would be enough?",[
+  "Sales per visitor work out to about 10,850 yen. For a day out while traveling, that does not look too low. So I hold sales per visitor where they are and raise only the number of people.",
+  "More people mean more spending on food and staff. If that takes 30% of sales, about 7,600 yen is left from each added visitor. That money then fills the loss at three stages.",
+  "FIG3",
+  "The line for not losing money on daily operations is about 1.31 million visitors, close to 40% more than now. Covering depreciation as well takes about 1.79 million. Erasing the net loss, interest included, takes about 2.13 million. That is more than 2.2 times the first year.",
+  "Turned into days, the size is easier to grasp. The first year averaged about 2,600 people a day. Daily operations need about 3,600, and erasing the net loss needs about 5,800, on rainy days and weekdays too.",
+  "The original target was 1.5 million. Even if the park got there, daily operations would be in the black, but a net loss of about 4.8 billion yen would remain."]),
+ ("Sensitivity: moving the cost ratio",[
+  "The 30% is a figure I assumed. If it moves, the answer moves.",
+  "TABLE3",
+  "Even on the generous assumption that added visitors cost nothing, erasing the net loss takes 1.78 million people. Raise the ratio to 50% and it goes beyond 2.6 million. Under each of these settings, 1.5 million is not enough.",
+  "It can be read from the other side. To keep daily operations going, the number needed stays between 1.2 and 1.44 million. The target of 1.5 million was not off the mark as a line for running the park. What fell short was the part that supports 70 billion yen of facilities. Even if sales per visitor rose by 10% with the ratio kept at 30%, the line for erasing the net loss would come down only to about 1.94 million."]),
+ ("Discussion: can time be bought?",[
+  "What the three parks show is a difference in who supported the time until profit. USJ took in new investment in 2005 and rearranged its loans before listing. Huis Ten Bosch reached a profit after court-led reorganization and a change of management.",
+  "The operating company still has net assets of 16.191 billion yen. If losses of 8.9 billion continue at the same size, they are gone in about 1.8 years. Even if things improve after 3 years, support is needed before then. This explains why an investor is being sought.",
+  "There is an opposing view. One estimate puts the economic effect inside Okinawa at 49.4 billion yen, and some argue the park plays a part that the company's loss does not measure. Its value to the region and its survival as a company are better considered separately.",
+  "I should state the limits. There are only three parks, from different times and of different sizes. Parks that closed are not included, so the sample leans toward survivors. The cost ratio is an assumption, and price rises or changes in opening days are not in the calculation."]),
+ ("Conclusion",[
+  "The time to profit ranged widely: about 3 years, the 6th fiscal year, about 19 years. \"Losses at the start are normal\" is true. \"Wait and it will turn a profit\" goes further than the record allows.",
+  "At Junglia, the number of visitors falls short more than sales per visitor. With a cost ratio of 30%, daily operations need about 1.31 million people and a net profit about 2.13 million.",
+  "Two uncertainties remain. How far will a new investor lighten the loans? And will visitors in the second year exceed the first? At USJ, the second year was down 30%."]),
+ ("How I see it",[
+  "I think a turnaround will be difficult. The reason lies in the reputation more than in the size of the loss. The view that the service had not been worked out properly spread first.",
+  "Running a restaurant in Japan, I feel that what the first guests say decides how many come next. Neither 1.3 million nor 2 million can be gathered by advertising alone. I think such numbers are reached only when more people say they want to come again.",
+  "The order for reading the numbers is the same as in a restaurant. Before being startled by the net loss, I look at whether daily operations cover themselves. Until that hole is filled, adding money only stretches the time. If my view proves wrong, it will be when second-year visitors exceed the first year."])],
+tables={'TABLE1':(["Park","Opened","Money spent","Visitors","When it turned a profit"],[
+  ["Tokyo Disneyland","April 1983","About 150 billion yen","13.38 million in fiscal 1988","About 3 years after opening"],
+  ["USJ","March 2001","-","11.029 million in the first year","Year to March 2007 (6th year, net profit)"],
+  ["Huis Ten Bosch","March 1992","Over 200 billion yen","3.8 million in 1996","2011 (about 19 years, operating profit)"],
+  ["Junglia Okinawa","July 2025","About 70 billion yen","About 960,000 in the first year","Not yet"]]),
+ 'TABLE2':(["Stage","Amount","Share of sales"],[
+  ["Sales","10.374 billion yen","100%"],
+  ["Direct costs (cost of sales)","10.566 billion yen","101.9%"],
+  ["Advertising and head office","6.146 billion yen","59.2%"],
+  ["Loss before taxes, interest and depreciation","2.65 billion yen","25.5%"],
+  ["Operating loss","6.338 billion yen","61.1%"],
+  ["Net loss","8.942 billion yen","86.2%"]]),
+ 'TABLE3':(["Cost of each added visitor (share of sales)","Daily operations","Including depreciation","No net loss"],[
+  ["0%","1.20 million","1.54 million","1.78 million"],
+  ["30% (used here)","1.31 million","1.79 million","2.13 million"],
+  ["50%","1.44 million","2.12 million","2.60 million"]])},
+figcap={'FIG1':"Figure 1. Years from opening to profit (USJ's 6th fiscal year shown as 6; kinds of profit as in Table 1)",
+ 'FIG2':"Figure 2. Net loss as a share of sales (%; calculated by the author from published figures)",
+ 'FIG3':"Figure 3. Yearly visitors needed to cover the loss (10,000s; author's estimate with sales of about 10,850 yen per visitor and added costs of 30%)"},
+credit="Charts by YUKI CAPITAL. Sales per visitor, shares of sales and the visitors needed are the author's calculations. This article is a personal record and not investment advice.")

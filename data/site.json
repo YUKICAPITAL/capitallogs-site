@@ -1645,6 +1645,54 @@
   ],
   "articles": [
     {
+      "slug": "junglia-first-year-loss-usj-huis-ten-bosch-profit-year",
+      "date": "2026-12-26",
+      "image": "images/articles/junglia-first-year-loss-usj-huis-ten-bosch-profit-year/photo.jpg",
+      "category": "企業分析",
+      "category_en": "Company analysis",
+      "category_zh": "企业分析",
+      "tags": [
+        "company",
+        "business",
+        "economy"
+      ],
+      "title": "ジャングリア沖縄は開業初年度に89億円の赤字。USJとハウステンボスは、何年目に黒字になったのか――来場者が何万人なら足りるのかを計算する",
+      "lead": "沖縄のテーマパーク「ジャングリア沖縄」を運営する会社が、2026年6月期に89億4,200万円の最終赤字を出した。2025年7月に開業してから、初めての通年の決算になる。売上は103億7,400万円だった。 テーマパークは、初めの何年かは赤字になるものだと言われる。では、日本の先輩たちは、実際に何年かかったのだろうか。 本稿では、東京ディズニーランド、ユニバーサル・スタジオ・ジャパン（USJ）、ハウステンボスの3つと並べる。そのうえで、ジャングリアの赤字を段ごとに分け、来場者が何万人まで増えれば足りるのかを計算する。",
+      "title_en": "Junglia Okinawa lost 8.9 billion yen in its first year. In what year did Universal Studios Japan and Huis Ten Bosch turn a profit? Calculating how many visitors would be enough",
+      "lead_en": "The company that runs Junglia Okinawa, a theme park in Japan, posted a net loss of 8.942 billion yen for the year to June 2026. It was the first full year since the park opened in July 2025. Sales were 10.374 billion yen. Theme parks are said to lose money for their first few years. So how many years did it take the parks that came before in Japan? This article lines up three of them: Tokyo Disneyland, Universal Studios Japan (USJ) and Huis Ten Bosch. It then splits Junglia's loss into stages and calculates how many visitors would be needed to cover it.",
+      "title_zh": "Junglia冲绳开业第一年亏损89亿日元。日本环球影城和豪斯登堡，是在第几年盈利的？――计算需要多少游客才够",
+      "lead_zh": "运营冲绳主题公园“Junglia冲绳”的公司，在截至2026年6月的财年出现了89亿4,200万日元的最终亏损。这是2025年7月开业以来第一个完整的财年。销售额是103亿7,400万日元。 常听人说，主题公园最初几年亏损很正常。那么，日本的前辈们实际用了几年呢？ 本文把它和东京迪士尼乐园、日本环球影城（USJ）、豪斯登堡这3家放在一起看。然后把Junglia的亏损按阶段拆开，计算游客增加到多少才够。",
+      "photo_credit": {
+        "user": "deuxsong",
+        "id": "IU50vDwlhEc",
+        "url": "https://unsplash.com/photos/IU50vDwlhEc"
+      }
+    },
+    {
+      "slug": "sb-energy-ipo-delay-how-long-until-listing",
+      "date": "2026-12-26",
+      "image": "images/articles/sb-energy-ipo-delay-how-long-until-listing/photo.jpg",
+      "category": "相場・株",
+      "category_en": "Markets",
+      "category_zh": "市场·股票",
+      "tags": [
+        "markets",
+        "company",
+        "ai"
+      ],
+      "title": "SB Energyが上場を延期。延期した会社は、その後どれくらいで上場できたのか――キオクシア・WeWork・Klarna・StubHubの月数と値段の変化",
+      "lead": "ソフトバンクグループのSB Energyが、米国での上場の準備を止めたと報じられた。50億〜70億ドルを、500億〜600億ドルの評価額で集める計画だった。実現すれば、2026年の大型上場の1つになるはずだった。 会社は、市場の状況が整えば上場したい考えだと伝えられている。では、いったん延ばした会社は、実際にどれくらいで戻ってこられたのだろうか。 本稿では、上場を延期してから実現した4社の月数と、そのあいだに値段がどう変わったかを並べる。そのうえで、待つあいだにSB Energyが必要とするお金の大きさを、公表された赤字から計算する。",
+      "title_en": "SB Energy postpones its IPO. How long did it take other companies to list after a delay? Months and price changes at Kioxia, WeWork, Klarna and StubHub",
+      "lead_en": "SB Energy, part of Japan's SoftBank Group, is reported to have halted preparations for its U.S. listing. The plan was to raise $5 billion to $7 billion at a valuation of $50 billion to $60 billion. It would have been one of the large listings of 2026. The company is said to want to list once market conditions are right. How long did it actually take others to come back after putting a listing off? This article lines up four companies that listed after a delay, with the months it took and how the price changed in between. It then uses the published loss to calculate how much money SB Energy would need while it waits.",
+      "title_zh": "SB Energy推迟上市。推迟的公司，后来用了多久才上市？――铠侠、WeWork、Klarna、StubHub的月数与价格变化",
+      "lead_zh": "据报道，日本软银集团旗下的SB Energy停下了在美国上市的准备。原计划以500亿到600亿美元的估值，筹集50亿到70亿美元。如果实现，会是2026年的大型上市之一。 据说公司希望等市场状况合适后再上市。那么，推迟过一次的公司，实际用了多久才回来呢？ 本文把推迟之后实现上市的4家公司排在一起，看用了几个月，以及这期间价格怎么变。然后根据公布的亏损，计算SB Energy在等待期间需要多少钱。",
+      "photo_credit": {
+        "user": "imgix",
+        "id": "klWUhr-wPJ8",
+        "url": "https://unsplash.com/photos/klWUhr-wPJ8"
+      }
+    },
+    {
       "slug": "budget-2027-151-trillion-where-money-goes",
       "date": "2026-12-25",
       "image": "images/articles/budget-2027-151-trillion-where-money-goes/photo.jpg",

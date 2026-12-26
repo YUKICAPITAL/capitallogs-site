@@ -46,6 +46,8 @@ if l in('en','zh') and re.search(r'yuki-capital\.com/articles/',t): sys.exit('ST
 _b=re.sub(r'https?://[!-~]+','',t)
 _m=re.findall(r'[A-Za-z0-9-]+\.(?:com|net|org|co|jp|ai|io|me|tv|app|dev|info|biz)(?![A-Za-z0-9])',_b)
 if _m: sys.exit('STOP: 裸のドメイン '+'、'.join(_m)+' が本文にある。カードが相手のサイトになるので、カタカナか「カーズ・ドット・コム」のように書き換える（12/22 S1）')
+# ★恒久 12/26 #589（対策330）：本人「これは今後入れないでくれる？胡散臭い」。「毎日、総資産・保有・判断を全公開している。→ プロフィール」と英中の同じ文は出さない
+if re.search(r'全公開している|→\s*(プロフィール|Profile|个人主页)|Every day I publish my total assets, holdings and decisions|每天公开(全部)?总资产、持仓和判断',t): sys.exit('STOP: 本人が恒久で禁じた一文「毎日、総資産・保有・判断を全公開している。→ プロフィール」（英中も同じ）が入っている。削って gate.py post から（対策330）')
 # 対策281：中国語の固定訳（24 #480）
 for bad,good in (('指针','指南'),):
     if l=='zh' and bad in t: sys.exit('STOP: 中国語「'+bad+'」は「'+good+'」（対策281・#480）')
