@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T20:10",
+  "updated": "2026-12-27T22:35",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -424,7 +424,7 @@
     }
   ],
   "posts": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "count": 18,
     "items": [
       {
@@ -432,56 +432,68 @@
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.26",
+        "time": "12.27",
         "kind": "長文",
         "kind_en": "Essay",
         "kind_zh": "长文",
-        "title": "『デューン PART3』の主人公は未来が見える。それでも不自由だった",
-        "title_en": "The hero of Dune: Part Three can see the future. Even so, he was not free",
-        "title_zh": "《沙丘3》的主角看得见未来。即便如此，他并不自由"
+        "title": "双子と3人で軽井沢へ。不安だった僕が車を出した日",
+        "title_en": "To Karuizawa with my twins, just the 3 of us. The day I was uneasy and drove anyway",
+        "title_zh": "和双胞胎3个人去轻井泽。不安的我把车开出去的那天"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.26",
+        "time": "12.27",
         "kind": "日記",
         "kind_en": "Diary",
         "kind_zh": "日记",
-        "title": "妻のミルフィーユと、IMAXの『デューン』。クリスマスの長い一日",
-        "title_en": "My wife's mille-feuille and Dune in IMAX. A long Christmas Day",
-        "title_zh": "妻子买的千层酥，和IMAX的《沙丘》。圣诞节长长的一天"
+        "title": "矢ヶ崎公園の雪遊び。1人で双子を連れてこられた日",
+        "title_en": "Playing in the snow at Yagasaki Park. The day I managed to bring my twins on my own",
+        "title_zh": "矢崎公园的玩雪。1个人把双胞胎带来的那天"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.26",
+        "time": "12.27",
         "kind": "シリーズ",
         "kind_en": "Series",
         "kind_zh": "系列",
-        "title": "軽井沢の別荘地は、堤康次郎が買った60万坪の山林から始まった",
-        "title_en": "Karuizawa's villa land began with 490 acres of forest bought by Yasujiro Tsutsumi",
-        "title_zh": "轻井泽的别墅地，始于堤康次郎买下的约198万平方米山林"
+        "title": "帝国ホテルの始まり。渋沢栄一が19年続けた仕事",
+        "title_en": "How Tokyo's Imperial Hotel began, and the work Eiichi Shibusawa kept up for 19 years",
+        "title_zh": "东京帝国酒店的开端。涩泽荣一持续了19年的工作"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.26",
-        "kind": "トレンド",
-        "kind_en": "Trend",
-        "kind_zh": "热点",
-        "title": "ジャングリア沖縄の赤字は89億円。立て直しが難しいと僕が見る理由",
-        "title_en": "Junglia Okinawa lost $54.99 million. Why I see a turnaround as difficult",
-        "title_zh": "冲绳Junglia亏损约3.68亿元人民币（约5,499万美元）。我认为重整很难的理由"
+        "time": "12.27",
+        "kind": "週間の振り返り",
+        "kind_en": "Weekly review",
+        "kind_zh": "每周回顾",
+        "title": "日経平均は0.4%安、僕の口座は2.4%増えた一週間",
+        "title_en": "A week when Japan's Nikkei fell 0.4% and my account grew 2.4%",
+        "title_zh": "日经指数跌0.4%，我的账户增加2.4%的一周"
       }
     ]
   },
   "note": [
+    {
+      "date": "2026-12-27",
+      "title": "大納会は12月30日。年末年始に決めごとが無い僕が、それでも毎日口座を見る理由",
+      "url": "https://note.com/capitallogs/n/n4034a1f8b208",
+      "image": "https://assets.st-note.com/production/uploads/images/356133114/rectangle_large_type_2_d672861d33f4d9839c23f16602ee3ffd.png"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "東京の物価は3.1%上昇。値上げした僕の店が、常連さんに一品を足す理由",
+      "url": "https://note.com/capitallogs/n/n83b2d59e713d",
+      "image": "https://assets.st-note.com/production/uploads/images/356131468/rectangle_large_type_2_05f2ba99e8473df971c0675e41365410.png"
+    },
     {
       "date": "2026-12-26",
       "title": "米中の貿易休戦は2027年の7月10日まで。トランプ政権と中国の約束が変わる時代に、店とシェアオフィスの計画へ入れる3つの日付",
@@ -652,15 +664,15 @@
     }
   ],
   "diary": {
-    "date": "2026-12-25（金）",
-    "place": "六本木",
-    "title": "妻のミルフィーユと、IMAXの『デューン』",
-    "text": "双子の幼児教室が最後の日で、先生にお礼を伝えた。おばと祖母と六本木で食事をし、ジムへ。夜は妻が買ってきたミルフィーユを家族で食べ、『デューン PART3』をIMAXで観た。",
+    "date": "2026-12-26（土）",
+    "place": "軽井沢",
+    "title": "矢ヶ崎公園の雪遊び。1人で双子を連れてこられた日",
+    "text": "双子と3人で車で軽井沢へ。矢ヶ崎公園でスコップで雪を掘り、だれかの作った雪だるまと遊んだ。1人で連れてこられたことが、すごく嬉しかった。",
     "image": "",
     "url": "https://x.com/capitallogs"
   },
   "media": {
-    "updated": "2026-12-26 20:10",
+    "updated": "2026-12-27 22:33",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -668,7 +680,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 204,
+        "count": 205,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -676,7 +688,7 @@
         "name": "X English",
         "handle": "@YUKICAPITALen",
         "url": "https://x.com/YUKICAPITALen",
-        "count": 141,
+        "count": 142,
         "name_en": "X English",
         "name_zh": "X 英文"
       },
@@ -703,50 +715,49 @@
           "name": "X 日本語",
           "name_en": "X Japanese",
           "name_zh": "X 日文",
-          "d7": 16412,
-          "d28": 144255
+          "d7": 21163,
+          "d28": 145063
         },
         {
           "name": "X English",
           "name_en": "X English",
           "name_zh": "X 英文",
-          "d7": 5241,
-          "d28": 30359
+          "d7": 5996,
+          "d28": 30261
         },
         {
           "name": "X 中文",
           "name_en": "X Chinese",
           "name_zh": "X 中文",
-          "d7": 3583,
-          "d28": 19821
+          "d7": 4103,
+          "d28": 19755
         },
         {
           "name": "note",
           "name_en": "note",
           "name_zh": "note",
-          "d7": 1393,
-          "d28": 7598
+          "d7": 1552,
+          "d28": 7741
         },
         {
           "name": "サイト",
           "name_en": "Site",
           "name_zh": "网站",
-          "d7": 85,
-          "d28": 325
+          "d7": 90,
+          "d28": 335
         }
       ],
-      "total_d7": 26714,
-      "total_d28": 202358
+      "total_d7": 32904,
+      "total_d28": 203155
     },
     "site": {
-      "visits_24h": 9,
-      "pv_24h": 12,
-      "visits_7d": 70,
-      "at": "2026-12-26 20:10"
+      "visits_24h": 5,
+      "pv_24h": 5,
+      "visits_7d": 74,
+      "at": "2026-12-27 22:33"
     },
     "daily": {
       "dates": [
-        "2026-11-29",
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
@@ -773,10 +784,10 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ],
       "x_ja": [
-        4926,
         5136,
         3796,
         4639,
@@ -803,10 +814,10 @@
         2661,
         2569,
         2751,
-        524
+        4509,
+        1749
       ],
       "x_en": [
-        1140,
         1691,
         1137,
         1196,
@@ -833,10 +844,10 @@
         940,
         844,
         1244,
-        166
+        930,
+        278
       ],
       "x_zh": [
-        770,
         926,
         962,
         620,
@@ -863,10 +874,10 @@
         702,
         501,
         584,
-        84
+        662,
+        126
       ],
       "note": [
-        117,
         119,
         255,
         307,
@@ -892,26 +903,27 @@
         202,
         270,
         227,
-        90,
-        null
+        148,
+        214,
+        161
       ]
     },
     "today": {
-      "date": "2026-12-26",
-      "x_ja": 524,
-      "x_en": 166,
-      "x_zh": 84,
-      "note": null,
-      "site_visits_24h": 9,
-      "site_pv_24h": 12,
-      "at": "2026-12-26 20:10"
+      "date": "2026-12-27",
+      "x_ja": 1749,
+      "x_en": 278,
+      "x_zh": 126,
+      "note": 161,
+      "site_visits_24h": 5,
+      "site_pv_24h": 5,
+      "at": "2026-12-27 22:33"
     },
     "intraday": [
       {
-        "at": "2026-12-26 20:10",
-        "x": 774,
-        "site_pv_24h": 12,
-        "site_visits_24h": 9
+        "at": "2026-12-27 22:33",
+        "x": 2153,
+        "site_pv_24h": 5,
+        "site_visits_24h": 5
       }
     ]
   },
