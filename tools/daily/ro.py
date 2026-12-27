@@ -71,6 +71,8 @@ elif c=='done':
     # 12/19：シリーズは引用のつながり18本の証拠が無いと済にしない／失敗・欠けは本人へ報告済みでないと済にしない
     if k=='series' and not ev.startswith('対象外（'):
         _f=W+'series_new.txt'; _l=[x.split() for x in open(_f).read().splitlines() if x.strip()] if os.path.exists(_f) else []
+        _k=[(x[0],x[1]) for x in _l if len(x)==3]; _u=[x[2] for x in _l if len(x)==3]
+        if len(set(_k))!=len(_k) or len(set(_u))!=len(_u): sys.exit('STOP: series_new.txt に同じ番号か同じ URL が2行ある（#592）')
         if len([x for x in _l if len(x)==3 and '/status/' in x[2]])<18: sys.exit('STOP: series は series_new.txt に引用でつないだ18本（言語 番号 URL）が要る。IFTTT で出さない')
     # 12/27 #592 対策333：引用の二重投稿。from: 検索で3言語の本数を数え「重複0件」、重複があれば本人へ報告してから
     if k=='series' and not ev.startswith('対象外（') and not re.search(r'重複\s*0\s*件|重複.*報告済\s*\d{1,2}:\d{2}',ev): sys.exit('STOP: series は from: 検索で題ごとの本数を数え「重複0件」と書く。重複があれば本人へ報告して「重複N本・報告済 HH:MM」（#592）')

@@ -46,6 +46,10 @@ if '記録係.*訪問者' not in open(os.path.join(D,'ro.py'),encoding='utf-8').
 if '#585' not in open(os.path.join(D,'design_check.py'),encoding='utf-8').read(): ng.append('#585 design_check.py のサイト資料の止めが消えている')
 # 引用の二重投稿（#592）・note の出典（#594）
 if '#592' not in open(os.path.join(D,'ro.py'),encoding='utf-8').read(): ng.append('#592 ro.py series の重複の止めが消えている')
+_q=open(os.path.join(D,'mkq.py'),encoding='utf-8').read()
+for _w in ("if(localStorage.getItem(K('sent')))return","if(N>2&&!localStorage.getItem(KP)","localStorage.setItem(K('sent')","if(m.size===1)"):
+    if _w not in _q: ng.append('#592 mkq.py の二重送信の止めが消えている：'+_w)
+if 0<=_q.find('bt.click()')<_q.find("localStorage.setItem(K('sent')"): ng.append('#592 mkq.py が印を付ける前に送信を押している')
 if '#594' not in open(os.path.join(D,'design_check.py'),encoding='utf-8').read(): ng.append('#594 design_check.py の note の出典の止めが消えている')
 # 本人が恒久で禁じた一文（#589・対策330）：gate.py と arg.py の止めが残り、実物3本を拾うか
 for _f in ('gate.py','arg.py'):

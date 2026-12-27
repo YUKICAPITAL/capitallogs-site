@@ -5,7 +5,7 @@ W='/home/claude/work/'
 l,n,rid=sys.argv[1],sys.argv[2],sys.argv[3]
 kind=[p.get('kind','') for p in json.load(open(W+'ja.json')) if str(p['n'])==n]
 if kind and kind[0]=='シリーズ':
-    sys.exit('STOP: #'+n+' はシリーズ。IFTTT で出してはいけない。今すぐ本人へ報告し（SendUserMessage）、本人の許可を得て削除→mk2/mkq で出し直す')
+    sys.exit('STOP: #'+n+' はシリーズ。IFTTT で出してはいけない。今すぐ本人へ報告し（SendUserMessage）、本人の許可を得て削除→mkq.py で出し直す')
 if n in ('N1','N2') and not os.path.exists(W+'note_pub_'+n+'.txt'):
     sys.exit('STOP: '+n+' を note の公開確認の前に出した。今すぐ本人へ報告する（対策276）')
 if kind and kind[0]=='資本移動' and n=='1' and not os.path.exists(W+'img_1.txt'):
