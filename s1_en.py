@@ -1,0 +1,65 @@
+A=dict(title="Japan's winter bonus hit a record 1,049,991 yen on average. Have December sales at department stores and convenience stores risen with it? Seven years lined up and calculated",
+lead=["The winter bonus at Japan's large companies came to an average of 1,049,991 yen. The figure is from the final tally released by the business federation Keidanren on December 25, 2026, and is 4.49% higher than a year earlier. It is the highest since 1981, when comparable records begin.",
+ "It is often said that when bonuses rise, the shops get lively at the end of the year. So in past Decembers, have sales at department stores and convenience stores really grown together with bonuses?",
+ "This article lines up the seven years from 2019 to 2025 and compares the directions. It then calculates how much December sales would move if a given share of this year's added bonus went to department stores."],
+tldr=["In four of the seven years, the winter bonus and December department store sales moved in the same direction. In 2025, when bonuses rose 8.57%, December sales at department stores fell 1.1%.",
+ "What pulled sales down in 2025 was duty-free sales to visitors from overseas, down 17.1%. Sales to customers in Japan rose 0.6%, the same width as in 2024, when bonuses rose 2.11%.",
+ "By my calculation, bonuses for the roughly 946,000 people in the tally rose by about 42.7 billion yen in total. Even if 10% of that went to department stores, it would lift December sales by only about 0.7%."],
+secs=[
+ ("The question and the background",[
+  "Keidanren's tally is an average of 170 large companies. Manufacturers averaged 1,079,111 yen, up 2.10%, and non-manufacturers 992,846 yen, up 10.75%. Construction reached 2,158,100 yen, up nearly 60% in a year. Eleven industries passed the 1 million yen mark.",
+  "When this number comes out, more people voice hopes for year-end spending. The logic is easy to follow. If take-home pay rises, people will probably spend more on gifts, New Year's food and winter clothes.",
+  "But where the added money goes is not settled. It may go into savings, or disappear into bills that have risen with prices. Without looking at the numbers in the shops, we cannot tell whether wallets have opened."]),
+ ("Data and method",[
+  "For winter bonuses I used Keidanren's final tallies. For department stores I look at nationwide sales published monthly by the Japan Department Stores Association, using the year-on-year change adjusted for the number of stores. For convenience stores I took figures from articles reporting the data of the Japan Franchise Association.",
+  "Existing-store sales compare only shops that were also open a year earlier. Duty-free sales are purchases made by visitors from overseas without consumption tax. Both are used to separate out changes in store numbers and waves of travelers.",
+  "TABLE1",
+  "Department store sales in December 2025 were 654.2 billion yen. Compared with 640.4 billion yen in 2019, they grew only 2.2% in six years. Over the same period, the average winter bonus grew 5.6%."]),
+ ("Result 1: the same direction in four years out of seven",[
+  "I put the two year-on-year changes on one chart.",
+  "FIG1",
+  "They moved the same way in 2020, 2022, 2023 and 2024. In 2020 both bonuses and sales dropped sharply because of the pandemic. In the other three years both rose.",
+  "They split three times. In 2019 bonuses rose while department stores fell 5.0%. The consumption tax had gone up that October, and the fall is explained by the many people who had done their shopping ahead of it. In 2021 it was the reverse: bonuses fell 5.16%, yet sales recovered by 8.8%.",
+  "Then came 2025. Bonuses grew by a large 8.57%, yet December at department stores fell 1.1%. The year with the highest hopes turned out to be the one that met them least.",
+  "Calculated from the seven years, the correlation coefficient, which shows how closely two things move together, was 0.36. Closer to 1 means moving together, and 0 means no visible link. There seems to be a weak relationship, but with as few as seven years it cannot be told apart from chance."]),
+ ("Result 2: customers in Japan alone, up 0.6% two years in a row",[
+  "The fall in 2025 had another cause. Split sales into customers in Japan and duty-free, and the view changes.",
+  "TABLE2",
+  "Duty-free sales rose 31.1% in 2024 and then fell 17.1% in 2025. What moved the overall change was the rise and fall of people coming from overseas, more than the people who receive bonuses.",
+  "Narrowed to customers in Japan, both 2024 and 2025 were up 0.6%. Bonuses grew 2.11% and 8.57%, about a fourfold difference. Even so, the increase in the shops was the same.",
+  "At a time when prices are rising, a 0.6% gain most likely means that the amount people bought was lower. At least in December at department stores, the added bonus has not appeared in a visible form."]),
+ ("Result 3: at convenience stores, each payment grew",[
+  "Convenience stores are closer to daily life. Existing-store sales rose 3.8% in December 2022 but fell 1.2% in December 2024. Much of that fall was a reaction to heavy ticket sales the year before.",
+  "For December 2025 I could not confirm the association's total. Among existing stores of the three big chains, Lawson rose 4.1%, Seven-Eleven 1.9% and FamilyMart 0.5%.",
+  "What catches the eye is spending per visit. The amount paid in one purchase rose from 757.1 yen in December 2024 to 775.3 yen in December 2025. That is up 2.4%, reported as the highest for any month.",
+  "But it is too early to call this proof that wallets opened. If the price of the same rice ball goes up, spending per visit rises even when people buy the same number. This figure alone cannot separate price increases from buying more."]),
+ ("Sensitivity: what share of the increase goes to department stores",[
+  "This year's bonus rose by 45,150 yen per person. The tally covers about 946,000 people, so multiplying gives about 42.7 billion yen. I treat it as close to the maximum, before tax and social insurance are taken out.",
+  "What share of this is spent at department stores in December? I set three cases, 5%, 10% and 20%, and compared them with sales of 654.2 billion yen in December 2025.",
+  "TABLE3",
+  "FIG2",
+  "Even assuming 10%, the lift is only 0.65%. It takes the high assumption of 20% to reach 1.3%. Measured in take-home pay after tax and the like, the effect would be another 20% to 30% smaller.",
+  "I also moved the period. Leaving out 2020 and 2021, the years most affected by the pandemic, the correlation drops to 0.05. Leaving out 2019, with its tax effect, gives 0.39, little different. Much of the reason the two looked linked was that both fell together in 2020."]),
+ ("Discussion: why the average does not reach the shop floor",[
+  "Three reasons are possible. The first is how narrow the group is. The 946,000 people at 170 companies are a small part of those who work in Japan. People at small firms, and those whose jobs pay no bonus, are not in this average.",
+  "The second is that the way people choose shops has changed. Gifts and winter clothes can now be ordered from home. Even if December at department stores does not move, spending has risen if the money is used somewhere else.",
+  "The third is probably prices. Some households use the bonus to cover the higher cost of food and electricity. That is hard to call an increase in shopping.",
+  "There is an opposite view: that sales avoided a fall, at up 0.6%, thanks to bonuses. Had bonuses not grown, sales to customers in Japan might have dropped further. We cannot compare with a year that did not happen, so the method here cannot rule this out.",
+  "The limits should be stated too. I used only seven years, and left out other shops, travel and online stores. Bonuses are mostly paid in early December, but the money may be spent in the New Year sales in January."]),
+ ("Conclusion",[
+  "December at department stores has not reliably grown in years when the winter bonus rose. The two moved the same way in four years out of seven, and 2025, the year of high hopes, missed.",
+  "What has moved sales greatly was the rise and fall of visitors from overseas, more than bonuses at home. All of this year's increase adds up to about 42.7 billion yen, and a tenth of it comes to about 0.7%.",
+  "The answer can be checked in late January 2027, when department store sales for December 2026 are released. If growth among customers in Japan clearly passes 0.6% and nears 2%, it would be fair to revise the view and say that bonuses reached the shop floor."]),
+ ("How I see it",[
+  "I run a restaurant. Reading the headline of an average above 1 million yen, I could not quickly picture my own sales going up. At my place too, the amount per person has risen while the number of people coming has fallen.",
+  "So for my own restaurant I look at spending per person and the number of customers separately. In a month when only spending per person rises, it may just be price increases showing in the numbers. Only when the number of people rises with it can I say that the restaurant is being chosen.",
+  "For the New Year's food we make at the end of the year, I will not raise the number by counting on other people's bonuses. We make the number ordered plus the number of staff. The order book in front of me tells me about December at my restaurant far more accurately than a large average."])],
+tables={'TABLE1':(['Year','Average winter bonus','Change','Department stores, December','Convenience stores, December (existing)'],[
+  ['2019','951,411 yen','+1.77%','−5.0%','–'],['2020','865,621 yen','−9.02%','−13.7%','–'],['2021','820,955 yen','−5.16%','+8.8%','–'],
+  ['2022','894,179 yen','+8.92%','+4.0%','+3.8%'],['2023','906,413 yen','+1.37%','+5.4%','–'],['2024','925,545 yen','+2.11%','+2.8%','−1.2%'],
+  ['2025','1,004,841 yen','+8.57%','−1.1%','Total not confirmed'],['2026','1,049,991 yen','+4.49%','Due in January','Due in January']]),
+ 'TABLE2':(['Department stores, December','2024','2025'],[['Overall','+2.8%','−1.1%'],['Customers in Japan','+0.6%','+0.6%'],['Duty-free','+31.1%','−17.1%'],['(Reference) winter bonus','+2.11%','+8.57%']]),
+ 'TABLE3':(['Share going to department stores','Amount','Lift to December sales'],[['5%','About 2.1 billion yen','+0.33%'],['10%','About 4.3 billion yen','+0.65%'],['20%','About 8.5 billion yen','+1.31%']])},
+figcap={'FIG1':'Figure 1. Year-on-year change in the winter bonus and in December department store sales (%, 2019 to 2025; department stores adjusted for store numbers)',
+ 'FIG2':"Figure 2. Lift to December sales if the added bonus goes to department stores (%, the author's estimate applying each share to about 42.7 billion yen, before tax)"},
+credit="Charts by YUKI CAPITAL. The correlation, the total of added bonuses and the lift to sales are the author's calculations. This article is the author's own record and is not investment advice.")

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:35",
+  "updated": "2026-12-27T23:10",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -482,6 +482,12 @@
     ]
   },
   "note": [
+    {
+      "date": "2026-12-27",
+      "title": "TITLE: 半導体株指数が1日で4.57%安。規制の見出しが出た日に、僕が口座で何もしない理由",
+      "url": "https://note.com/capitallogs/n/nf183f4589144",
+      "image": "https://assets.st-note.com/production/uploads/images/356814693/rectangle_large_type_2_c9ef769a299b92322f1b30f13f453fd0.png"
+    },
     {
       "date": "2026-12-27",
       "title": "大納会は12月30日。年末年始に決めごとが無い僕が、それでも毎日口座を見る理由",
@@ -1656,6 +1662,54 @@
     }
   ],
   "articles": [
+    {
+      "slug": "winter-bonus-record-department-store-december-sales",
+      "date": "2026-12-27",
+      "image": "images/articles/winter-bonus-record-department-store-december-sales/photo.jpg",
+      "category": "経済",
+      "category_en": "Economy",
+      "category_zh": "经济",
+      "tags": [
+        "economy",
+        "business",
+        "finance"
+      ],
+      "title": "冬のボーナスは平均104万9,991円で過去最高。百貨店とコンビニの12月の売上は、一緒に伸びてきたのか――7年分を並べて計算する",
+      "lead": "大手企業の冬のボーナスが、平均で104万9,991円になった。経団連が2026年12月25日に出した最終集計の数字で、前の年より4.49%多い。比べられる1981年以降で、いちばん高い金額になる。 ボーナスが増えれば、年末の売り場はにぎわうと言われる。では、過去の12月に、百貨店とコンビニの売上は本当に一緒に伸びてきたのだろうか。 本稿では、2019年から2025年までの7年分を並べて向きを比べる。そのうえで、ことし増えたボーナスのうち何%が百貨店に回れば、12月の売上がどれだけ動くのかを計算する。",
+      "title_en": "Japan's winter bonus hit a record 1,049,991 yen on average. Have December sales at department stores and convenience stores risen with it? Seven years lined up and calculated",
+      "lead_en": "The winter bonus at Japan's large companies came to an average of 1,049,991 yen. The figure is from the final tally released by the business federation Keidanren on December 25, 2026, and is 4.49% higher than a year earlier. It is the highest since 1981, when comparable records begin. It is often said that when bonuses rise, the shops get lively at the end of the year. So in past Decembers, have sales at department stores and convenience stores really grown together with bonuses? This article lines up the seven years from 2019 to 2025 and compares the directions. It then calculates how much December sales would move if a given share of this year's added bonus went to department stores.",
+      "title_zh": "日本冬季奖金平均104万9,991日元，创历史新高。百货店和便利店12月的销售额，有没有一起增长？把7年的数字排在一起计算",
+      "lead_zh": "日本大企业的冬季奖金，平均达到104万9,991日元。这是经团联在2026年12月25日公布的最终统计，比前一年多4.49%，是可以比较的1981年以来的最高金额。 人们常说，奖金增加，年末的卖场就会热闹。那么在过去的12月，百货店和便利店的销售额，真的和奖金一起增长了吗？ 本文把2019年到2025年的7年排在一起，比较变动的方向。然后计算，今年增加的奖金里有百分之几流向百货店，12月的销售额会动多少。",
+      "photo_credit": {
+        "user": "ayumikubo",
+        "id": "aX0GEJZG4GI",
+        "url": "https://unsplash.com/photos/aX0GEJZG4GI"
+      }
+    },
+    {
+      "slug": "government-system-outage-breach-fujitsu-ntt-data-stock",
+      "date": "2026-12-27",
+      "image": "images/articles/government-system-outage-breach-fujitsu-ntt-data-stock/photo.jpg",
+      "category": "サイバーセキュリティ",
+      "category_en": "Cybersecurity",
+      "category_zh": "网络安全",
+      "tags": [
+        "cyber",
+        "markets",
+        "tech"
+      ],
+      "title": "行政システムの障害や漏えいの後、富士通とNTTデータの株はどう動いたのか――6つの例を、翌日と1か月後で日経平均と比べる",
+      "lead": "マイナンバーカードを使う行政の申請サービスで、約30万人分の情報が漏えいした可能性がある。デジタル庁は2026年12月19日に異常を見つけてサービスを止め、25日に公表した。マイナンバーは約9,000人分、口座の番号は約1.1万人分が含まれるという。 こうした出来事が起きると、システムを作った会社の株は大きく下がると思われやすい。では、過去の障害や漏えいの後、実際に株価はどう動いたのだろうか。 本稿では、国や自治体のシステムを多く手がける富士通とNTTデータの、2019年から2023年までの6つの例を調べる。なお、今回のサービスを受託した会社の名前は、確認できた範囲で公表されていない。ここで扱う2社を、今回の件と結びつけるものではない。",
+      "title_en": "After failures and leaks in Japan's government systems, how did Fujitsu and NTT Data shares move? Six cases compared with the Nikkei, the next day and a month later",
+      "lead_en": "Information on about 300,000 people may have leaked from a Japanese government application service that uses the national ID card. The Digital Agency found something abnormal on December 19, 2026, stopped the service, and made it public on the 25th. National ID numbers of about 9,000 people and bank account numbers of about 11,000 are said to be included. When something like this happens, people tend to assume that shares in the company that built the system will fall sharply. So how did share prices really move after past failures and leaks? This article examines six cases from 2019 to 2023 at Fujitsu and NTT Data, which handle many systems for the national and local governments. The name of the company contracted for the service in the present case has not been made public, as far as I could confirm. Nothing here links these two companies to it.",
+      "title_zh": "日本政府系统发生故障或泄露之后，富士通和NTT数据的股价怎么动？把6个例子的次日和1个月后，与日经指数比较",
+      "lead_zh": "使用日本个人编号卡的一项行政申请服务，可能泄露了约30万人的信息。数字厅在2026年12月19日发现异常并停止服务，25日对外公布。据说其中包括约9,000人的个人编号，以及约1.1万人的银行账号。 发生这样的事，人们容易认为做系统的公司股价会大跌。那么，在过去的故障和泄露之后，股价实际上是怎么动的？ 本文调查承接很多日本中央和地方政府系统的富士通和NTT数据，从2019年到2023年的6个例子。另外，这次服务的承接公司名称，在能确认的范围内没有公布。本文并不把这2家公司和这次的事联系在一起。",
+      "photo_credit": {
+        "user": "kirill2020",
+        "id": "eVWWr6nmDf8",
+        "url": "https://unsplash.com/photos/eVWWr6nmDf8"
+      }
+    },
     {
       "slug": "junglia-first-year-loss-usj-huis-ten-bosch-profit-year",
       "date": "2026-12-26",
