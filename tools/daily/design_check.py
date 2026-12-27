@@ -42,6 +42,9 @@ def site_src_ng(path,today):
     if not os.path.exists(path): return 'site_src.md が無い（サイト2本の資料を承認①の前に集める）'
     s=open(path,encoding='utf-8').read(); n=len(set(re.findall(r'https?://[^\s）)」]+',s)))
     if n<10: return f'site_src.md の出典 URL が {n} 件（2本で10件以上）'
+    # 12/27 #594 対策334：note 2本の出典も承認①の前に。「## note」の節に URL 2件以上
+    _n=re.search(r'^##[^\n]*note.*?(?=^## |\Z)',s,re.M|re.S|re.I)
+    if not _n or len(set(re.findall(r'https?://[^\s）)」]+',_n.group(0))))<2: return '#594 site_src.md に「## note」の節（note 2本で使う事実と出典 URL 2件以上）が無い'
     m=datetime.datetime.fromtimestamp(os.path.getmtime(path),datetime.timezone.utc)+datetime.timedelta(hours=9)
     if m.strftime('%Y-%m-%d')!=today: return 'site_src.md が当日の版ではない'
     return ''

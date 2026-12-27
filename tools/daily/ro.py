@@ -72,6 +72,8 @@ elif c=='done':
     if k=='series' and not ev.startswith('対象外（'):
         _f=W+'series_new.txt'; _l=[x.split() for x in open(_f).read().splitlines() if x.strip()] if os.path.exists(_f) else []
         if len([x for x in _l if len(x)==3 and '/status/' in x[2]])<18: sys.exit('STOP: series は series_new.txt に引用でつないだ18本（言語 番号 URL）が要る。IFTTT で出さない')
+    # 12/27 #592 対策333：引用の二重投稿。from: 検索で3言語の本数を数え「重複0件」、重複があれば本人へ報告してから
+    if k=='series' and not ev.startswith('対象外（') and not re.search(r'重複\s*0\s*件|重複.*報告済\s*\d{1,2}:\d{2}',ev): sys.exit('STOP: series は from: 検索で題ごとの本数を数え「重複0件」と書く。重複があれば本人へ報告して「重複N本・報告済 HH:MM」（#592）')
     if re.search(r'失敗|欠け|できず|未了',ev) and not re.search(r'報告済\s*\d{1,2}:\d{2}',ev): sys.exit('STOP: 失敗・欠けを書くなら、先に SendUserMessage で本人へ伝え「報告済 HH:MM」を添える（12/19）')
     if k=='site_src' and not ev.startswith('対象外（'):
         p=W+'site_src.md'; n=len(set(re.findall(r'https?://[^\s）)」]+',open(p,encoding='utf-8').read()))) if os.path.exists(p) else 0
