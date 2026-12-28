@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:10",
+  "updated": "2026-12-28T21:38",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -16,38 +16,38 @@
     "note": "https://note.com/capitallogs"
   },
   "capital": {
-    "date": "2026-12-25",
-    "label": "12.25（金）",
-    "total": 381905891,
-    "diff": -208225,
-    "diff_pct": -0.05,
-    "unreal": 46759428,
-    "unreal_pct": 14.08,
+    "date": "2026-12-28",
+    "label": "12.28（月）",
+    "total": 384531021,
+    "diff": 2625130,
+    "diff_pct": 0.69,
+    "unreal": 49384558,
+    "unreal_pct": 14.87,
     "cash": 3017738,
-    "cash_pct": 0.79,
+    "cash_pct": 0.78,
     "trade": "売買なし",
     "alloc": [
       {
         "name": "国内株",
-        "pct": 43.79,
+        "pct": 44.01,
         "name_en": "JP stocks",
         "name_zh": "日本股票"
       },
       {
         "name": "投信",
-        "pct": 27.46,
+        "pct": 27.42,
         "name_en": "Funds",
         "name_zh": "基金"
       },
       {
         "name": "外国株",
-        "pct": 27.95,
+        "pct": 27.79,
         "name_en": "Foreign stocks",
         "name_zh": "海外股票"
       },
       {
         "name": "現金",
-        "pct": 0.79,
+        "pct": 0.78,
         "name_en": "Cash",
         "name_zh": "现金"
       }
@@ -240,10 +240,14 @@
       {
         "date": "2026-12-25",
         "total": 381905891
+      },
+      {
+        "date": "2026-12-28",
+        "total": 384531021
       }
     ],
-    "label_en": "Dec 25 Fri",
-    "label_zh": "12.25 周五",
+    "label_en": "Dec 28 Mon",
+    "label_zh": "12.28 周一",
     "trade_en": "No trades",
     "trade_zh": "无交易",
     "week": {
@@ -285,7 +289,7 @@
     {
       "title": "三井住友FG を買い増し",
       "rule": "3,000円をしっかり割ったら",
-      "now": "2,945円（12/25）",
+      "now": "2,977円（12/28）",
       "status": "3,000円を下回る。売買なし",
       "title_en": "Add SMFG (8316)",
       "rule_en": "if it clearly breaks below ¥3,000",
@@ -293,8 +297,8 @@
       "title_zh": "加仓三井住友FG",
       "rule_zh": "明确跌破3,000日元时",
       "status_zh": "低于3,000日元；未交易",
-      "now_en": "¥2,945 (Dec 25)",
-      "now_zh": "2,945日元（12/25）"
+      "now_en": "¥2,977 (Dec 28)",
+      "now_zh": "2,977日元（12/28）"
     },
     {
       "title": "SpaceX の積み立て",
@@ -424,64 +428,70 @@
     }
   ],
   "posts": {
-    "date": "2026-12-27",
-    "count": 18,
+    "date": "2026-12-28",
+    "count": 27,
     "items": [
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.27",
-        "kind": "長文",
-        "kind_en": "Essay",
-        "kind_zh": "长文",
-        "title": "双子と3人で軽井沢へ。不安だった僕が車を出した日",
-        "title_en": "To Karuizawa with my twins, just the 3 of us. The day I was uneasy and drove anyway",
-        "title_zh": "和双胞胎3个人去轻井泽。不安的我把车开出去的那天"
+        "time": "12.28",
+        "kind": "判断枠",
+        "kind_en": "Decision",
+        "kind_zh": "判断",
+        "title": "初心者3人に、教える人は1人。先生に頼んだ理由",
+        "title_en": "3 beginners and 1 person who can teach. Why I asked the teachers",
+        "title_zh": "初学者3人，能教的1人。我拜托老师的理由"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.27",
+        "time": "12.28",
         "kind": "日記",
         "kind_en": "Diary",
         "kind_zh": "日记",
-        "title": "矢ヶ崎公園の雪遊び。1人で双子を連れてこられた日",
-        "title_en": "Playing in the snow at Yagasaki Park. The day I managed to bring my twins on my own",
-        "title_zh": "矢崎公园的玩雪。1个人把双胞胎带来的那天"
+        "title": "雪の斜面を双子を抱えて登る。受け止める妻",
+        "title_en": "Carrying the twins up a snowy slope. My wife caught them below",
+        "title_zh": "抱着双胞胎登上雪坡。妻子在下面接住"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.27",
-        "kind": "シリーズ",
-        "kind_en": "Series",
-        "kind_zh": "系列",
-        "title": "帝国ホテルの始まり。渋沢栄一が19年続けた仕事",
-        "title_en": "How Tokyo's Imperial Hotel began, and the work Eiichi Shibusawa kept up for 19 years",
-        "title_zh": "东京帝国酒店的开端。涩泽荣一持续了19年的工作"
+        "time": "12.28",
+        "kind": "長文",
+        "kind_en": "Essay",
+        "kind_zh": "长文",
+        "title": "軽井沢プリンスの初レッスン。怖がる次男の上手な体",
+        "title_en": "First ski lesson in Karuizawa. The careful son who used his body well",
+        "title_zh": "轻井泽的第一堂滑雪课。胆小的次子，身体用得好"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.27",
-        "kind": "週間の振り返り",
-        "kind_en": "Weekly review",
-        "kind_zh": "每周回顾",
-        "title": "日経平均は0.4%安、僕の口座は2.4%増えた一週間",
-        "title_en": "A week when Japan's Nikkei fell 0.4% and my account grew 2.4%",
-        "title_zh": "日经指数跌0.4%，我的账户增加2.4%的一周"
+        "time": "12.28",
+        "kind": "ニュース",
+        "kind_en": "News",
+        "kind_zh": "新闻",
+        "title": "三井住友FGとイエス銀行。買い物の良し悪しは国の成長",
+        "title_en": "SMFG and India's Yes Bank. I judge a purchase by the growth of the country",
+        "title_zh": "三井住友与印度Yes银行。买得好不好，看国家的成长"
       }
     ]
   },
   "note": [
+    {
+      "date": "2026-12-28",
+      "title": "大発会からの3日間、日経平均は10年で6回上げて4回下げた。年初も年末も、僕が見る数字を変えない理由",
+      "url": "https://note.com/capitallogs/n/n8418253bd1b5",
+      "image": "https://assets.st-note.com/production/uploads/images/356816100/rectangle_large_type_2_6496c5fb6b1eb5e45b5b96f6cc6b0ac4.png"
+    },
     {
       "date": "2026-12-27",
       "title": "半導体株指数が1日で4.57%安。規制の見出しが出た日に、僕が口座で何もしない理由",
@@ -670,15 +680,15 @@
     }
   ],
   "diary": {
-    "date": "2026-12-26（土）",
+    "date": "2026-12-27（日）",
     "place": "軽井沢",
-    "title": "矢ヶ崎公園の雪遊び。1人で双子を連れてこられた日",
-    "text": "双子と3人で車で軽井沢へ。矢ヶ崎公園でスコップで雪を掘り、だれかの作った雪だるまと遊んだ。1人で連れてこられたことが、すごく嬉しかった。",
+    "title": "雪の斜面を双子を抱えて登る。受け止める妻",
+    "text": "軽井沢プリンスのスキー場で、双子が初めてスキーのレッスンを受けた。終わった後は、抱きかかえて斜面を登り、滑ってくる2人を妻が下で受け止めた。",
     "image": "",
     "url": "https://x.com/capitallogs"
   },
   "media": {
-    "updated": "2026-12-27 22:33",
+    "updated": "2026-12-28 21:39",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -686,7 +696,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 205,
+        "count": 207,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -710,7 +720,7 @@
         "name": "note",
         "handle": "capitallogs",
         "url": "https://note.com/capitallogs",
-        "count": 7,
+        "count": 8,
         "name_en": "note",
         "name_zh": "note"
       }
@@ -721,50 +731,49 @@
           "name": "X 日本語",
           "name_en": "X Japanese",
           "name_zh": "X 日文",
-          "d7": 21163,
-          "d28": 145063
+          "d7": 22257,
+          "d28": 144477
         },
         {
           "name": "X English",
           "name_en": "X English",
           "name_zh": "X 英文",
-          "d7": 5996,
-          "d28": 30261
+          "d7": 6231,
+          "d28": 29613
         },
         {
           "name": "X 中文",
           "name_en": "X Chinese",
           "name_zh": "X 中文",
-          "d7": 4103,
-          "d28": 19755
+          "d7": 4158,
+          "d28": 19760
         },
         {
           "name": "note",
           "name_en": "note",
           "name_zh": "note",
-          "d7": 1552,
-          "d28": 7741
+          "d7": 1394,
+          "d28": 7794
         },
         {
           "name": "サイト",
           "name_en": "Site",
           "name_zh": "网站",
-          "d7": 90,
-          "d28": 335
+          "d7": 79,
+          "d28": 342
         }
       ],
-      "total_d7": 32904,
-      "total_d28": 203155
+      "total_d7": 34119,
+      "total_d28": 201986
     },
     "site": {
-      "visits_24h": 5,
-      "pv_24h": 5,
-      "visits_7d": 74,
-      "at": "2026-12-27 22:33"
+      "visits_24h": 8,
+      "pv_24h": 8,
+      "visits_7d": 65,
+      "at": "2026-12-28 21:39"
     },
     "daily": {
       "dates": [
-        "2026-11-30",
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
@@ -791,10 +800,10 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "x_ja": [
-        5136,
         3796,
         4639,
         5680,
@@ -821,10 +830,10 @@
         2569,
         2751,
         4509,
-        1749
+        5179,
+        1120
       ],
       "x_en": [
-        1691,
         1137,
         1196,
         1187,
@@ -851,10 +860,10 @@
         844,
         1244,
         930,
-        278
+        992,
+        329
       ],
       "x_zh": [
-        926,
         962,
         620,
         721,
@@ -881,10 +890,10 @@
         501,
         584,
         662,
-        126
+        928,
+        129
       ],
       "note": [
-        119,
         255,
         307,
         228,
@@ -911,29 +920,41 @@
         227,
         148,
         214,
-        161
+        215,
+        118
       ]
     },
     "today": {
-      "date": "2026-12-27",
-      "x_ja": 1749,
-      "x_en": 278,
-      "x_zh": 126,
-      "note": 161,
-      "site_visits_24h": 5,
-      "site_pv_24h": 5,
-      "at": "2026-12-27 22:33"
+      "date": "2026-12-28",
+      "x_ja": 1120,
+      "x_en": 329,
+      "x_zh": 129,
+      "note": 118,
+      "site_visits_24h": 8,
+      "site_pv_24h": 8,
+      "at": "2026-12-28 21:39"
     },
     "intraday": [
       {
-        "at": "2026-12-27 22:33",
-        "x": 2153,
-        "site_pv_24h": 5,
-        "site_visits_24h": 5
+        "at": "2026-12-28 21:39",
+        "x": 1578,
+        "site_pv_24h": 8,
+        "site_visits_24h": 8
       }
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-28",
+      "label": "12.28（月）",
+      "label_en": "Dec 28 Mon",
+      "label_zh": "12.28 周一",
+      "total": 384531021,
+      "diff_pct": 0.69,
+      "memo": "27本×3言語 ｜ 売買なし ｜ note 2本 ｜ 記事 2本",
+      "memo_en": "27 posts x 3 languages ｜ No trades ｜ 2 notes ｜ 2 articles",
+      "memo_zh": "27条×3种语言 ｜ 无交易 ｜ note 2篇 ｜ 文章 2篇"
+    },
     {
       "date": "2026-12-25",
       "label": "12.25（金）",
