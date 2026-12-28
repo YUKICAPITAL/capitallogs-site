@@ -53,6 +53,8 @@ elif c=='done':
     if k not in dict(ITEMS) and k not in ('x_weekly','note_pv','profile','weekly_report'): sys.exit('STOP: 無い項目 '+k)  # 12/21：曜日の作業は表に出さないが、当日に済ませたら証拠を記録できる（selfcheck #524 が見る）
     if len(ev)<8: sys.exit('STOP: 証拠が短い（URL・件数・時刻を書く）')
     if k=='img1' and not ev.startswith('対象外（') and not os.path.exists('/home/claude/work/img_1.txt'): sys.exit('STOP: img_1.txt が無い。graph.py を先に（土日祝・お休みの日は「対象外（土日祝の資本枠）」）')
+    # 12/28 #599 対策335：画像が本番で開く（200）のを Chrome で見てから済に。push だけでは IFTTT が 404 で失敗する
+    if k=='img1' and not ev.startswith('対象外（') and not re.search(r'\b200\b',ev): sys.exit('STOP: img1 は画像の URL を Chrome で開き「200」を確かめて書く（#599）')
     # 12/6 対策297：朝の確認は中身の証拠が無いと済にできない
     if k=='reply' and not re.search(r'to:|status/',ev): sys.exit('STOP: reply は to: 検索の結果（件数・時刻）か送った返信の status URL を書く')
     # 12/7 #523：返信は「送った」か「返信なし」でなければ済にしない（承認待ちのまま投稿に進まない）

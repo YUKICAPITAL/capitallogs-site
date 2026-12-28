@@ -55,6 +55,9 @@ if '#594' not in open(os.path.join(D,'design_check.py'),encoding='utf-8').read()
 for _f in ('gate.py','arg.py'):
     _s=open(os.path.join(D,_f),encoding='utf-8').read()
     if '#589' not in _s or '全公開している' not in _s or 'Every day I publish my total assets' not in _s or '每天公开' not in _s: ng.append('#589 '+_f+' の禁止の一文の止めが消えている')
+# #1 の画像が本番で開く前に出さない（#599・対策335）
+for _f in ('ro.py','arg.py'):
+    if '#599' not in open(os.path.join(D,_f),encoding='utf-8').read(): ng.append('#599 '+_f+' の画像 200 の止めが消えている')
 # 採番（#532）：nextnum.py が動くか
 r=subprocess.run(['python3',os.path.join(D,'nextnum.py')],capture_output=True,text=True)
 if r.returncode or '次は #' not in r.stdout: ng.append('#532 nextnum.py が番号を出さない')

@@ -15,6 +15,12 @@ if n=='1' and _k and _k[0]=='資本移動':   # 平日の資本移動だけ。�
     if not u.startswith('https://') or not os.path.exists(png) or os.system('cd /home/claude/work/site && git ls-files --error-unmatch images/capital/'+u.rsplit('/',1)[-1]+' >/dev/null 2>&1') or os.popen('cd /home/claude/work/site && git rev-list --count @{u}..HEAD 2>/dev/null').read().strip()!='0':
         sys.exit('STOP: #1 は総金融資産の推移グラフ画像つき。python3 tools/graph.py で画像を作り、サイトの commit に入れて push してから。IFTTT は post_new_tweet_with_image（対策279）')
     if CHECK: print('#1 画像 OK'); sys.exit(0)
+    # 12/28 #599 対策335：画像が本番で開くのを確かめた記録（ro.py img1 の証拠に 200）が無ければ出さない
+    if not CHECK:
+        try: _i=str(json.load(open('/home/claude/work/ro.json')).get('img1') or '')
+        except Exception: _i=''
+        import re as _re
+        if not _re.search(r'\b200\b',_i): sys.exit('STOP: #1 の画像が本番で 200 になるのを Chrome で確かめ、ro.py done img1 に「URL 200 HH:MM」を書いてから（#599）')
     sys.stderr.write('★ #1 は post_new_tweet_with_image／photo_url='+u+'\n')
 # 対策287：③の出口の関所（gate.py post）を通っていなければ、どの番号も出さない
 if not CHECK:
