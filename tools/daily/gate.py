@@ -51,6 +51,9 @@ if sys.argv[1]=='post':
     # 対策295：設計表の関所（design_check.py が通っていなければ投稿に進めない）
     if not os.path.exists(W+'design.ok') or not os.path.exists(W+'design.md') or open(W+'design.ok').read()!=hashlib.sha256(open(W+'design.md',encoding='utf-8').read().encode()).hexdigest():
         ng.append('設計表の関所：design_check.py が通っていない（05 POST の形で work/design.md｜対策295）')
+    # 12/29 対策338：note と X のニュース・トレンドの数字は全部、資料か計算に戻れること
+    c,o=sh(f'python3 {T}facts.py post')
+    if c: ng.append('facts post：'+o)
     k=[p.get('kind') for p in ja if str(p['n'])=='1']
     if k and k[0]=='資本移動':
         c,o=sh(f'python3 {T}arg.py ja 1 --check')

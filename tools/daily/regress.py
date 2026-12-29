@@ -61,6 +61,17 @@ for _f in ('gate.py','arg.py'):
 # #1 の画像が本番で開く前に出さない（#599・対策335）
 for _f in ('ro.py','arg.py'):
     if '#599' not in open(os.path.join(D,_f),encoding='utf-8').read(): ng.append('#599 '+_f+' の画像 200 の止めが消えている')
+# 原稿の数字を資料に戻す（#606・#607・対策338）と、その日のうちに終える（対策339）
+import facts as _fc
+_a='## サイト1 甲\n- 改正法案を国会へ提出（成立したかは未確認） https://x.example/a\n- 【一次】流出 580億円 https://www.fsa.go.jp/a\n'
+_b='## サイト1 甲\n- 法律の状態：2026年7月15日成立【一次】https://www.fsa.go.jp/b 開いた 17:20\n- 【一次】流出 580億円 https://www.fsa.go.jp/a 開いた 17:21\n'
+if len(_fc.src_ng(_a))!=3: ng.append('#607 facts.py が、未確認の行・法律の状態・開いた時刻のどれかを止めない')
+if _fc.src_ng(_b): ng.append('#607 facts.py が正しい資料を止める：'+str(_fc.src_ng(_b)))
+if _fc.missing('運賃は43倍になった。','1月 85,980 10月 1,491,934 ＝17.35')!=['43']: ng.append('#606 facts.py が資料に無い43倍を止めない')
+if _fc.missing('運賃は17倍、1,491,934ドル。','85,980→1,491,934＝17.35倍'): ng.append('#606 facts.py が資料にある数字を止める')
+if not _fc.us_close('ダウは57ドル安。ロイヤル・カリビアンは約4%安だった。','') or _fc.us_close('ダウは57ドル安。2.3%安だった。','終値確認：RCL −2.3% https://x.example/a'): ng.append('#608 facts.py の米国株の終値の止めが壊れている')
+for _f,_k in (('design_check.py','_fc.src_ng'),('gate.py','facts.py post'),('arg.py',"facts.py','site'"),('ro.py',"'gsc'"),('ro.py',"'late'")):
+    if _k not in open(os.path.join(D,_f),encoding='utf-8').read(): ng.append('対策338・339 '+_f+' の止めが消えている：'+_k)
 # 採番（#532）：nextnum.py が動くか
 r=subprocess.run(['python3',os.path.join(D,'nextnum.py')],capture_output=True,text=True)
 if r.returncode or '次は #' not in r.stdout: ng.append('#532 nextnum.py が番号を出さない')

@@ -35,6 +35,12 @@ if l in ('ja','en','zh') and n.isdigit() and '--via-chrome' not in sys.argv:
 # 12/20：告知（S1・S2・N1・N2）も arg.py から取り出す。直接ファイルを読んで IFTTT に渡さない
 _W='/home/claude/work/'
 if n in ('S1','S2') and not any(str(p['n'])==n for p in json.load(open(_W+'ja.json'))):
+    # 12/29 対策338：記事の数字の照合と、本番の確認が済むまで告知を出さない
+    if not CHECK:
+        import subprocess as _sp
+        _r=_sp.run(['python3',_W+'tools/facts.py','site'],capture_output=True,text=True)
+        if _r.returncode: sys.exit('STOP: 記事か告知の数字が資料に戻れない。直して push し直してから（対策338）\n'+_r.stdout)
+        if not json.load(open(_W+'ro.json')).get('site'): sys.exit('STOP: ro.py done site（記事2本×3言語を本番で確認）が先（対策338）')
     t=json.load(open(_W+'s.json'))[n][l]
 elif n in ('N1','N2') and not any(str(p['n'])==n for p in json.load(open(_W+'ja.json'))):
     if l!='ja': sys.exit('STOP: note 告知は日本語だけ')

@@ -58,6 +58,10 @@ def site_src_ng(path,today):
     return ''
 _x=site_src_ng(W+'site_src.md',(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d'))
 if _x: ng.append('#585 '+_x)
+# 12/29 #606・#607 対策338：確かめていない行・法律の状態・開いた時刻
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import facts as _fc
+if os.path.exists(W+'site_src.md'): ng+=_fc.src_ng(open(W+'site_src.md',encoding='utf-8').read())
 if ng: print('\n'.join('NG '+x for x in ng)); sys.exit('design NG（05 POST「■ 設計表」を開いて作り直す｜対策295）')
 open(W+'design.ok','w').write(hashlib.sha256(t.encode()).hexdigest())
 print(f'design OK 表2枚・14列・{N}行×2・40字以内・発見 A{ty.count("A")} B{ty.count("B")} C{ty.count("C")}・学びと持ち帰りの同文0 → design.ok')

@@ -33,7 +33,8 @@ ITEMS=[
 ('note_prev', '前日の note 2本目をサイトの note 欄へ'),
 ('n2', 'note告知 N2 予約 20:05'),
 ('verify', '照合：verify.py（jsonl が無い日は Chrome で各言語の最初・最後と #1 の本文の先頭がファイルと一致）＋サイト告知と note 告知のカードがその言語の記事か（#534）'),
-('stale_size', 'stale.py 0件・size.py 0本（7-Z）'),
+('gsc', 'Search Console：当日のサイト記事2本×3言語＝6本を、その日のうちにリクエスト（朝へ回さない｜対策339）'),
+('late', '20時台の後片づけの予約：send_later 20:10（この会話）で note 2本目の公開とマガジン・N2・サイトの note 欄まで、その日のうちに終える。証拠は trig_…。20:05 を過ぎていれば、その場で済ませて結果を書く（対策339）'),
 ('jcheck', '最後の報告を work/report.md に書き jcheck.py 0件（対策260）'),
 ('p7', 'フェーズ7 プロジェクトと archive の両方'),
 ('wake', '翌朝 8:16 の朝の準備（Chrome）が予約済み（list_triggers で確認。無ければこの会話から入れる）。証拠は trig_… と翌日の日付（12/8 本人「クロム見れば良くない？」・claude/61）'),
@@ -84,6 +85,12 @@ elif c=='done':
         if n<10: sys.exit(f'STOP: work/site_src.md の出典 URL が {n} 件（2本で10件以上）。承認①の前に集める（対策314）')
         _t=open(p,encoding='utf-8').read(); _v=len(re.findall(r'[0-9][0-9,]*\.?[0-9]*\s*(?:%|％|円|元|ドル|点|件|倍|億|兆|万)',_t))
         if _v<16: sys.exit(f'STOP: site_src.md に本文で使う数字（単位つき）が {_v} 個。1本8個以上・2本で16個以上そろえてから（承認①の後に検索しない｜12/14 #559）')
+    # 12/29 対策338・339
+    if k=='site':
+        _r=__import__('subprocess').run(['python3',W+'tools/facts.py','site'],capture_output=True,text=True)
+        if _r.returncode: sys.exit('STOP: サイト記事の数字の照合が通っていない（対策338）\n'+_r.stdout)
+    if k=='gsc' and not re.search(r'6\s*[/／]\s*6|上限',ev): sys.exit('STOP: gsc は「6/6 リクエスト済み」。Google の1日の上限に当たったときだけ「上限・残りN本・報告済 HH:MM」（対策339）')
+    if k=='late' and not re.search(r'trig_\w+.*20:\d\d|20:\d\d.*trig_\w+|note2 公開.*N2.*note欄',ev): sys.exit('STOP: late は「trig_… 20:10」か「note2 公開・N2 1本・note欄 追加」の結果を書く（対策339）')
     if k=='design' and not d.get('site_src'): sys.exit('STOP: site_src が先。サイトの資料を集めてから設計表を送る（対策314）')
     if k=='trend' and not ev.startswith('対象外（'):
         today=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
