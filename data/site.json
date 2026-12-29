@@ -698,7 +698,7 @@
     "url": "https://x.com/capitallogs"
   },
   "media": {
-    "updated": "2026-12-28 21:39",
+    "updated": "2026-12-29 17:53",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -706,7 +706,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 207,
+        "count": 210,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -714,7 +714,7 @@
         "name": "X English",
         "handle": "@YUKICAPITALen",
         "url": "https://x.com/YUKICAPITALen",
-        "count": 142,
+        "count": 143,
         "name_en": "X English",
         "name_zh": "X 英文"
       },
@@ -722,7 +722,7 @@
         "name": "X 中文",
         "handle": "@YUKICAPITALchin",
         "url": "https://x.com/YUKICAPITALchin",
-        "count": 93,
+        "count": 95,
         "name_en": "X Chinese",
         "name_zh": "X 中文"
       },
@@ -741,50 +741,49 @@
           "name": "X 日本語",
           "name_en": "X Japanese",
           "name_zh": "X 日文",
-          "d7": 22257,
-          "d28": 144477
+          "d7": 24208,
+          "d28": 146100
         },
         {
           "name": "X English",
           "name_en": "X English",
           "name_zh": "X 英文",
-          "d7": 6231,
-          "d28": 29613
+          "d7": 6309,
+          "d28": 29506
         },
         {
           "name": "X 中文",
           "name_en": "X Chinese",
           "name_zh": "X 中文",
-          "d7": 4158,
-          "d28": 19760
+          "d7": 4384,
+          "d28": 19676
         },
         {
           "name": "note",
           "name_en": "note",
           "name_zh": "note",
-          "d7": 1394,
-          "d28": 7794
+          "d7": 1426,
+          "d28": 7773
         },
         {
           "name": "サイト",
           "name_en": "Site",
           "name_zh": "网站",
-          "d7": 79,
-          "d28": 342
+          "d7": 72,
+          "d28": 354
         }
       ],
-      "total_d7": 34119,
-      "total_d28": 201986
+      "total_d7": 36399,
+      "total_d28": 203409
     },
     "site": {
-      "visits_24h": 8,
-      "pv_24h": 8,
-      "visits_7d": 65,
-      "at": "2026-12-28 21:39"
+      "visits_24h": 9,
+      "pv_24h": 15,
+      "visits_7d": 59,
+      "at": "2026-12-29 17:53"
     },
     "daily": {
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
@@ -811,10 +810,10 @@
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "x_ja": [
-        3796,
         4639,
         5680,
         18314,
@@ -841,10 +840,10 @@
         2751,
         4509,
         5179,
-        1120
+        5011,
+        1528
       ],
       "x_en": [
-        1137,
         1196,
         1187,
         1398,
@@ -871,10 +870,10 @@
         1244,
         930,
         992,
-        329
+        1193,
+        166
       ],
       "x_zh": [
-        962,
         620,
         721,
         925,
@@ -901,10 +900,10 @@
         584,
         662,
         928,
-        129
+        882,
+        125
       ],
       "note": [
-        255,
         307,
         228,
         320,
@@ -931,25 +930,26 @@
         148,
         214,
         215,
-        118
+        267,
+        85
       ]
     },
     "today": {
-      "date": "2026-12-28",
-      "x_ja": 1120,
-      "x_en": 329,
-      "x_zh": 129,
-      "note": 118,
-      "site_visits_24h": 8,
-      "site_pv_24h": 8,
-      "at": "2026-12-28 21:39"
+      "date": "2026-12-29",
+      "x_ja": 1528,
+      "x_en": 166,
+      "x_zh": 125,
+      "note": 85,
+      "site_visits_24h": 9,
+      "site_pv_24h": 15,
+      "at": "2026-12-29 17:53"
     },
     "intraday": [
       {
-        "at": "2026-12-28 21:39",
-        "x": 1578,
-        "site_pv_24h": 8,
-        "site_visits_24h": 8
+        "at": "2026-12-29 17:53",
+        "x": 1819,
+        "site_pv_24h": 15,
+        "site_visits_24h": 9
       }
     ]
   },
