@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:20",
+  "updated": "2026-12-29T18:10",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -16,38 +16,38 @@
     "note": "https://note.com/capitallogs"
   },
   "capital": {
-    "date": "2026-12-28",
-    "label": "12.28（月）",
-    "total": 384531021,
-    "diff": 2625130,
-    "diff_pct": 0.69,
-    "unreal": 49384558,
-    "unreal_pct": 14.87,
+    "date": "2026-12-29",
+    "label": "12.29（火）",
+    "total": 384273691,
+    "diff": -257330,
+    "diff_pct": -0.07,
+    "unreal": 49127228,
+    "unreal_pct": 14.79,
     "cash": 3017738,
-    "cash_pct": 0.78,
+    "cash_pct": 0.79,
     "trade": "売買なし",
     "alloc": [
       {
         "name": "国内株",
-        "pct": 44.01,
+        "pct": 44.47,
         "name_en": "JP stocks",
         "name_zh": "日本股票"
       },
       {
         "name": "投信",
-        "pct": 27.42,
+        "pct": 27.43,
         "name_en": "Funds",
         "name_zh": "基金"
       },
       {
         "name": "外国株",
-        "pct": 27.79,
+        "pct": 27.31,
         "name_en": "Foreign stocks",
         "name_zh": "海外股票"
       },
       {
         "name": "現金",
-        "pct": 0.78,
+        "pct": 0.79,
         "name_en": "Cash",
         "name_zh": "现金"
       }
@@ -244,10 +244,14 @@
       {
         "date": "2026-12-28",
         "total": 384531021
+      },
+      {
+        "date": "2026-12-29",
+        "total": 384273691
       }
     ],
-    "label_en": "Dec 28 Mon",
-    "label_zh": "12.28 周一",
+    "label_en": "Dec 29 Tue",
+    "label_zh": "12.29 周二",
     "trade_en": "No trades",
     "trade_zh": "无交易",
     "week": {
@@ -261,7 +265,7 @@
     {
       "title": "SpaceX を +500株",
       "rule": "終値が 100ドルを割ったら",
-      "now": "155.15ドル（12/24）",
+      "now": "154.47ドル（12/28）",
       "status": "未達",
       "title_en": "Add 500 SpaceX",
       "rule_en": "if the close falls below $100",
@@ -269,13 +273,13 @@
       "title_zh": "SpaceX 加仓500股",
       "rule_zh": "收盘价跌破100美元时",
       "status_zh": "未达",
-      "now_en": "$155.15 (Dec 24)",
-      "now_zh": "155.15美元（12/24）"
+      "now_en": "$154.47 (Dec 28)",
+      "now_zh": "154.47美元（12/28）"
     },
     {
       "title": "IonQ を +500株",
       "rule": "20ドルを割ったら",
-      "now": "31.02ドル（12/24）・3,000株",
+      "now": "29.57ドル（12/28）・3,000株",
       "status": "未達",
       "title_en": "Add 500 IonQ",
       "rule_en": "if it falls below $20",
@@ -283,13 +287,13 @@
       "title_zh": "IonQ 加仓500股",
       "rule_zh": "跌破20美元时",
       "status_zh": "未达",
-      "now_en": "$31.02 (Dec 24); 3,000 shares",
-      "now_zh": "31.02美元（12/24）；共3,000股"
+      "now_en": "$29.57 (Dec 28); 3,000 shares",
+      "now_zh": "29.57美元（12/28）；共3,000股"
     },
     {
       "title": "三井住友FG を買い増し",
       "rule": "3,000円をしっかり割ったら",
-      "now": "2,977円（12/28）",
+      "now": "2,998.5円（12/29）",
       "status": "3,000円を下回る。売買なし",
       "title_en": "Add SMFG (8316)",
       "rule_en": "if it clearly breaks below ¥3,000",
@@ -297,13 +301,13 @@
       "title_zh": "加仓三井住友FG",
       "rule_zh": "明确跌破3,000日元时",
       "status_zh": "低于3,000日元；未交易",
-      "now_en": "¥2,977 (Dec 28)",
-      "now_zh": "2,977日元（12/28）"
+      "now_en": "¥2,998.5 (Dec 29)",
+      "now_zh": "2,998.5日元（12/29）"
     },
     {
       "title": "SpaceX の積み立て",
       "rule": "外壁補修の見積もりが出るまで",
-      "now": "155.15ドル（12/24）",
+      "now": "154.47ドル（12/28）",
       "status": "外壁補修の見積もり待ち（2027年2月）",
       "title_en": "Monthly SpaceX purchases",
       "rule_en": "until the exterior-wall repair estimate is in",
@@ -311,8 +315,8 @@
       "title_zh": "SpaceX 定投",
       "rule_zh": "等外墙维修报价出来",
       "status_zh": "等待外墙维修报价（2027年2月）",
-      "now_en": "$155.15 (Dec 24)",
-      "now_zh": "155.15美元（12/24）"
+      "now_en": "$154.47 (Dec 28)",
+      "now_zh": "154.47美元（12/28）"
     },
     {
       "title": "Anthropic を +500株（法人の口座）",
@@ -428,7 +432,7 @@
     }
   ],
   "posts": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "count": 27,
     "items": [
       {
@@ -436,52 +440,52 @@
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.28",
+        "time": "12.29",
         "kind": "判断枠",
         "kind_en": "Decision",
         "kind_zh": "判断",
-        "title": "初心者3人に、教える人は1人。先生に頼んだ理由",
-        "title_en": "3 beginners and 1 person who can teach. Why I asked the teachers",
-        "title_zh": "初学者3人，能教的1人。我拜托老师的理由"
+        "title": "立地の残り半分は強み。次の拠点で確かめるファンの数",
+        "title_en": "The other half beyond location is strength. Counting fans before the next site",
+        "title_zh": "地段之外的另一半是强项。在下一个据点要数的粉丝人数"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.28",
+        "time": "12.29",
         "kind": "日記",
         "kind_en": "Diary",
         "kind_zh": "日记",
-        "title": "雪の斜面を双子を抱えて登る。受け止める妻",
-        "title_en": "Carrying the twins up a snowy slope. My wife caught them below",
-        "title_zh": "抱着双胞胎登上雪坡。妻子在下面接住"
+        "title": "軽井沢2日目。妻の買い物と、きりさとの蕎麦の夜",
+        "title_en": "Day 2 in Karuizawa. My wife's shopping, and an evening of soba at Kirisato",
+        "title_zh": "轻井泽第2天。妻子的购物，和Kirisato的荞麦面之夜"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.28",
+        "time": "12.29",
         "kind": "長文",
         "kind_en": "Essay",
         "kind_zh": "长文",
-        "title": "軽井沢プリンスの初レッスン。怖がる次男の上手な体",
-        "title_en": "First ski lesson in Karuizawa. The careful son who used his body well",
-        "title_zh": "轻井泽的第一堂滑雪课。胆小的次子，身体用得好"
+        "title": "リフトの上から見えた双子。軽井沢で2日目のレッスン",
+        "title_en": "Seeing the twins from the chairlift. Their 2nd lesson day in Karuizawa",
+        "title_zh": "从缆车上看到的双胞胎。在轻井泽的第2天课程"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.28",
+        "time": "12.29",
         "kind": "ニュース",
         "kind_en": "News",
         "kind_zh": "新闻",
-        "title": "三井住友FGとイエス銀行。買い物の良し悪しは国の成長",
-        "title_en": "SMFG and India's Yes Bank. I judge a purchase by the growth of the country",
-        "title_zh": "三井住友与印度Yes银行。买得好不好，看国家的成长"
+        "title": "日経平均6万円割れは1日。銀行株が上がっていた安心",
+        "title_en": "The Nikkei spent 1 day below 60,000. My bank stocks were rising, and I felt at ease",
+        "title_zh": "日经指数跌破60,000点只有1天。银行股在涨，我感到安心"
       }
     ]
   },
@@ -686,10 +690,10 @@
     }
   ],
   "diary": {
-    "date": "2026-12-27（日）",
+    "date": "2026-12-28（月）",
     "place": "軽井沢",
-    "title": "雪の斜面を双子を抱えて登る。受け止める妻",
-    "text": "軽井沢プリンスのスキー場で、双子が初めてスキーのレッスンを受けた。終わった後は、抱きかかえて斜面を登り、滑ってくる2人を妻が下で受け止めた。",
+    "title": "軽井沢2日目。妻の買い物と、きりさとの蕎麦の夜",
+    "text": "スキーのレッスン2日目。双子は先生とリフトに乗って滑った。午後はアウトレットへ行き、妻が楽しみにしていた買い物ができた。夜はきりさとでお蕎麦を食べた。",
     "image": "",
     "url": "https://x.com/capitallogs"
   },
@@ -950,6 +954,17 @@
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-29",
+      "label": "12.29（火）",
+      "label_en": "Dec 29 Tue",
+      "label_zh": "12.29 周二",
+      "total": 384273691,
+      "diff_pct": -0.07,
+      "memo": "27本×3言語 ｜ 売買なし ｜ note 2本 ｜ 記事 2本",
+      "memo_en": "27 posts x 3 languages ｜ No trades ｜ 2 notes ｜ 2 articles",
+      "memo_zh": "27条×3种语言 ｜ 无交易 ｜ note 2篇 ｜ 文章 2篇"
+    },
     {
       "date": "2026-12-28",
       "label": "12.28（月）",
@@ -1689,6 +1704,54 @@
     }
   ],
   "articles": [
+    {
+      "slug": "coinbase-corporate-cash-coincheck-dmm-mtgox-compensation",
+      "date": "2026-12-29",
+      "image": "images/articles/coinbase-corporate-cash-coincheck-dmm-mtgox-compensation/photo.jpg",
+      "category": "サイバーセキュリティ",
+      "category_en": "Cybersecurity",
+      "category_zh": "网络安全",
+      "tags": [
+        "cyber",
+        "finance",
+        "company"
+      ],
+      "title": "Coinbaseから会社の現金が盗まれた。コインチェック・DMMビットコイン・マウントゴックスは、お客さんにどこまで補償したのか――1枚あたりの円と、13年の時間で比べる",
+      "lead": "米国の暗号資産の取引所Coinbaseが、2026年12月25日に会社の現金を盗まれたと発表した。入金を処理する仕組みの不具合を突かれたという。会社は額を「少額」とし、外部の調査は8,000万ドルから8,600万ドルと推計している。 今回、お客さんの資産に影響はないとされる。では、お客さんの資産が本当に流出した時、取引所はどこまで返してきたのだろうか。 本稿では、マウントゴックス、コインチェック、DMMビットコイン、Bybitの4つの例を並べる。返した割合を、円と枚数の2つの物差しで計算し、返すまでの時間も比べる。",
+      "title_en": "Corporate cash was stolen from Coinbase. How far did Mt. Gox, Coincheck and DMM Bitcoin repay their customers? Compared in yen per coin and in 13 years of waiting",
+      "lead_en": "The US crypto exchange Coinbase said that on December 25, 2026 someone took corporate cash by using a flaw in the way it processes deposits. The company calls it \"a small amount\". Outside trackers estimate $80 million to $86 million. Customer assets are said to be unaffected this time. When customer assets really did leave an exchange, how much was returned to the customers? This article lines up four cases: Mt. Gox, Coincheck, DMM Bitcoin and Bybit. It measures the share returned with two rulers, yen and number of coins, and compares the time it took.",
+      "title_zh": "Coinbase的公司现金被盗。Mt. Gox、Coincheck、DMM Bitcoin给客户赔偿到了什么程度——用每枚的日元和13年的时间来比较",
+      "lead_zh": "美国的加密资产交易所Coinbase宣布，2026年12月25日，有人利用处理入金的系统缺陷，拿走了公司的现金。公司称金额是少量，外部的调查估计在8,000万到8,600万美元。 这一次，据说客户的资产没有受到影响。那么，当客户的资产真的流出时，交易所还回了多少呢？ 本文把Mt. Gox、Coincheck、DMM Bitcoin、Bybit这4个例子并排，用日元和枚数这2把尺子计算归还的比例，也比较归还所花的时间。",
+      "photo_credit": {
+        "user": "theshubhamdhage",
+        "id": "T9rKvI3N0NM",
+        "url": "https://unsplash.com/photos/T9rKvI3N0NM"
+      }
+    },
+    {
+      "slug": "hormuz-tanker-attacks-nyk-mol-share-price-freight-profit",
+      "date": "2026-12-29",
+      "image": "images/articles/hormuz-tanker-attacks-nyk-mol-share-price-freight-profit/photo.jpg",
+      "category": "相場・株",
+      "category_en": "Markets",
+      "category_zh": "市场·股票",
+      "tags": [
+        "markets",
+        "economy",
+        "company"
+      ],
+      "title": "ホルムズ海峡でタンカーが1日に2隻被弾。日本郵船と商船三井の株価と利益は、運賃と一緒に動いてきたのか――運賃43倍、利益の予想1.7倍、株価1.2倍を並べる",
+      "lead": "2026年12月28日、ホルムズ海峡のオマーン沖で、タンカー2隻が続けて何かに当てられた。英国の海事機関UKMTOが伝え、乗組員1人がけがをしている。中東の海では、2月末からの混乱が今も続く。 海が危なくなると運賃が上がり、船会社はもうかる。株式市場ではよくそう語られる。では、日本郵船と商船三井の利益と株価は、本当に運賃と一緒に動いてきたのだろうか。 本稿では、大型の原油タンカーの運賃、2社の利益の予想、株価の3つを、2026年の初めから12月まで並べる。値上がりする保険料を、運賃何日分で払えるのかも計算する。",
+      "title_en": "Two tankers hit in one day in the Strait of Hormuz. Have the profits and share prices of NYK Line and Mitsui O.S.K. Lines moved with freight rates? Rates 43 times, profit forecasts 1.7 times, share price 1.2 times",
+      "lead_en": "On December 28, 2026, two tankers were struck one after the other off Oman in the Strait of Hormuz. The British maritime agency UKMTO reported it, and one crew member was injured. The disorder at sea in the Middle East that began at the end of February still goes on. When the sea becomes dangerous, freight rises and shipping companies profit. That is how it is often told in the stock market. But have the profits and share prices of the Japanese shipping companies NYK Line and Mitsui O.S.K. Lines really moved together with freight? This article lines up three things from the start of 2026 to December: rates for large crude tankers, the profit forecasts of the two companies, and share prices. It also calculates how many days of freight pay for the rising insurance premium.",
+      "title_zh": "霍尔木兹海峡1天内2艘油轮被击中。日本邮船和商船三井的利润与股价，是和运费一起变动的吗——把运费43倍、利润预期1.7倍、股价1.2倍并排",
+      "lead_zh": "2026年12月28日，在霍尔木兹海峡的阿曼近海，2艘油轮接连被不明物体击中。英国的海事机构UKMTO公布了消息，1名船员受伤。从2月底开始的中东海上混乱，现在还在继续。 海上变得危险，运费就上涨，航运公司就赚钱。股市上常常这样说。那么，日本的航运公司日本邮船和商船三井的利润与股价，真的和运费一起变动了吗？ 本文把大型原油油轮的运费、2家公司的利润预期、股价这3样，从2026年初到12月并排。也计算上涨的保险费，要用几天的运费来付。",
+      "photo_credit": {
+        "user": "chris_pagan",
+        "id": "sfjS-FglvU4",
+        "url": "https://unsplash.com/photos/sfjS-FglvU4"
+      }
+    },
     {
       "slug": "umios-high-liner-foods-loan-roe-seafood-overseas",
       "date": "2026-12-28",
