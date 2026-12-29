@@ -73,7 +73,7 @@ _w=_fc.weak('X11','目立って下げたのは、クルーズ船になる。約4
 if len(_w)!=1 or not _fc.weak_ng(_w): ng.append('#608 facts.py が意味を疑う行を出さない')
 if _fc.weak('X1','コアPCEは3.4%だった。','11月のコアPCEは3.4%だった。'): ng.append('#608 facts.py が正しい行を疑う')
 if not _fc.lang_ng('X','2.2%増','up 2.3%','en') or _fc.lang_ng('X','3割','30%','en'): ng.append('#221 facts.py の日英中の％の照合が壊れている')
-if 'facts.py push' not in open(os.path.join(D,'start.sh'),encoding='utf-8').read() or "'note',sys.argv[1]" not in open(os.path.join(D,'note_check.py'),encoding='utf-8').read(): ng.append('対策341 push か note の止めが消えている')
+if 'facts.py push' not in open('/home/claude/work/site/tools/daily/start.sh',encoding='utf-8').read() or "'note',sys.argv[1]" not in open(os.path.join(D,'note_check.py'),encoding='utf-8').read(): ng.append('対策341 push か note の止めが消えている')
 if not _fc.us_close('ダウは57ドル安。ロイヤル・カリビアンは約4%安だった。','') or _fc.us_close('ダウは57ドル安。2.3%安だった。','終値確認：RCL −2.3% https://x.example/a'): ng.append('#608 facts.py の米国株の終値の止めが壊れている')
 for _f,_k in (('design_check.py','_fc.src_ng'),('gate.py','facts.py post'),('arg.py',"facts.py','site'"),('ro.py',"'gsc'"),('ro.py',"'late'")):
     if _k not in open(os.path.join(D,_f),encoding='utf-8').read(): ng.append('対策338・339 '+_f+' の止めが消えている：'+_k)
