@@ -45,13 +45,14 @@ def site_src_ng(path,today):
     # 12/27 #594 対策334：note 2本の出典も承認①の前に。「## note」の節に URL 2件以上
     _n=re.search(r'^##[^\n]*note.*?(?=^## |\Z)',s,re.M|re.S|re.I)
     if not _n or len(set(re.findall(r'https?://[^\s）)」]+',_n.group(0))))<2: return '#594 site_src.md に「## note」の節（note 2本で使う事実と出典 URL 2件以上）が無い'
-    # 12/29 #603 対策336：サイト記事ごとに「一次資料：N件」の行。5件未満なら「（不足・設計表で本人へ申告）」が要る（承認①の前に足りないことを見せる）
+    # 12/29 #603・#606 対策336・337：サイト記事ごとに、一次資料の URL を5件以上（【一次】を付けた行だけを数える・報道／ブログ／集計サイトは数えない）。足りないまま進む抜け道は無い＝題材を替えるか集め直す（本人 12/29「最初からそうならないように」）
     _s=[x for x in re.findall(r'^## サイト.*?(?=^## |\Z)',s,re.M|re.S)]
     if len(_s)<2: return '#603 site_src.md に「## サイト1」「## サイト2」の節が無い'
+    _ng=re.compile(r'news|blog|note\.com|moomoo|minkabu|kabutan|yahoo|biggo|nikkei|toyokeizai|reuters|bloomberg|coinpost|crypto-times|prtimes|wikipedia|substack|medium\.com|gulfnews|investing|cnbc|jiji|zaikei',re.I)
     for _i,x in enumerate(_s,1):
-        c=re.search(r'一次資料[：:]\s*(\d+)\s*件([^\n]*)',x)
-        if not c: return f'#603 サイト{_i} に「一次資料：N件」の行が無い（会社・役所・取引所の発表だけを数える）'
-        if int(c.group(1))<5 and '申告' not in c.group(2): return f'#603 サイト{_i} の一次資料が {c.group(1)} 件（5件以上。足りなければ「不足・設計表で本人へ申告」と書き、設計表の返信で伝える）'
+        u={k for l in x.split('\n') if '【一次】' in l for k in re.findall(r'https?://[^\s）)」]+',l) if not _ng.search(k.split('/')[2])}
+        if len(u)<5: return f'#603 サイト{_i} の【一次】の URL が {len(u)} 件（5件以上。会社・役所・取引所・公的機関の発表だけ）。集め直すか題材を替える'
+        if not [l for l in x.split('\n') if '題の数字' in l and '【一次】' in l and re.search(r'https?://',l)]: return f'#606 サイト{_i} に「題の数字：…【一次】URL」の行が無い（題と結論に使う数字は一次資料で確かめる）'
     m=datetime.datetime.fromtimestamp(os.path.getmtime(path),datetime.timezone.utc)+datetime.timedelta(hours=9)
     if m.strftime('%Y-%m-%d')!=today: return 'site_src.md が当日の版ではない'
     return ''

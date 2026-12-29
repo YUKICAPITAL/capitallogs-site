@@ -34,12 +34,12 @@ for n in ('u1','u2'):
             chart(f'{P}/chart2-{lang}.png',['10%','20%','50%','100%'],v,t(lang,'自己資本との差（億円）','Against own capital (billion yen)','与自有资本的差（亿日元）'),[P_,P_,N_,N_],fmt=f)
         else:
             lb=t(lang,['タンカーの運賃','日本郵船の\n利益の予想','商船三井の\n利益の予想','商船三井の\n株価'],['Tanker freight','NYK profit\nforecast','Mitsui O.S.K.\nprofit forecast','Mitsui O.S.K.\nshare price'],['油轮运费','日本邮船\n利润预期','商船三井\n利润预期','商船三井\n股价'])
-            v=[43,1.7,1.8,1.2]
+            v=[17,1.7,1.8,1.2]
             fig,ax=plt.subplots(figsize=(10,5.6),dpi=150); r=ax.bar(range(4),v,0.55,color=[N_,P_,P_,G_]); ax.set_yscale('log'); ax.set_ylim(0.9,100); ax.set_yticks([1,10,100]); ax.set_yticklabels(['1','10','100'])
             for q,z in zip(r,v): ax.text(q.get_x()+q.get_width()/2,z*1.07,f'{z:g}',ha='center',fontsize=14)
             ax.set_xticks(range(4)); ax.set_xticklabels(lb,fontsize=12); ax.set_ylabel(t(lang,'倍（始まり＝1）','Times (start = 1)','倍（开始＝1）'),fontsize=12)
             ax.spines[['top','right']].set_visible(False); fig.tight_layout(); fig.savefig(f'{P}/chart-{lang}.png'); plt.close(fig)
-            chart(f'{P}/chart2-{lang}.png',t(lang,['船の値段の5%','船の値段の7%','船の値段の10%'],['5% of ship value','7% of ship value','10% of ship value'],['船价的5%','船价的7%','船价的10%']),[4.8,6.7,9.6],t(lang,'運賃の日数（日）','Days of freight','运费的天数（天）'),[G_,P_,N_],fmt='{:.1f}')
+            chart(f'{P}/chart2-{lang}.png',t(lang,['船の値段の5%','船の値段の7%','船の値段の10%'],['5% of ship value','7% of ship value','10% of ship value'],['船价的5%','船价的7%','船价的10%']),[4.3,6.0,8.6],t(lang,'運賃の日数（日）','Days of freight','运费的天数（天）'),[G_,P_,N_],fmt='{:.1f}')
         print(n,lang,build(J,lang,{'ja':TPL,'en':TPL_EN,'zh':TPL_ZH}[lang],''))
 if set(LANGS)>={'ja','en','zh'}:
     d=json.load(open('data/site.json')); sl=[load(f'{n}_ja.py')['slug'] for n in ('u1','u2')]; keep=[a for a in d['articles'] if a['slug'] not in sl]; new=[]
