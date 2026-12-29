@@ -89,6 +89,9 @@ elif c=='done':
     if k=='site':
         _r=__import__('subprocess').run(['python3',W+'tools/facts.py','site'],capture_output=True,text=True)
         if _r.returncode: sys.exit('STOP: サイト記事の数字の照合が通っていない（対策338）\n'+_r.stdout)
+    if k in ('note1','note2') and not ev.startswith('対象外（'):
+        _r=__import__('subprocess').run(['python3',W+'tools/note_check.py',W+k+'.md'],capture_output=True,text=True)
+        if _r.returncode: sys.exit('STOP: '+k+'.md が note_check を通っていない（数字の照合を含む｜対策341）\n'+_r.stdout[-600:])
     if k=='gsc' and not re.search(r'6\s*[/／]\s*6|上限',ev): sys.exit('STOP: gsc は「6/6 リクエスト済み」。Google の1日の上限に当たったときだけ「上限・残りN本・報告済 HH:MM」（対策339）')
     if k=='late' and not re.search(r'trig_\w+.*20:\d\d|20:\d\d.*trig_\w+|note2 公開.*N2.*note欄',ev): sys.exit('STOP: late は「trig_… 20:10」か「note2 公開・N2 1本・note欄 追加」の結果を書く（対策339）')
     if k=='design' and not d.get('site_src'): sys.exit('STOP: site_src が先。サイトの資料を集めてから設計表を送る（対策314）')

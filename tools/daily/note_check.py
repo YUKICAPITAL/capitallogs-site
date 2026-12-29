@@ -14,5 +14,10 @@ C=[('字数 2,500〜3,000',2500<=len(body)<=3000,len(body)),('見出し 5〜7',5
    ('株価チャート 1〜2',1<=len(re.findall(r'^(\$[A-Z.]{1,6}|\^[0-9A-Z]{3,5})\s*$',t,re.M))<=2,len(re.findall(r'^(\$[A-Z.]{1,6}|\^[0-9A-Z]{3,5})\s*$',t,re.M))),
    # 対策303：note も「だ・である」。敬体（です・ます）0件。免責の定型文だけは除く（24 #521・12/6 の note 2本が敬体だった）
    ('敬体 0（だ・である）',not re.findall(r'(です|ます|でした|ました|ません|でしょう)[。」）]',body.replace('本記事は筆者自身の記録であり、投資助言ではありません。投資判断はご自身の責任で行ってください。','')),len(re.findall(r'(です|ます|でした|ました|ません|でしょう)[。」）]',body.replace('本記事は筆者自身の記録であり、投資助言ではありません。投資判断はご自身の責任で行ってください。',''))))]
+# 12/29 対策341：note の数字も、保存と予約の前に資料と照らす（gate.py post は note の予約の後なので、ここで止める）
+import os,subprocess
+if os.path.basename(sys.argv[1]) in ('note1.md','note2.md') and os.path.exists('/home/claude/work/src.md'):
+    _r=subprocess.run(['python3',os.path.join(os.path.dirname(os.path.abspath(__file__)),'facts.py'),'note',sys.argv[1]],capture_output=True,text=True)
+    C.append(('数字の照合（facts.py）',_r.returncode==0,'' if _r.returncode==0 else '\n'+_r.stdout))
 for k,ok,v in C: print(('OK ' if ok else 'NG ')+k,v)
 ng=sum(not ok for _,ok,_ in C); print('note_check NG',ng); sys.exit(1 if ng else 0)

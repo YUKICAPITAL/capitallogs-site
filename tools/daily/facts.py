@@ -25,6 +25,30 @@ def calc():
     if not os.path.exists(f): return ''
     m=datetime.datetime.fromtimestamp(os.path.getmtime(f),datetime.timezone.utc)+datetime.timedelta(hours=9)
     return '\n'.join(l for l in rd(f).split('\n') if '＝' in l or '=' in l) if m.strftime('%Y-%m-%d')==TODAY else ''
+# 12/29 対策341：数字は資料にあっても、別の意味で使えば誤りになる。同じ文と資料の行に共通の語が1つも無い数字を「疑う行」として出し、
+# 1つずつ資料の行と読み比べて work/weak.md に「ID：資料の何の数字か（8字以上）」を書くまで通さない。原稿を直すと ID が変わり、読み直しになる
+def grams(t):
+    o=set()
+    for w in re.findall(r'[一-龥々]{2,}|[ァ-ヴー]{3,}|[A-Za-z]{3,}',t): o|={w[i:i+2] for i in range(len(w)-1)} if re.match('[一-龥]',w) else {w}
+    return o
+def weak(name,text,src):
+    import hashlib
+    L=[(l.strip(),pool(l),grams(l)) for l in src.split('\n') if l.strip()]; o=[]
+    for s in re.split(r'(?<=[。】|])|\n',re.sub(r'https?://\S+|#\S+','',text)):
+        g=grams(s)
+        for n in sorted(set(nums(s))):
+            if re.search(r'(?<![\d.])'+re.escape(n)+r'(日|月|年)',clean(s)): continue
+            c=[(l,h) for l,P,h in L if n in P or n in {x.split('.')[0] for x in P if '.' in x}]
+            if c and not any(h&g for _,h in c): o.append((name+'-'+n+'-'+hashlib.sha256(s.strip().encode()).hexdigest()[:4],s.strip(),c[0][0]))
+    return o
+def weak_ng(rows):
+    W_=dict(re.findall(r'^(\S+?)：(.{8,})$',rd(W+'weak.md'),re.M)); miss=[r for r in rows if r[0] not in W_]
+    return ['#608 疑う行（資料の行と読み比べ、weak.md に「ID：資料の何の数字か」を書く。意味が違えば原稿を直す）\n'+'\n'.join(f'   {i}\n     原稿：{s[:90]}\n     資料：{l[:140]}' for i,s,l in miss)] if miss else []
+# 日英中の％が同じか（日本語の「N割」は N0％ と見る）
+def pct(t):
+    t=clean(t); return set(re.findall(r'\d+(?:\.\d+)?(?=\s?[%％])',t))|{str(int(x)*10) for x in re.findall(r'(\d)割',t)}|{str(int(x)*10) for x in re.findall(r'(\d)成',t)}
+def lang_ng(name,ja,ot,l):
+    d=pct(ja)^pct(ot); return [f'#221 {name} の {l} で％が日本語と違う：'+'、'.join(sorted(d))] if d else []
 def us_close(t,q): return bool(re.search(r'ダウ|ナスダック|S&P|NY株|米国株',t) and re.search(r'\d(?:\.\d+)?%(?:安|高|下げ|上げ)|ドル(?:安|高)',t)) and not re.search(r'終値確認：[^\n]*https?://',q)
 def sections(s): return re.findall(r'^## サイト.*?(?=^## |\Z)',s,re.M|re.S)
 def src_ng(s):
@@ -52,19 +76,24 @@ def site_ng():
     for n,A in a:
         m=missing(body(A),src)
         if m: ng.append(f'#606 {n}_ja.py の数字が資料にも計算にも無い：'+'、'.join(m)+'（site_src.md にある数字だけで書く。計算した数字は calc.md に式を書く。どちらにも無ければ原稿から消す）')
+        ng+=weak_ng(weak(n,body(A),src))
         for l in ('en','zh'):
-            if not os.path.exists(S+f'{n}_{l}.py'): ng.append(f'{n}_{l}.py が無い')
+            if not os.path.exists(S+f'{n}_{l}.py'): ng.append(f'{n}_{l}.py が無い'); continue
+            ns={}; exec(rd(S+f'{n}_{l}.py'),ns); ng+=lang_ng(n,body(A),body(ns['A']),l)
     if os.path.exists(W+'s.json'):
         T='\n'.join(body(A) for _,A in a)
         for k,v in json.load(open(W+'s.json',encoding='utf-8')).items():
             m=missing(v['ja'],T)
             if m: ng.append(f'#606 告知 {k} の数字が記事に無い：'+'、'.join(m))
     return ng
-def post_ng():
+def post_ng(only=None):
     src='\n'.join(rd(W+f) for f in ('src.md','site_src.md','q.md','q2.md','q3.md','rate.txt','trend_x.txt','fixed.json'))+'\n'+calc(); ng=[]
     for f in ('note1.md','note2.md'):
+        if only and f!=only: continue
         m=missing(rd(W+f),src)
         if m: ng.append(f'#573 {f} の数字が資料にも計算にも無い：'+'、'.join(m))
+        if not only or f==only: ng+=weak_ng(weak(f[:5],rd(W+f),src))
+    if only: return ng
     # 12/29 #608 対策340：米国株の値動きは終値の記事で確かめる（取引中の約4%安を、終値の話の中に書いた。終値は2.3%安）
     q=''.join(rd(W+f) for f in ('q.md','q2.md','q3.md','site_src.md','calc.md'))
     if os.path.exists(W+'ja.json') and any(us_close(p['text'],q) for p in json.load(open(W+'ja.json',encoding='utf-8')) if re.match('ニュース|トレンド',p.get('kind',''))): ng.append('#608 米国株の投稿があるのに「終値確認：銘柄と値 URL」の行が q2.md に無い（取引中の記事の値を終値として書かない）')
@@ -73,8 +102,12 @@ def post_ng():
             if re.match(r'ニュース|トレンド',p.get('kind','')):
                 m=missing(p['text'],src)
                 if m: ng.append(f'#593 X #{p["n"]} の数字が資料にも計算にも無い：'+'、'.join(m))
+                ng+=weak_ng(weak('X'+str(p['n']),p['text'],src))
+            for fl,l in (('en.json','en'),('cn.json','zh')):
+                d=json.load(open(W+fl,encoding='utf-8')) if os.path.exists(W+fl) else {}
+                if str(p['n']) in d: ng+=lang_ng('X #'+str(p['n']),p['text'],d[str(p['n'])],l)
     return ng
 if __name__=='__main__':
-    c=sys.argv[1]; ng={'src':lambda:src_ng(rd(W+'site_src.md')),'site':site_ng,'post':post_ng}[c]()
+    c=sys.argv[1]; ng={'src':lambda:src_ng(rd(W+'site_src.md')),'site':site_ng,'post':post_ng,'note':lambda:post_ng(os.path.basename(sys.argv[2])),'push':lambda:site_ng() if os.path.exists(W+'site_src.md') and articles() else []}[c]()
     if ng: print('\n'.join('NG '+x for x in ng)); sys.exit(f'facts {c} NG {len(ng)}')
     print(f'facts {c} OK')
