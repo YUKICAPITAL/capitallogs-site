@@ -51,6 +51,8 @@ for _w in ("if(localStorage.getItem(K('sent')))return","if(N>2&&!localStorage.ge
     if _w not in _q: ng.append('#592 mkq.py の二重送信の止めが消えている：'+_w)
 if 0<=_q.find('bt.click()')<_q.find("localStorage.setItem(K('sent')"): ng.append('#592 mkq.py が印を付ける前に送信を押している')
 if '#594' not in open(os.path.join(D,'design_check.py'),encoding='utf-8').read(): ng.append('#594 design_check.py の note の出典の止めが消えている')
+# サイト記事の一次資料の件数（#603・対策336）
+if '#603' not in open(os.path.join(D,'design_check.py'),encoding='utf-8').read(): ng.append('#603 design_check.py の一次資料の件数の止めが消えている')
 # 本人が恒久で禁じた一文（#589・対策330）：gate.py と arg.py の止めが残り、実物3本を拾うか
 for _f in ('gate.py','arg.py'):
     _s=open(os.path.join(D,_f),encoding='utf-8').read()

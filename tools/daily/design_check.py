@@ -45,6 +45,13 @@ def site_src_ng(path,today):
     # 12/27 #594 対策334：note 2本の出典も承認①の前に。「## note」の節に URL 2件以上
     _n=re.search(r'^##[^\n]*note.*?(?=^## |\Z)',s,re.M|re.S|re.I)
     if not _n or len(set(re.findall(r'https?://[^\s）)」]+',_n.group(0))))<2: return '#594 site_src.md に「## note」の節（note 2本で使う事実と出典 URL 2件以上）が無い'
+    # 12/29 #603 対策336：サイト記事ごとに「一次資料：N件」の行。5件未満なら「（不足・設計表で本人へ申告）」が要る（承認①の前に足りないことを見せる）
+    _s=[x for x in re.findall(r'^## サイト.*?(?=^## |\Z)',s,re.M|re.S)]
+    if len(_s)<2: return '#603 site_src.md に「## サイト1」「## サイト2」の節が無い'
+    for _i,x in enumerate(_s,1):
+        c=re.search(r'一次資料[：:]\s*(\d+)\s*件([^\n]*)',x)
+        if not c: return f'#603 サイト{_i} に「一次資料：N件」の行が無い（会社・役所・取引所の発表だけを数える）'
+        if int(c.group(1))<5 and '申告' not in c.group(2): return f'#603 サイト{_i} の一次資料が {c.group(1)} 件（5件以上。足りなければ「不足・設計表で本人へ申告」と書き、設計表の返信で伝える）'
     m=datetime.datetime.fromtimestamp(os.path.getmtime(path),datetime.timezone.utc)+datetime.timedelta(hours=9)
     if m.strftime('%Y-%m-%d')!=today: return 'site_src.md が当日の版ではない'
     return ''
