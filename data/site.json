@@ -1738,6 +1738,54 @@
   ],
   "articles": [
     {
+      "slug": "google-gemini-code-leak-8k-cyber-incident-share-price",
+      "date": "2026-12-30",
+      "image": "images/articles/google-gemini-code-leak-8k-cyber-incident-share-price/photo.jpg",
+      "category": "サイバーセキュリティ",
+      "category_en": "Cybersecurity",
+      "category_zh": "网络安全",
+      "tags": [
+        "cyber",
+        "ai",
+        "company"
+      ],
+      "title": "GoogleがGemini 4のコードの流出をSECに報告。サイバー事件を8-Kで報告した会社の株価は、その後どう動いたのか――58社85件の中央値と、4社の1か月を並べる",
+      "lead": "Googleの親会社アルファベットが2026年12月29日、Gemini 4のコードを何者かに写し取られたと米証券取引委員会（SEC）に報告した。12月24日と25日の出来事で、その日の株価は1.59%安で終えている。 会社の秘密が外へ出たと聞けば、株は大きく売られそうに思える。では、同じように事件を報告した会社の株価は、その後どう動いてきたのだろうか。 本稿では、2023年の終わりに始まった報告の制度と、58社85件の集計、そして名前の分かる会社の値動きを並べる。最初の2日と、1か月後を分けて読む。",
+      "title_en": "Google tells the SEC that Gemini 4 code was copied. How have share prices moved after companies reported cyber incidents on Form 8-K? The median of 85 filings from 58 companies, and one month at four of them",
+      "lead_en": "On December 29, 2026, Alphabet, the parent of Google, reported to the U.S. Securities and Exchange Commission (SEC) that someone had copied code for Gemini 4. It happened on December 24 and 25, and the stock closed 1.59% lower that day. When you hear that a company's secrets got out, you expect the stock to be sold hard. So how have share prices moved after companies reported incidents like this? This article lines up the reporting system that began at the end of 2023, a study of 85 filings from 58 companies, and the moves at companies we can name. It reads the first two days and the first month separately.",
+      "title_zh": "谷歌向SEC报告Gemini 4代码外流。用8-K报告网络事件的公司，股价后来怎么走——把58家公司85份报告的中位数和4家公司的1个月并排",
+      "lead_zh": "谷歌的母公司Alphabet在2026年12月29日向美国证券交易委员会（SEC）报告，Gemini 4的代码被人复制。事情发生在12月24日和25日，当天股价收跌1.59%。 听到公司的秘密流到外面，会觉得股票要被大量卖出。那么，同样报告过事件的公司，股价后来是怎么走的呢？ 本文把2023年底开始的报告制度、58家公司85份报告的统计，以及能叫出名字的公司的涨跌放在一起。最初的2天和1个月之后，分开来读。",
+      "photo_credit": {
+        "user": "albertstoynov",
+        "id": "yhJVLxcquEY",
+        "url": "https://unsplash.com/photos/yhJVLxcquEY"
+      }
+    },
+    {
+      "slug": "us-10-year-yield-5-percent-nikkei-dollar-yen-history",
+      "date": "2026-12-30",
+      "image": "images/articles/us-10-year-yield-5-percent-nikkei-dollar-yen-history/photo.jpg",
+      "category": "経済",
+      "category_en": "Economy",
+      "category_zh": "经济",
+      "tags": [
+        "economy",
+        "markets",
+        "finance"
+      ],
+      "title": "米7年債の入札が2021年以来の弱さ、米10年債は5%台。米10年債が5%を超えた局面で、日本株と円はどう動いてきたのか――2006年・2007年・2023年・2026年を並べる",
+      "lead": "2026年12月29日の米7年債の入札は、応札倍率が2.30倍と、2021年12月以来の低さになった。利回りは4.985%。買い手の少なさは、米国の金利がまだ高い場所にとどまることを思わせる。 米10年債の利回りは、12月28日に5.04%だった。5%は、株を持つ人が身構える数字として知られている。では、過去に5%を超えた時、日経平均と円はどう動いたのだろうか。 本稿では、2006年、2007年、2023年、2026年の4つの局面を、同じ物差しで並べる。円で見た日経平均と、ドルで見た日経平均を分けて計算する。",
+      "title_en": "The weakest US 7-year auction since 2021, and a 10-year yield above 5%. How did Japanese stocks and the yen move when the 10-year passed 5%? 2006, 2007, 2023 and 2026 side by side",
+      "lead_en": "The US 7-year note auction on December 29, 2026 had a bid-to-cover ratio of 2.30, the lowest since December 2021. The yield was 4.985%. The lack of buyers suggests that US rates will stay high for now. The US 10-year yield was 5.04% on December 28. Five percent is known as a number that makes stock holders brace themselves. So how did the Nikkei 225 and the yen move when it was passed before? This article puts four periods, 2006, 2007, 2023 and 2026, on the same ruler. It calculates the Nikkei seen in yen and the Nikkei seen in dollars separately.",
+      "title_zh": "美国7年期国债拍卖2021年以来最弱，10年期收益率在5%以上。10年期超过5%的时候，日本股票和日元怎么走——把2006年、2007年、2023年、2026年并排",
+      "lead_zh": "2026年12月29日的美国7年期国债拍卖，投标倍数为2.30倍，是2021年12月以来最低。收益率为4.985%。买家不多，让人觉得美国的利率还会停在高处。 美国10年期国债收益率在12月28日为5.04%。5%是让持股的人绷紧身体的数字。那么，过去超过5%的时候，日经平均和日元是怎么走的呢？ 本文把2006年、2007年、2023年、2026年这4个阶段，用同一把尺子排在一起。用日元看的日经平均，和用美元看的日经平均，分开来计算。",
+      "photo_credit": {
+        "user": "karolinabobek",
+        "id": "2Xndqkf2BMI",
+        "url": "https://unsplash.com/photos/2Xndqkf2BMI"
+      }
+    },
+    {
       "slug": "coinbase-corporate-cash-coincheck-dmm-mtgox-compensation",
       "date": "2026-12-29",
       "image": "images/articles/coinbase-corporate-cash-coincheck-dmm-mtgox-compensation/photo.jpg",
