@@ -52,7 +52,7 @@
       '<div class="sb-h">'+T.share+'</div><div class="sb-b">'+
       '<a class="sb-x" target="_blank" rel="noopener" href="https://x.com/intent/post?text='+encodeURIComponent(title)+'&url='+encodeURIComponent(url)+'&via='+X+'">'+T.post+'</a>'+
       '<button type="button" class="sb-c">'+T.copy+'</button></div>');
-    var root=(document.querySelector('.brand')||{}).getAttribute?document.querySelector('.brand').getAttribute('href'):'../../';
+    var root='/';
     var who=el('section','author',
       '<img src="'+root+'images/icon'+(lang==='ja'?'':'-'+lang)+'.png" onerror="this.src=\''+root+'images/icon.png\'" alt="" width="56" height="56">'+
       '<div><b>YUKI CAPITAL</b><p>'+T.who+'</p><a href="https://x.com/'+X+'" class="au-f" rel="noopener">'+T.follow+' @'+X+'</a></div>');
