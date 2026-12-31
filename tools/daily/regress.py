@@ -100,6 +100,13 @@ if _fc.event_ng('X','7月31日の日米協調介入は1日だった。','日付�
 if not _fc.event_ng('X','7月30日の協調介入の後。','日付確認：介入 7月30日【一次】https://www.mof.go.jp/a 開いた 15:20'): ng.append('#614 facts.py が単独の介入を協調介入として通す')
 if _fc.event_ng('X','12月31日は店の最終営業だった。',''): ng.append('#614 facts.py が出来事でない日付を止める')
 if open(os.path.join(D,'facts.py'),encoding='utf-8').read().count('event_ng(')<4: ng.append('対策342 facts.py の event_ng の呼び出しが消えている')
+# 対策344：台帳と違う日付・日付の無い介入・訳の日付違い
+_l='日付確認：協調介入 12月2日【一次】https://news.example/a 開いた 15:20'
+if not _fc.event_ng('X',_b2,_l): ng.append('#614 台帳と違う日付が、読み違えた確認の行で通ってしまう')
+if _fc.event_ng('X',_b2,_l+' 台帳外：例'): ng.append('#614 台帳外の理由があっても止まる')
+if not _fc.event_ng('X','昨日、政府が円買いの介入に踏み切った。',''): ng.append('#614 日付の無い介入の文が通る')
+if not _fc.event_ng('X','12/2の協調介入の後。',''): ng.append('#614 12/2 の形の日付が通る')
+if not _fc.date_ng('X','7月31日の介入。','The intervention on December 2.','en') or _fc.date_ng('X','7月31日の介入。','The intervention on July 31, 2026.','en'): ng.append('#614 英語の日付違いの止めが動かない')
 if not os.path.exists(os.path.join(D,'xpost.py')) or '__n(val())===__n(t)' not in open(os.path.join(D,'xpost.py'),encoding='utf-8').read(): ng.append('対策343 xpost.py（全文一致の後だけ送る）が消えている')
 
 if ng:

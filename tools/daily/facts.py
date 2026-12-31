@@ -54,15 +54,39 @@ def us_close(t,q): return bool(re.search(r'ダウ|ナスダック|S&P|NY株|米�
 # 実物：「12月2日の日米協調介入」。報道の「7月31日の日米協調介入以来の160円台後半」を読み違え、12/17・12/18 の投稿と note に出した。財務省の公表では 7/30・7/31・8/3
 # 書き方（site_src.md・q2.md・q3.md のどれか）：日付確認：協調介入 7月31日【一次】https://… 開いた 15:20（語は原稿と同じに書く。単独の介入の行では「協調介入」は通らない）
 EVENT=r'協調介入|為替介入|介入|利上げ|利下げ|可決|施行|破綻|上場廃止|経営破綻|リコール|停戦|辞任'
+# 対策344（12/31 本人「二度と訂正を出さなくていいように」）：確かめた日付の台帳 event_dates.txt と違う日付は、確かめた行があっても止める（例外は「台帳外：理由」を同じ行に書く）
+# 介入は「昨日・今日・介入からN週間」のように日付の無い書き方でも、確かめた行が要る
+def ledger():
+    f=os.path.join(os.path.dirname(os.path.abspath(__file__)),'event_dates.txt')
+    return {x[0]:x[1].split('、') for x in (l.split('｜') for l in rd(f).split('\n') if l and not l.startswith('#')) if len(x)>2}
 def event_ng(name,text,src):
-    o=[]
+    o=[]; L=ledger()
     for s in re.split(r'(?<=[。】])|\n',re.sub(r'https?://\S+|#\S+','',text)):
         w=re.findall(EVENT,s); ds=re.findall(r'(?<!\d)(\d{1,2}月\d{1,2}日)',s)
+        ds+=[f'{int(m)}月{int(d)}日' for m,d in re.findall(r'(?<![\d/.])(1[0-2]|[1-9])/(3[01]|[12]\d|[1-9])(?![\d/%])',s)] if w else []
+        if w and not ds and re.search(r'介入(?:を実施|をした|した|に踏み切|に入った|が入っ|が行われ|があった)',s): ds=re.findall(r'今日|昨日|昨夜|今朝|先週|今週',s)
+        if w and not ds: ds=re.findall(r'介入から(?:約)?\d+(?:日|週間|か月)',s)
         if not w or not ds: continue
         for d in dict.fromkeys(ds):
-            if not any(l.strip().lstrip('- ').startswith('日付確認：') and re.search(r'(?<!\d)'+d,l) and any(x in l for x in w) and '【一次】' in l and 'http' in l and re.search(r'開いた\s*\d{1,2}:\d{2}',l) for l in src.split('\n')):
-                o.append(f'#614 {name}「{s.strip()[:40]}」の {d} を確かめた行が無い（起こした側の資料を開き、「日付確認：{w[0]} {d}【一次】URL 開いた HH:MM」を書く。確かめられなければ日付ごと消す）')
+            ok=[l for l in src.split('\n') if l.strip().lstrip('- ').startswith('日付確認：') and re.search(r'(?<!\d)'+re.escape(d),l) and any(x in l for x in w) and '【一次】' in l and 'http' in l and re.search(r'開いた\s*\d{1,2}:\d{2}',l)]
+            if not ok:
+                o.append(f'#614 {name}「{s.strip()[:40]}」の {d} を確かめた行が無い（起こした側の資料を開き、「日付確認：{w[0]} {d}【一次】URL 開いた HH:MM」を書く。確かめられなければ日付ごと消す）'); continue
+            bad=[x for x in dict.fromkeys(w) if x in L and re.fullmatch(r'\d{1,2}月\d{1,2}日',d) and d not in L[x]]
+            if bad and not any('台帳外：' in l for l in ok): o.append(f'#614 {name}「{s.strip()[:40]}」の {bad[0]} {d} は、確かめた日付の台帳（{"・".join(L[bad[0]])}）に無い。新しい出来事なら event_dates.txt に足す。出来事の日でないなら確かめた行に「台帳外：理由」を書く')
     return o
+# 対策344：日本語と英語・中国語で「月日」が違えば止める（訳のときの写し間違い）
+MON={m:i+1 for i,m in enumerate('jan feb mar apr may jun jul aug sep oct nov dec'.split())}
+def md(t,l):
+    t=re.sub(r'https?://\S+|#\S+','',t)
+    if l=='en': return {(MON[m[:3].lower()],int(d)) for m,d in re.findall(r'\b((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*)\.? (\d{1,2})(?!\d|,?\d)',t)}
+    return {(int(m),int(d)) for m,d in re.findall(r'(?<!\d)(\d{1,2})月(\d{1,2})[日号]',t)}
+def date_ng(name,ja,ot,l):
+    ot=re.sub(r'(?m)^(?:Rate|汇率)[：:].*$','',ot); a,b=md(ja,'ja'),md(ot,l)
+    a|={(int(m),int(d)) for m,d in re.findall(r'(?<![\d/])(\d{1,2})/(\d{1,2})(?![\d/])',ja)}; day={int(x) for x in re.findall(r'(?<![\d月])(\d{1,2})日',ja)}
+    a|={(int(m),int(d)) for m,d in re.findall(r'(\d{1,2})月(\d{1,2})[〜～・、-]\d{1,2}日',ja)}; import datetime as D_
+    if re.search(r'昨日|昨夜|今日|今朝|今夜|明日|前日|おととい',ja): a|={(x.month,x.day) for x in (datetime.date.fromisoformat(TODAY)+D_.timedelta(days=i) for i in (-2,-1,0,1))}
+    d=[x for x in b if x not in a and x[1] not in day]
+    return [f'#614 {name} の {l} に、日本語に無い月日がある：'+'、'.join(f'{m}月{x}日' for m,x in sorted(d))] if d else []
 def sections(s): return re.findall(r'^## サイト.*?(?=^## |\Z)',s,re.M|re.S)
 def src_ng(s):
     ng=[]
@@ -93,7 +117,7 @@ def site_ng():
         ng+=event_ng(n,re.sub(r'", "','\n',body(A)),s)
         for l in ('en','zh'):
             if not os.path.exists(S+f'{n}_{l}.py'): ng.append(f'{n}_{l}.py が無い'); continue
-            ns={}; exec(rd(S+f'{n}_{l}.py'),ns); ng+=lang_ng(n,body(A),body(ns['A']),l)
+            ns={}; exec(rd(S+f'{n}_{l}.py'),ns); ng+=lang_ng(n,body(A),body(ns['A']),l)+date_ng(n,body(A),body(ns['A']),l)
     if os.path.exists(W+'s.json'):
         T='\n'.join(body(A) for _,A in a)
         for k,v in json.load(open(W+'s.json',encoding='utf-8')).items():
@@ -121,7 +145,7 @@ def post_ng(only=None):
                 ng+=weak_ng(weak('X'+str(p['n']),p['text'],src))
             for fl,l in (('en.json','en'),('cn.json','zh')):
                 d=json.load(open(W+fl,encoding='utf-8')) if os.path.exists(W+fl) else {}
-                if str(p['n']) in d: ng+=lang_ng('X #'+str(p['n']),p['text'],d[str(p['n'])],l)
+                if str(p['n']) in d: ng+=lang_ng('X #'+str(p['n']),p['text'],d[str(p['n'])],l)+date_ng('X #'+str(p['n']),p['text'],d[str(p['n'])],l)
     return ng
 if __name__=='__main__':
     c=sys.argv[1]; ng={'src':lambda:src_ng(rd(W+'site_src.md')),'site':site_ng,'post':post_ng,'note':lambda:post_ng(os.path.basename(sys.argv[2])),'push':lambda:site_ng() if os.path.exists(W+'site_src.md') and articles() else []}[c]()

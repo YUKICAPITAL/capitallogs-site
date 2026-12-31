@@ -1,0 +1,5 @@
+# 対策344：確かめた出来事の日付の台帳。語｜日付（読点区切り）｜出典。ここに語があるのに日付が違う文は facts.py が止める
+# 新しく起きたら、起こした側の資料で確かめてから足す。消さない・推測で足さない
+協調介入｜7月31日｜財務省 7〜9月の日次（2026-11-09 公表）をロイターと OANDA の記事で照合 https://www.newsweekjapan.jp/articles/-/339419 https://www.oanda.jp/lab-education/market_news/20261109_fx_intervention_record/
+為替介入｜4月30日、5月4日、5月6日、7月30日、7月31日、8月3日｜財務省の日次 https://www.mof.go.jp/english/policy/international_policy/reference/feio/quarter/2026_2Qe.html と上の2本
+介入｜4月30日、5月4日、5月6日、7月30日、7月31日、8月3日｜同上
