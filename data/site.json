@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:00",
+  "updated": "2026-12-31T16:21",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -269,7 +269,7 @@
     {
       "title": "SpaceX を +500株",
       "rule": "終値が 100ドルを割ったら",
-      "now": "154.50ドル（12/29）",
+      "now": "151.00ドル（12/30）",
       "status": "未達",
       "title_en": "Add 500 SpaceX",
       "rule_en": "if the close falls below $100",
@@ -277,8 +277,8 @@
       "title_zh": "SpaceX 加仓500股",
       "rule_zh": "收盘价跌破100美元时",
       "status_zh": "未达",
-      "now_en": "$154.50 (Dec 29)",
-      "now_zh": "154.50美元（12/29）"
+      "now_en": "$151.00 (Dec 30)",
+      "now_zh": "151.00美元（12/30）"
     },
     {
       "title": "IonQ を +500株",
@@ -311,7 +311,7 @@
     {
       "title": "SpaceX の積み立て",
       "rule": "外壁補修の見積もりが出るまで",
-      "now": "154.50ドル（12/29）",
+      "now": "151.00ドル（12/30）",
       "status": "外壁補修の見積もり待ち（2027年2月）",
       "title_en": "Monthly SpaceX purchases",
       "rule_en": "until the exterior-wall repair estimate is in",
@@ -319,8 +319,8 @@
       "title_zh": "SpaceX 定投",
       "rule_zh": "等外墙维修报价出来",
       "status_zh": "等待外墙维修报价（2027年2月）",
-      "now_en": "$154.50 (Dec 29)",
-      "now_zh": "154.50美元（12/29）"
+      "now_en": "$151.00 (Dec 30)",
+      "now_zh": "151.00美元（12/30）"
     },
     {
       "title": "Anthropic を +500株（法人の口座）",
@@ -436,64 +436,76 @@
     }
   ],
   "posts": {
-    "date": "2026-12-30",
-    "count": 27,
+    "date": "2026-12-31",
+    "count": 18,
     "items": [
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.30",
-        "kind": "判断枠",
-        "kind_en": "Decision",
-        "kind_zh": "判断",
-        "title": "2026年いちばん良かった判断は、全部持ち続けたこと",
-        "title_en": "My best decision of 2026 was to keep holding all of it",
-        "title_zh": "2026年最好的判断，是全部继续拿着"
+        "time": "12.31",
+        "kind": "シリーズ",
+        "kind_en": "Story",
+        "kind_zh": "故事",
+        "title": "7,873億円の赤字。日立の手元に残った現金は89億円",
+        "title_en": "A loss of $4.85 billion. The cash left in Hitachi's hands was $54.81 million",
+        "title_zh": "亏损约324.79亿元人民币（约48.49亿美元）。日立手里剩下的现金是约3.67亿元人民币（约5,481万美元）"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.30",
+        "time": "12.31",
         "kind": "日記",
         "kind_en": "Diary",
         "kind_zh": "日记",
-        "title": "軽井沢の最終日、リフト5本と帰り道のツルヤ",
-        "title_en": "Last day in Karuizawa: five lift rides, and Tsuruya on the way home",
-        "title_zh": "轻井泽的最后一天，坐5次缆车，回程去鹤屋"
+        "title": "85インチのテレビを買った日。公園で走り回った双子",
+        "title_en": "The day we bought an 85-inch TV, and the twins ran around the park",
+        "title_zh": "买下85英寸电视的一天。在公园跑来跑去的双胞胎"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.30",
+        "time": "12.31",
         "kind": "長文",
         "kind_en": "Essay",
         "kind_zh": "长文",
-        "title": "転んだ妻の板を直した、軽井沢スキー3日目",
-        "title_en": "I fixed my wife's ski after she fell: day three in Karuizawa",
-        "title_zh": "帮摔倒的妻子装好滑雪板，轻井泽滑雪第三天"
+        "title": "85インチのテレビを歳末価格で。妻の交渉とルンバ",
+        "title_en": "An 85-inch TV at a year-end price. My wife's bargaining, and a Roomba",
+        "title_zh": "用年末价买下85英寸电视。妻子的谈价和Roomba"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.30",
-        "kind": "ニュース",
-        "kind_en": "News",
-        "kind_zh": "新闻",
-        "title": "日経平均808円高の60,755円と、4億円に乗った口座",
-        "title_en": "The Nikkei rose 808 points to 60,755, and the account that once passed $2.46 million",
-        "title_zh": "日经平均上涨808点到60,755点，还有那个曾经跨过大关的账户"
+        "time": "12.31",
+        "kind": "資本枠",
+        "kind_en": "Capital",
+        "kind_zh": "资本",
+        "title": "ポートフォリオ現状整理｜12月31日(木)",
+        "title_en": "Where the portfolio stands | Thu, Dec 31",
+        "title_zh": "投资组合现状整理｜12月31日(周四)"
       }
     ]
   },
   "note": [
+    {
+      "date": "2026-12-31",
+      "title": "日経平均は最高値72,366円から15.6%下で越年。年内の高値は翌年に超えられてきたのか、1970年からの17回を数えた",
+      "url": "https://note.com/capitallogs/n/n58bf3d833076",
+      "image": "https://assets.st-note.com/production/uploads/images/359091136/rectangle_large_type_2_e9e12ffadf7e2b3806ecf6864c006307.png"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "鹿島が不動テトラを約626億円で買う理由。家業を継ぎ、シェアオフィスを作った僕の見方",
+      "url": "https://note.com/capitallogs/n/ne6a2ee0b63c0",
+      "image": "https://assets.st-note.com/production/uploads/images/358607916/rectangle_large_type_2_dbf203f2d208fe000a3fe3380ecd0b59.png"
+    },
     {
       "date": "2026-12-30",
       "title": "日経平均は61,060円で大納会。年末に、証券口座のどこを見て1年を閉じるか",
@@ -634,7 +646,7 @@
     },
     {
       "date": "2026-12-17",
-      "title": "円は161円台後半、12月2日の協調介入から2週間。2022年以降の円買い介入の後、ドル円は何日で介入前の水準に戻ったのか",
+      "title": "円は161円台後半。2022年以降の円買い介入の後、ドル円は何日で介入前の水準に戻ったのか",
       "url": "https://note.com/capitallogs/n/n2a975b9e95ba",
       "image": "https://assets.st-note.com/production/uploads/images/350943608/rectangle_large_type_2_ce9583041f5cc680315e15615d3dc93a.png"
     },
@@ -718,15 +730,15 @@
     }
   ],
   "diary": {
-    "date": "2026-12-29（火）",
-    "place": "軽井沢",
-    "title": "軽井沢の最終日、リフト5本と帰り道のツルヤ",
-    "text": "スキーの3日目。リフトの上から、先生と滑る双子が見えた。帰りにツルヤで買い物をして、祖母とおばの新しい部屋へ寄り、夜は信州の野菜の豚汁をみんなで食べた。",
+    "date": "2026-12-30（水）",
+    "place": "東京",
+    "title": "85インチのテレビを買った日。公園で走り回った双子",
+    "text": "朝は4人で耳鼻科へ行き、公園で1時間遊んで、昼は自分の店で食べた。ヤマダ電機で85インチのテレビを買い、ポイントでルンバも手に入れた。夜は妻を映画へ送り出した。",
     "image": "",
     "url": "https://x.com/capitallogs"
   },
   "media": {
-    "updated": "2026-12-30 21:58",
+    "updated": "2026-12-31 16:21",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -734,7 +746,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 211,
+        "count": 213,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -769,51 +781,49 @@
           "name": "X 日本語",
           "name_en": "X Japanese",
           "name_zh": "X 日文",
-          "d7": 24208,
-          "d28": 146100
+          "d7": 28948,
+          "d28": 145751
         },
         {
           "name": "X English",
           "name_en": "X English",
           "name_zh": "X 英文",
-          "d7": 6309,
-          "d28": 29506
+          "d7": 4525,
+          "d28": 27123
         },
         {
           "name": "X 中文",
           "name_en": "X Chinese",
           "name_zh": "X 中文",
-          "d7": 4384,
-          "d28": 19676
+          "d7": 3181,
+          "d28": 18335
         },
         {
           "name": "note",
           "name_en": "note",
           "name_zh": "note",
-          "d7": 1426,
-          "d28": 7773
+          "d7": 1392,
+          "d28": 7701
         },
         {
           "name": "サイト",
           "name_en": "Site",
           "name_zh": "网站",
-          "d7": 92,
-          "d28": 388
+          "d7": 119,
+          "d28": 425
         }
       ],
-      "total_d7": 36419,
-      "total_d28": 203443
+      "total_d7": 38165,
+      "total_d28": 199335
     },
     "site": {
-      "visits_24h": 14,
-      "pv_24h": 17,
-      "visits_7d": 66,
-      "at": "2026-12-30 21:58"
+      "visits_24h": 19,
+      "pv_24h": 38,
+      "visits_7d": 74,
+      "at": "2026-12-31 16:21"
     },
     "daily": {
       "dates": [
-        "2026-12-02",
-        "2026-12-03",
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
@@ -839,11 +849,11 @@
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
       ],
       "x_ja": [
-        4639,
-        5680,
         18314,
         7040,
         5901,
@@ -869,11 +879,11 @@
         4509,
         5179,
         5011,
-        1528
+        6446,
+        4198,
+        854
       ],
       "x_en": [
-        1196,
-        1187,
         1398,
         1321,
         1172,
@@ -899,11 +909,11 @@
         930,
         992,
         1193,
-        166
+        166,
+        null,
+        null
       ],
       "x_zh": [
-        620,
-        721,
         925,
         686,
         805,
@@ -929,11 +939,11 @@
         662,
         928,
         882,
-        125
+        125,
+        null,
+        null
       ],
       "note": [
-        307,
-        228,
         320,
         188,
         234,
@@ -959,29 +969,42 @@
         214,
         215,
         267,
-        85
+        202,
+        212,
+        134
       ]
     },
     "today": {
-      "date": "2026-12-29",
-      "x_ja": 1528,
-      "x_en": 166,
-      "x_zh": 125,
-      "note": 85,
-      "site_visits_24h": 14,
-      "site_pv_24h": 17,
-      "at": "2026-12-30 21:58"
+      "date": "2026-12-31",
+      "x_ja": 854,
+      "x_en": null,
+      "x_zh": null,
+      "note": 134,
+      "site_visits_24h": 19,
+      "site_pv_24h": 38,
+      "at": "2026-12-31 16:21"
     },
     "intraday": [
       {
-        "at": "2026-12-30 21:58",
-        "x": 1819,
-        "site_pv_24h": 17,
-        "site_visits_24h": 14
+        "at": "2026-12-31 16:21",
+        "x": 854,
+        "site_pv_24h": 38,
+        "site_visits_24h": 19
       }
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-31",
+      "label": "12.31（木）",
+      "total": null,
+      "diff_pct": null,
+      "memo": "休場 ｜ 18本×3言語 ｜ 売買なし ｜ note 2本 ｜ 記事 2本",
+      "memo_en": "Market closed ｜ 18 posts x 3 languages ｜ No trades ｜ 2 notes ｜ 2 articles",
+      "memo_zh": "休市 ｜ 18条×3种语言 ｜ 无交易 ｜ note 2篇 ｜ 文章 2篇",
+      "label_en": "Dec 31 Thu",
+      "label_zh": "12.31 周四"
+    },
     {
       "date": "2026-12-30",
       "label": "12.30（水）",
