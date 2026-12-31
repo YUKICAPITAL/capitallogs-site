@@ -93,6 +93,15 @@ _good='note 2本を Chrome で予約する。WebFetch・WebSearch は使わな�
 if not ac.check(_bad): ng.append('#563 agent_check が投稿の受け渡しを止めない')
 if ac.check(_good): ng.append('#563 agent_check が正しい指示を止める：'+str(ac.check(_good)))
 
+# 12/31 対策342・343
+_b2='12月2日の日米協調介入の後、円は戻った。'
+if not _fc.event_ng('X',_b2,'- NHK 12/2 7月31日の日米協調介入以来の160円台後半 https://news.example/a'): ng.append('#614 facts.py が確かめていない介入の日付を止めない')
+if _fc.event_ng('X','7月31日の日米協調介入は1日だった。','日付確認：協調介入 7月31日【一次】https://www.mof.go.jp/a 開いた 15:20'): ng.append('#614 facts.py が確かめた日付を止める')
+if not _fc.event_ng('X','7月30日の協調介入の後。','日付確認：介入 7月30日【一次】https://www.mof.go.jp/a 開いた 15:20'): ng.append('#614 facts.py が単独の介入を協調介入として通す')
+if _fc.event_ng('X','12月31日は店の最終営業だった。',''): ng.append('#614 facts.py が出来事でない日付を止める')
+if open(os.path.join(D,'facts.py'),encoding='utf-8').read().count('event_ng(')<4: ng.append('対策342 facts.py の event_ng の呼び出しが消えている')
+if not os.path.exists(os.path.join(D,'xpost.py')) or '__n(val())===__n(t)' not in open(os.path.join(D,'xpost.py'),encoding='utf-8').read(): ng.append('対策343 xpost.py（全文一致の後だけ送る）が消えている')
+
 if ng:
     print('STOP: 再発テストに失敗（直してから本番へ）'); [print(' ・'+x) for x in ng]; sys.exit(1)
 print(f'regress OK：過去のミス {len(CASES)} 件の実物が今も止まり、正しい文は通る')

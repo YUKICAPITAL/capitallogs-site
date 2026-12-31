@@ -50,6 +50,19 @@ def pct(t):
 def lang_ng(name,ja,ot,l):
     d=pct(ja)^pct(ot); return [f'#221 {name} の {l} で％が日本語と違う：'+'、'.join(sorted(d))] if d else []
 def us_close(t,q): return bool(re.search(r'ダウ|ナスダック|S&P|NY株|米国株',t) and re.search(r'\d(?:\.\d+)?%(?:安|高|下げ|上げ)|ドル(?:安|高)',t)) and not re.search(r'終値確認：[^\n]*https?://',q)
+# 12/31 対策342（本人「二度と、訂正をつける必要がないように」）：過去の出来事の日付は、起こした側（役所・会社）の資料で日を確かめた行が無いと出せない
+# 実物：「12月2日の日米協調介入」。報道の「7月31日の日米協調介入以来の160円台後半」を読み違え、12/17・12/18 の投稿と note に出した。財務省の公表では 7/30・7/31・8/3
+# 書き方（site_src.md・q2.md・q3.md のどれか）：日付確認：協調介入 7月31日【一次】https://… 開いた 15:20（語は原稿と同じに書く。単独の介入の行では「協調介入」は通らない）
+EVENT=r'協調介入|為替介入|介入|利上げ|利下げ|可決|施行|破綻|上場廃止|経営破綻|リコール|停戦|辞任'
+def event_ng(name,text,src):
+    o=[]
+    for s in re.split(r'(?<=[。】])|\n',re.sub(r'https?://\S+|#\S+','',text)):
+        w=re.findall(EVENT,s); ds=re.findall(r'(?<!\d)(\d{1,2}月\d{1,2}日)',s)
+        if not w or not ds: continue
+        for d in dict.fromkeys(ds):
+            if not any(l.strip().lstrip('- ').startswith('日付確認：') and re.search(r'(?<!\d)'+d,l) and any(x in l for x in w) and '【一次】' in l and 'http' in l and re.search(r'開いた\s*\d{1,2}:\d{2}',l) for l in src.split('\n')):
+                o.append(f'#614 {name}「{s.strip()[:40]}」の {d} を確かめた行が無い（起こした側の資料を開き、「日付確認：{w[0]} {d}【一次】URL 開いた HH:MM」を書く。確かめられなければ日付ごと消す）')
+    return o
 def sections(s): return re.findall(r'^## サイト.*?(?=^## |\Z)',s,re.M|re.S)
 def src_ng(s):
     ng=[]
@@ -77,6 +90,7 @@ def site_ng():
         m=missing(body(A),src)
         if m: ng.append(f'#606 {n}_ja.py の数字が資料にも計算にも無い：'+'、'.join(m)+'（site_src.md にある数字だけで書く。計算した数字は calc.md に式を書く。どちらにも無ければ原稿から消す）')
         ng+=weak_ng(weak(n,body(A),src))
+        ng+=event_ng(n,re.sub(r'", "','\n',body(A)),s)
         for l in ('en','zh'):
             if not os.path.exists(S+f'{n}_{l}.py'): ng.append(f'{n}_{l}.py が無い'); continue
             ns={}; exec(rd(S+f'{n}_{l}.py'),ns); ng+=lang_ng(n,body(A),body(ns['A']),l)
@@ -93,12 +107,14 @@ def post_ng(only=None):
         m=missing(rd(W+f),src)
         if m: ng.append(f'#573 {f} の数字が資料にも計算にも無い：'+'、'.join(m))
         if not only or f==only: ng+=weak_ng(weak(f[:5],rd(W+f),src))
+        if not only or f==only: ng+=event_ng(f,rd(W+f),src)
     if only: return ng
     # 12/29 #608 対策340：米国株の値動きは終値の記事で確かめる（取引中の約4%安を、終値の話の中に書いた。終値は2.3%安）
     q=''.join(rd(W+f) for f in ('q.md','q2.md','q3.md','site_src.md','calc.md'))
     if os.path.exists(W+'ja.json') and any(us_close(p['text'],q) for p in json.load(open(W+'ja.json',encoding='utf-8')) if re.match('ニュース|トレンド',p.get('kind',''))): ng.append('#608 米国株の投稿があるのに「終値確認：銘柄と値 URL」の行が q2.md に無い（取引中の記事の値を終値として書かない）')
     if os.path.exists(W+'ja.json'):
         for p in json.load(open(W+'ja.json',encoding='utf-8')):
+            ng+=event_ng('X #'+str(p['n']),p['text'],src)
             if re.match(r'ニュース|トレンド',p.get('kind','')):
                 m=missing(p['text'],src)
                 if m: ng.append(f'#593 X #{p["n"]} の数字が資料にも計算にも無い：'+'、'.join(m))
