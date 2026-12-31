@@ -1767,6 +1767,54 @@
   ],
   "articles": [
     {
+      "slug": "anthropic-spacex-compute-3-1-billion-month-ai-capex-revenue-ratio",
+      "date": "2026-12-31",
+      "image": "images/articles/anthropic-spacex-compute-3-1-billion-month-ai-capex-revenue-ratio/photo.jpg",
+      "category": "AI",
+      "category_en": "AI",
+      "category_zh": "AI",
+      "tags": [
+        "ai",
+        "company",
+        "tech"
+      ],
+      "title": "Anthropicは月31億ドルをSpaceXに払う。AIの会社は、稼いだお金の何%を計算に回しているのか――Anthropicの7四半期と、Meta・Alphabet・Microsoftの設備投資を売上で割る",
+      "lead": "AIの「Claude」を作るAnthropicが、SpaceXに払う計算設備の代金は、全部の設備がそろうと月に約31億ドルになる。上場のために米証券取引委員会（SEC）へ出した書類に、そう書いてある。 月31億ドルは、1年なら372億ドルになる。この金額だけを見ると、払い続けられるのかと心配になる。けれど、重いか軽いかは、入ってくるお金と並べなければ分からない。 本稿では、Anthropicの売上と計算の費用を7つの四半期で割り算し、Meta・Alphabet・Microsoftの設備投資とも並べる。そのうえで、月31億ドルがそのまま乗った時の重さを計算した。",
+      "title_en": "Anthropic will pay SpaceX $3.1 billion a month. How much of what AI companies earn goes into computing? Seven quarters at Anthropic, and capital spending at Meta, Alphabet and Microsoft, divided by revenue",
+      "lead_en": "Anthropic, the maker of the AI called Claude, will pay SpaceX about $3.1 billion a month for computing capacity once everything is in place. The figure is in the documents it filed with the U.S. Securities and Exchange Commission (SEC) for its listing. At $3.1 billion a month, a year comes to $37.2 billion. Looking at that amount alone, you start to worry about whether it can keep paying. Yet whether it is heavy or light cannot be judged without the money coming in. This article divides Anthropic's computing costs by its revenue for seven quarters, and sets them beside capital spending at Meta, Alphabet and Microsoft. It then calculates the weight when the full $3.1 billion a month is added.",
+      "title_zh": "Anthropic每月向SpaceX支付31亿美元。AI公司把赚到的钱的百分之几用在算力上——用7个季度的数字，和Meta、Alphabet、微软的设备投资除以销售额来看",
+      "lead_zh": "制作AI“Claude”的Anthropic，在全部设备到位之后，每月要向SpaceX支付约31亿美元的算力费用。这个数字写在它为上市而提交给美国证券交易委员会（SEC）的文件里。 每月31亿美元，一年就是372亿美元。光看这个金额，会担心它能不能一直付下去。不过是重还是轻，不和进来的钱放在一起，是看不出来的。 本文用7个季度的数字，把Anthropic的算力费用除以销售额，再和Meta、Alphabet、微软的设备投资并排。然后计算每月31亿美元全部加上去时的重量。",
+      "photo_credit": {
+        "user": "tvick",
+        "id": "M5tzZtFCOfs",
+        "url": "https://unsplash.com/photos/M5tzZtFCOfs"
+      }
+    },
+    {
+      "slug": "hitachi-787-billion-yen-loss-what-it-sold-record-high-6008",
+      "date": "2026-12-31",
+      "image": "images/articles/hitachi-787-billion-yen-loss-what-it-sold-record-high-6008/photo.jpg",
+      "category": "企業分析",
+      "category_en": "Company analysis",
+      "category_zh": "企业分析",
+      "tags": [
+        "company",
+        "business",
+        "markets"
+      ],
+      "title": "日立製作所は、7,873億円の赤字のどん底から何を売って最高値の6,008円に戻ったのか――売った事業と買った事業を並べ、利益の増えた理由を売上と利益率に分ける",
+      "lead": "日立製作所の株は2026年12月30日、6,008円で取引を終えた。約10か月ぶりの上場来高値になる。 17年前の姿は、まるで違っていた。2009年3月期の最終損益は7,873億円の赤字。手元に残った現金は、10兆円を売り上げて89億円しかなかった。 その間に、日立は何を売り、何を買ったのか。本稿では決算の書類から数字を拾い、利益が増えた理由を「売上」と「利益率」の2つに分けて計算する。",
+      "title_en": "Hitachi came back from a loss of 787.3 billion yen to a record high of 6,008 yen. What did it sell along the way? What it sold and what it bought, and the rise in profit split into sales and margin",
+      "lead_en": "Shares of Hitachi of Japan closed at 6,008 yen on December 30, 2026. It was their first record high since listing in about ten months. Seventeen years ago the company looked completely different. In the year to March 2009 it posted a net loss of 787.3 billion yen. On sales of 10 trillion yen, the cash left in its hands was 8.9 billion yen. What did Hitachi sell in between, and what did it buy? This article picks the numbers out of its earnings documents and splits the rise in profit into two causes, sales and margin.",
+      "title_zh": "日立制作所从7,873亿日元亏损的谷底，卖掉了什么，才回到最高价6,008日元——把卖掉和买下的业务并排，将利润的增加分成销售额和利润率",
+      "lead_zh": "日立制作所的股票在2026年12月30日收于6,008日元。这是约10个月以来再次刷新上市以来的最高价。 17年前的样子完全不同。2009年3月期的最终损益是7,873亿日元的亏损。销售额有10兆日元，手里剩下的现金却是89亿日元。 在这段时间里，日立卖掉了什么，买下了什么？本文从财报文件里取出数字，把利润增加的理由分成“销售额”和“利润率”2个部分来计算。",
+      "photo_credit": {
+        "user": "jmespiga",
+        "id": "bbqAh039s6U",
+        "url": "https://unsplash.com/photos/bbqAh039s6U"
+      }
+    },
+    {
       "slug": "google-gemini-code-leak-8k-cyber-incident-share-price",
       "date": "2026-12-30",
       "image": "images/articles/google-gemini-code-leak-8k-cyber-incident-share-price/photo.jpg",
