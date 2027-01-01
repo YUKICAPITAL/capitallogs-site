@@ -495,6 +495,12 @@
   },
   "note": [
     {
+      "date": "2027-01-02",
+      "title": "米国が精製銅に15%の関税、銅は1日で10%高。ビルの外壁補修の見積もりを待つ僕が、今年やると決めている工事",
+      "url": "https://note.com/capitallogs/n/nf99a8ba0209c",
+      "image": "https://assets.st-note.com/production/uploads/images/359938051/rectangle_large_type_2_ab4f39fb97c7c27c235a35a90118cbed.png"
+    },
+    {
       "date": "2027-01-01",
       "title": "日経平均は21.3%高、S&P500 は6.1%高。金利が上がった年に三菱UFJは高値から18.7%安、僕が2027年は現金を貯めてもいいと思う理由",
       "url": "https://note.com/capitallogs/n/ncb802a9d26a1",
@@ -750,7 +756,7 @@
     "url": "https://x.com/capitallogs"
   },
   "media": {
-    "updated": "2027-01-01 20:18",
+    "updated": "2027-01-02 08:31",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -758,7 +764,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 211,
+        "count": 214,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -774,7 +780,7 @@
         "name": "X 中文",
         "handle": "@YUKICAPITALchin",
         "url": "https://x.com/YUKICAPITALchin",
-        "count": 98,
+        "count": 99,
         "name_en": "X Chinese",
         "name_zh": "X 中文"
       },
@@ -821,18 +827,18 @@
           "name": "サイト",
           "name_en": "Site",
           "name_zh": "网站",
-          "d7": 128,
-          "d28": 441
+          "d7": 140,
+          "d28": 458
         }
       ],
-      "total_d7": 38523,
-      "total_d28": 199560
+      "total_d7": 38535,
+      "total_d28": 199577
     },
     "site": {
-      "visits_24h": 12,
-      "pv_24h": 12,
-      "visits_7d": 80,
-      "at": "2027-01-01 20:18"
+      "visits_24h": 17,
+      "pv_24h": 18,
+      "visits_7d": 92,
+      "at": "2027-01-02 08:31"
     },
     "daily": {
       "dates": [
@@ -992,16 +998,16 @@
       "x_en": null,
       "x_zh": null,
       "note": 483,
-      "site_visits_24h": 12,
-      "site_pv_24h": 12,
-      "at": "2027-01-01 20:18"
+      "site_visits_24h": 17,
+      "site_pv_24h": 18,
+      "at": "2027-01-02 08:31"
     },
     "intraday": [
       {
-        "at": "2027-01-01 20:18",
+        "at": "2027-01-02 08:31",
         "x": 854,
-        "site_pv_24h": 12,
-        "site_visits_24h": 12
+        "site_pv_24h": 18,
+        "site_visits_24h": 17
       }
     ]
   },
