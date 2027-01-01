@@ -1784,6 +1784,54 @@
   ],
   "articles": [
     {
+      "slug": "ana-fuel-cost-718-billion-yen-operating-profit-150-billion-jal-compare",
+      "date": "2027-01-01",
+      "image": "images/articles/ana-fuel-cost-718-billion-yen-operating-profit-150-billion-jal-compare/photo.jpg",
+      "category": "企業分析",
+      "category_en": "Company analysis",
+      "category_zh": "企业分析",
+      "tags": [
+        "company",
+        "economy",
+        "markets"
+      ],
+      "title": "ANAの燃油費は7,180億円へ。当初の計画より760億円増えても、営業利益1,500億円を据え置けるのはなぜか――JALの上期決算と並べ、燃料と為替の感応度を計算する",
+      "lead": "ANAホールディングスは2026年10月、1年の燃油費の見通しを6,420億円から7,180億円へ引き上げた。増えた分は760億円になる。それでも、営業利益の予想1,500億円は変えなかった。 大晦日の原油は1日で7%上がり、米国の航空会社ジェットブルーの株は13.13%下がった。燃料が上がれば航空会社は苦しくなる、という見方がそのまま値段に出た日だった。 では、費用が760億円増えても利益の予想を動かさずに済むのは、どんな仕組みがあるからなのか。本稿では、ANAとJALの決算資料の数字を並べて確かめる。",
+      "title_en": "ANA raises its fuel bill to 718 billion yen. How can it add 76 billion yen and still keep an operating profit forecast of 150 billion? Beside the JAL first half, with the sensitivity to fuel and the yen",
+      "lead_en": "In October 2026, ANA Holdings of Japan raised its full-year fuel cost forecast from 642 billion yen to 718 billion yen. The increase is 76 billion yen. Even so, it did not change its operating profit forecast of 150 billion yen. On New Year's Eve crude oil rose 7% in a day, and shares of the U.S. airline JetBlue fell 13.13%. It was a day when the view that airlines suffer as fuel rises went straight into prices. So what kind of structure lets a company take on 76 billion yen more in costs without moving its profit forecast? This article checks by setting the numbers in the earnings documents of ANA and JAL side by side.",
+      "title_zh": "ANA的燃油费升到7,180亿日元。比最初的计划多760亿，为什么还能维持1,500亿日元的营业利润预期——与JAL的上半年财报并排，计算燃料和汇率的敏感度",
+      "lead_zh": "2026年10月，日本的ANA控股把全年燃油费的预期从6,420亿日元上调到7,180亿日元。多出来的部分是760亿日元。即便如此，营业利润1,500亿日元的预期没有改变。 除夕那天，原油1天涨了7%，美国航空公司捷蓝航空的股票跌了13.13%。燃料上涨航空公司就会吃力，这种看法直接反映在了价格上。 那么，费用多出760亿日元也不用动利润预期，是靠什么样的机制？本文把ANA和JAL财报资料里的数字并排起来确认。",
+      "photo_credit": {
+        "user": "unleashedagency",
+        "id": "r1sVib5QYU4",
+        "url": "https://unsplash.com/photos/r1sVib5QYU4"
+      }
+    },
+    {
+      "slug": "mufg-10-year-fixed-mortgage-3-43-percent-deposit-1-35-percent-gap",
+      "date": "2027-01-01",
+      "image": "images/articles/mufg-10-year-fixed-mortgage-3-43-percent-deposit-1-35-percent-gap/photo.jpg",
+      "category": "金融・銀行",
+      "category_en": "Finance & banks",
+      "category_zh": "金融·银行",
+      "tags": [
+        "finance",
+        "economy",
+        "family"
+      ],
+      "title": "住宅ローンの10年固定は3.43%、10年の定期預金は1.35%。借りる金利と預ける金利の差はなぜ開いたのか――三菱UFJ銀行の2024年3月と2027年1月を並べる",
+      "lead": "三菱UFJ銀行の2027年1月の住宅ローンは、10年固定が3.43%になった。同じ銀行に10年預けると、もらえる金利は1.35%。差は2.08ポイントある。 日銀がマイナス金利をやめた2024年3月は、10年固定が0.98%、10年の定期預金が0.30%だった。差は0.68ポイント。預ける金利も上がったのに、借りる金利はそれより速く上がっている。 この差はどこから生まれ、家計には何円の違いになるのか。本稿では、銀行と日銀の発表の数字を並べ、毎月の返済額まで計算して確かめる。",
+      "title_en": "A 10-year fixed mortgage in Japan costs 3.43%, a 10-year deposit pays 1.35%. Why has the gap between borrowing and saving widened? MUFG Bank in March 2024 and January 2027, side by side",
+      "lead_en": "At MUFG Bank of Japan, a mortgage with the rate fixed for 10 years costs 3.43% in January 2027. Leave money at the same bank for 10 years, and it pays 1.35%. The gap is 2.08 points. In March 2024, when the Bank of Japan ended negative interest rates, the 10-year fixed mortgage was 0.98% and the 10-year deposit 0.30%. The gap was 0.68 points. Deposit rates have risen too, yet borrowing rates have risen faster. Where does this gap come from, and how many yen does it mean for a household? This article lines up the numbers published by the bank and the central bank, and works them through to the monthly payment.",
+      "title_zh": "日本的10年固定房贷是3.43%，10年定期存款是1.35%。借钱和存钱的利率差为什么扩大——把三菱UFJ银行的2024年3月和2027年1月并排来看",
+      "lead_zh": "日本三菱UFJ银行2027年1月的房贷，10年固定利率到了3.43%。在同一家银行存10年，得到的利率是1.35%。相差2.08个百分点。 日本央行结束负利率的2024年3月，10年固定房贷是0.98%，10年定期存款是0.30%。差距是0.68个百分点。存款利率也涨了，借钱的利率涨得更快。 这个差距从哪里来，对家庭来说是多少日元的不同？本文把银行和日本央行公布的数字并排，一直算到每个月的还款额来确认。",
+      "photo_credit": {
+        "user": "jakubzerdzicki",
+        "id": "bqUZEAeWuok",
+        "url": "https://unsplash.com/photos/bqUZEAeWuok"
+      }
+    },
+    {
       "slug": "anthropic-spacex-compute-3-1-billion-month-ai-capex-revenue-ratio",
       "date": "2026-12-31",
       "image": "images/articles/anthropic-spacex-compute-3-1-billion-month-ai-capex-revenue-ratio/photo.jpg",
