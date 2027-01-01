@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:21",
+  "updated": "2027-01-01T20:18",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -436,7 +436,7 @@
     }
   ],
   "posts": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "count": 18,
     "items": [
       {
@@ -444,52 +444,52 @@
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.31",
+        "time": "1.1",
         "kind": "シリーズ",
         "kind_en": "Story",
         "kind_zh": "故事",
-        "title": "7,873億円の赤字。日立の手元に残った現金は89億円",
-        "title_en": "A loss of $4.85 billion. The cash left in Hitachi's hands was $54.81 million",
-        "title_zh": "亏损约324.79亿元人民币（约48.49亿美元）。日立手里剩下的现金是约3.67亿元人民币（约5,481万美元）"
+        "title": "10秒で帰ってきた初期のルンバと、約18万円のMax",
+        "title_en": "The early Roomba that came home in 10 seconds, and the $1,104 Max",
+        "title_zh": "10秒就回来的早期Roomba，和7,399元人民币（1,104美元）左右的Max"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.31",
+        "time": "1.1",
         "kind": "日記",
         "kind_en": "Diary",
         "kind_zh": "日记",
-        "title": "85インチのテレビを買った日。公園で走り回った双子",
-        "title_en": "The day we bought an 85-inch TV, and the twins ran around the park",
-        "title_zh": "买下85英寸电视的一天。在公园跑来跑去的双胞胎"
+        "title": "父と母といとこが来た、2026年最後の営業",
+        "title_en": "My father, mother and cousin came for the last service of 2026",
+        "title_zh": "父亲、母亲和表亲来了，2026年最后的营业"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.31",
+        "time": "1.1",
         "kind": "長文",
         "kind_en": "Essay",
         "kind_zh": "长文",
-        "title": "85インチのテレビを歳末価格で。妻の交渉とルンバ",
-        "title_en": "An 85-inch TV at a year-end price. My wife's bargaining, and a Roomba",
-        "title_zh": "用年末价买下85英寸电视。妻子的谈价和Roomba"
+        "title": "大晦日のまかないで聞いた「新年会をしたい」",
+        "title_en": "\"We want a New Year party.\" What I heard over the staff meal on New Year's Eve",
+        "title_zh": "除夕吃员工餐时听到的“想办新年会”"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "12.31",
+        "time": "1.1",
         "kind": "資本枠",
         "kind_en": "Capital",
         "kind_zh": "资本",
-        "title": "ポートフォリオ現状整理｜12月31日(木)",
-        "title_en": "Where the portfolio stands | Thu, Dec 31",
-        "title_zh": "投资组合现状整理｜12月31日(周四)"
+        "title": "ポートフォリオ現状整理｜1月1日(金・祝)",
+        "title_en": "Where the portfolio stands | Fri, Jan 1",
+        "title_zh": "投资组合现状整理｜1月1日(周五，元旦)"
       }
     ]
   },
@@ -736,15 +736,15 @@
     }
   ],
   "diary": {
-    "date": "2026-12-30（水）",
+    "date": "2026-12-31（木）",
     "place": "東京",
-    "title": "85インチのテレビを買った日。公園で走り回った双子",
-    "text": "朝は4人で耳鼻科へ行き、公園で1時間遊んで、昼は自分の店で食べた。ヤマダ電機で85インチのテレビを買い、ポイントでルンバも手に入れた。夜は妻を映画へ送り出した。",
+    "title": "父と母といとこが来た、2026年最後の営業",
+    "text": "朝8時から店でおせちを詰めた。昼は父と母といとこと4人で食べ、西麻布のサウナで体を整えて、夜は実家で宴会。年越しそばまで食べて、お腹いっぱいになった。",
     "image": "",
     "url": "https://x.com/capitallogs"
   },
   "media": {
-    "updated": "2026-12-31 16:21",
+    "updated": "2027-01-01 20:18",
     "impressions_month": null,
     "impressions_daily": [],
     "followers": [
@@ -752,7 +752,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 213,
+        "count": 211,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -776,7 +776,7 @@
         "name": "note",
         "handle": "capitallogs",
         "url": "https://note.com/capitallogs",
-        "count": 8,
+        "count": 9,
         "name_en": "note",
         "name_zh": "note"
       }
@@ -808,25 +808,25 @@
           "name": "note",
           "name_en": "note",
           "name_zh": "note",
-          "d7": 1392,
-          "d28": 7701
+          "d7": 1741,
+          "d28": 7910
         },
         {
           "name": "サイト",
           "name_en": "Site",
           "name_zh": "网站",
-          "d7": 119,
-          "d28": 425
+          "d7": 128,
+          "d28": 441
         }
       ],
-      "total_d7": 38165,
-      "total_d28": 199335
+      "total_d7": 38523,
+      "total_d28": 199560
     },
     "site": {
-      "visits_24h": 19,
-      "pv_24h": 38,
-      "visits_7d": 74,
-      "at": "2026-12-31 16:21"
+      "visits_24h": 12,
+      "pv_24h": 12,
+      "visits_7d": 80,
+      "at": "2027-01-01 20:18"
     },
     "daily": {
       "dates": [
@@ -977,7 +977,7 @@
         267,
         202,
         212,
-        134
+        483
       ]
     },
     "today": {
@@ -985,21 +985,32 @@
       "x_ja": 854,
       "x_en": null,
       "x_zh": null,
-      "note": 134,
-      "site_visits_24h": 19,
-      "site_pv_24h": 38,
-      "at": "2026-12-31 16:21"
+      "note": 483,
+      "site_visits_24h": 12,
+      "site_pv_24h": 12,
+      "at": "2027-01-01 20:18"
     },
     "intraday": [
       {
-        "at": "2026-12-31 16:21",
+        "at": "2027-01-01 20:18",
         "x": 854,
-        "site_pv_24h": 38,
-        "site_visits_24h": 19
+        "site_pv_24h": 12,
+        "site_visits_24h": 12
       }
     ]
   },
   "archive": [
+    {
+      "date": "2027-01-01",
+      "label": "1.1（金・祝）",
+      "total": null,
+      "diff_pct": null,
+      "memo": "休場 ｜ 18本×3言語 ｜ 売買なし ｜ note 2本 ｜ 記事 2本",
+      "memo_en": "Market closed ｜ 18 posts x 3 languages ｜ No trades ｜ 2 notes ｜ 2 articles",
+      "memo_zh": "休市 ｜ 18条×3种语言 ｜ 无交易 ｜ note 2篇 ｜ 文章 2篇",
+      "label_en": "Jan 1 Fri (holiday)",
+      "label_zh": "1.1 周五（元旦）"
+    },
     {
       "date": "2026-12-31",
       "label": "12.31（木）",
