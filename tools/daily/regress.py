@@ -109,6 +109,20 @@ if not _fc.event_ng('X','12/2の協調介入の後。',''): ng.append('#614 12/2
 if not _fc.date_ng('X','7月31日の介入。','The intervention on December 2.','en') or _fc.date_ng('X','7月31日の介入。','The intervention on July 31, 2026.','en'): ng.append('#614 英語の日付違いの止めが動かない')
 if not os.path.exists(os.path.join(D,'xpost.py')) or '__n(val())===__n(t)' not in open(os.path.join(D,'xpost.py'),encoding='utf-8').read(): ng.append('対策343 xpost.py（全文一致の後だけ送る）が消えている')
 
+# 2027-01-02 対策345：承認①の後に許可の確認で止まる道具を、手順の側から消してあるか
+if re.search(r'/s を WebFetch',open(os.path.join(D,'ro.py'),encoding='utf-8').read()): ng.append('#618 ro.py が承認①の後の WebFetch を指示している')
+_dc=open(os.path.join(D,'design_check.py'),encoding='utf-8').read()
+if "ng.append('#618 '+_p)" not in _dc: ng.append('#618 design_check.py の preflight の止めが消えている')
+else:
+    import tempfile
+    _ns={'os':os,'re':re}; exec(re.search(r'def preflight_ng.*?(?=\n_p=)',_dc,re.S).group(0),_ns); _pf=_ns['preflight_ng']
+    _t=os.path.join(tempfile.mkdtemp(),'p.txt'); _ok='2027-01-02\n'+'\n'.join(h+' OK 14:50' for h in ('x.com','note.com','yuki-capital.com','search.google.com','git push'))
+    open(_t,'w',encoding='utf-8').write(_ok)
+    if _pf(_t,'2027-01-02'): ng.append('#618 preflight が正しい記録を止める')
+    if not _pf(_t,'2027-01-03'): ng.append('#618 preflight が前日の記録を通す')
+    open(_t,'w',encoding='utf-8').write(_ok.replace('note.com OK 14:50','note.com 未'))
+    if not _pf(_t,'2027-01-02'): ng.append('#618 preflight が未確認の画面を通す')
+
 if ng:
     print('STOP: 再発テストに失敗（直してから本番へ）'); [print(' ・'+x) for x in ng]; sys.exit(1)
 print(f'regress OK：過去のミス {len(CASES)} 件の実物が今も止まり、正しい文は通る')

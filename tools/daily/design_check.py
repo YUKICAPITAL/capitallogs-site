@@ -58,6 +58,15 @@ def site_src_ng(path,today):
     return ''
 _x=site_src_ng(W+'site_src.md',(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d'))
 if _x: ng.append('#585 '+_x)
+# 2027-01-02 #618 対策345：承認①の後に許可の確認で止まらないよう、後で使う画面を全部、本人がいる間に一度ずつ開いて動かしておく
+def preflight_ng(path,today):
+    if not os.path.exists(path): return 'preflight.txt が無い（承認①の後に使う画面を、設計表の前に一度ずつ開いておく）'
+    L=open(path,encoding='utf-8').read().strip().split('\n')
+    if today not in L[0]: return 'preflight.txt の1行目が当日の日付ではない'
+    miss=[h for h in ('x.com','note.com','yuki-capital.com','search.google.com','git push') if not any(l.startswith(h+' OK') and re.search(r'[0-9]{1,2}:[0-9]{2}',l) for l in L[1:])]
+    return '先に動かしていないもの：'+'・'.join(miss) if miss else ''
+_p=preflight_ng(W+'preflight.txt',(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(hours=9)).strftime('%Y-%m-%d'))
+if _p: ng.append('#618 '+_p)
 # 12/29 #606・#607 対策338：確かめていない行・法律の状態・開いた時刻
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import facts as _fc
