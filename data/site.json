@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 16:21",
+  "updated": "2027-01-02 16:41",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -496,6 +496,12 @@
   "note": [
     {
       "date": "2027-01-02",
+      "title": "韓国の輸出は68.2%増で1兆ドル超え、半導体を外すと約23%増。飲食とシェアオフィスを営む僕が、伸びを「入ってくるお金」から測る理由",
+      "url": "https://note.com/capitallogs/n/n59e28ffb5a8e",
+      "image": "https://assets.st-note.com/production/uploads/images/360377349/rectangle_large_type_2_618cb89844ed7bfc4be80b56d80fbdc3.png"
+    },
+    {
+      "date": "2027-01-02",
       "title": "米国が精製銅に15%の関税、銅は1日で10%高。ビルの外壁補修の見積もりを待つ僕が、今年やると決めている工事",
       "url": "https://note.com/capitallogs/n/nf99a8ba0209c",
       "image": "https://assets.st-note.com/production/uploads/images/359938051/rectangle_large_type_2_ab4f39fb97c7c27c235a35a90118cbed.png"
@@ -764,7 +770,7 @@
         "name": "X 日本語",
         "handle": "@capitallogs",
         "url": "https://x.com/capitallogs",
-        "count": 214,
+        "count": 216,
         "name_en": "X Japanese",
         "name_zh": "X 日文"
       },
@@ -772,7 +778,7 @@
         "name": "X English",
         "handle": "@YUKICAPITALen",
         "url": "https://x.com/YUKICAPITALen",
-        "count": 143,
+        "count": 145,
         "name_en": "X English",
         "name_zh": "X 英文"
       },
@@ -1806,6 +1812,54 @@
     }
   ],
   "articles": [
+    {
+      "slug": "electricity-gas-subsidy-cpi-japan-2023-2027",
+      "date": "2027-01-02",
+      "image": "images/articles/electricity-gas-subsidy-cpi-japan-2023-2027/photo.jpg",
+      "category": "経済",
+      "category_en": "Economy",
+      "category_zh": "经济",
+      "tags": [
+        "economy",
+        "family",
+        "finance"
+      ],
+      "title": "電気・ガス補助で消費者物価はどう動いてきたのか。2023年9月の電気代は24.6%安、補助が無ければ4.6%安――総務省と日銀の資料で、2027年1月からの値引きを読む",
+      "lead": "2027年1月に使う電気から、国の値引きが1kWhあたり4.5円に広がる。12月に使った分は1.0円だったので、4.5倍になる。都市ガスも1m3あたり18円の値引きが付く。 値引きが増えれば、物価の数字も下がる。そう考えるのが自然に見える。ところが、同じ月の1年前を調べると、2026年1月の値引きもちょうど4.5円だった。 では、電気とガスの補助は、これまで物価の数字をどれだけ動かし、これから何を動かすのか。本稿では、総務省の試算と7回分の値引きの単価を並べて確かめる。",
+      "title_en": "How have electricity and gas subsidies moved Japan's consumer prices? In September 2023 electricity was down 24.6%, and would have been down 4.6% without them. Reading the January 2027 discount with data from the Statistics Bureau and the Bank of Japan",
+      "lead_en": "For electricity used from January 2027, the Japanese government's discount widens to 4.5 yen per kWh. For December it was 1.0 yen, so it becomes 4.5 times larger. City gas also gets a discount of 18 yen per cubic meter. When the discount grows, the inflation number should fall. That seems the natural way to think. But look up the same month a year earlier, and the discount in January 2026 was also 4.5 yen. So how far have the electricity and gas subsidies moved the inflation number until now, and what will they move next? This article checks by setting the Statistics Bureau's estimates beside the unit prices of seven rounds of discounts.",
+      "title_zh": "电费和燃气补贴如何影响了日本的消费者物价？2023年9月电费下降24.6%，没有补贴则是下降4.6%——用总务省和日本银行的资料，解读2027年1月起的减免",
+      "lead_zh": "从2027年1月的用电量起，日本政府的减免扩大到每kWh4.5日元。12月的用量是1.0日元，也就是变成4.5倍。城市燃气每立方米也减免18日元。 减免增加，物价的数字也会下降。这样想看起来很自然。可是查一查1年前的同一个月，2026年1月的减免也正好是4.5日元。 那么，电费和燃气的补贴到目前为止把物价数字动了多少，今后又会动什么？本文把总务省的试算和7轮减免的单价并排起来确认。",
+      "photo_credit": {
+        "user": "fresonneveld",
+        "id": "q6n8nIrDQHE",
+        "url": "https://unsplash.com/photos/q6n8nIrDQHE"
+      }
+    },
+    {
+      "slug": "oil-price-forecast-accuracy-eia-january-brent-2019-2027",
+      "date": "2027-01-02",
+      "image": "images/articles/oil-price-forecast-accuracy-eia-january-brent-2019-2027/photo.jpg",
+      "category": "経済",
+      "category_en": "Economy",
+      "category_zh": "经济",
+      "tags": [
+        "economy",
+        "markets",
+        "finance"
+      ],
+      "title": "原油の年初の予想は当たったのか。米エネルギー情報局（EIA）の1月のブレント予想と実際を8年分並べる――2026年は56ドルの予想に対し、平均の見込みは96ドル",
+      "lead": "2026年1月、米エネルギー情報局（EIA）は、その年のブレント原油の平均を1バレル56ドルと予想した。12月の見込みは96.44ドル。1年の間に、予想より40ドル高い世界になっていた。 2027年は1月2日に、米国とイスラエルによるイランへの再攻撃が伝わって始まった。原油の予想は、これからたくさん目に入ることになる。 では、年の初めに出る予想は、どれくらい当たってきたのか。本稿では、EIAが毎年1月に出す見通しを8年分並べ、実際の値段と比べて確かめる。",
+      "title_en": "Did the start-of-year oil forecasts come true? Eight years of the EIA's January Brent forecasts beside the actual prices. For 2026 the forecast was 56 dollars, and the average is estimated at 96",
+      "lead_en": "In January 2026 the U.S. Energy Information Administration (EIA) forecast that Brent crude would average 56 dollars a barrel that year. Its December estimate is 96.44 dollars. Over the year, the world had become 40 dollars more expensive than the forecast. 2027 opened with the news on January 2 of a renewed attack on Iran by the United States and Israel. Many oil forecasts will now come into view. So how well have forecasts made at the start of a year done? This article lines up eight years of the outlook the EIA publishes each January and checks them against actual prices.",
+      "title_zh": "年初的原油预测准不准？把美国能源信息署（EIA）8年的1月布伦特预测与实际价格并排——2026年预测56美元，全年平均预计96美元",
+      "lead_zh": "2026年1月，美国能源信息署（EIA）预测当年布伦特原油的平均价格为每桶56美元。12月的估计是96.44美元。1年之间，世界变得比预测贵了40美元。 2027年，是从1月2日传来美国和以色列再次攻击伊朗的消息开始的。今后，原油的预测会大量进入视线。 那么，年初给出的预测，一直以来有多准呢？本文把EIA每年1月发布的展望排出8年，与实际价格相比来确认。",
+      "photo_credit": {
+        "user": "oceanicvillage",
+        "id": "ai_BjZxR_fE",
+        "url": "https://unsplash.com/photos/ai_BjZxR_fE"
+      }
+    },
     {
       "slug": "ana-fuel-cost-718-billion-yen-operating-profit-150-billion-jal-compare",
       "date": "2027-01-01",
