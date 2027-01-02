@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T20:18",
+  "updated": "2027-01-02 16:21",
   "profile": {
     "name": "YUKI CAPITAL",
     "tagline": "飲食店・不動産・シェアオフィスの経営者。総金融資産と、買う・買わないの判断を毎日そのまま公開。",
@@ -436,7 +436,7 @@
     }
   ],
   "posts": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "count": 18,
     "items": [
       {
@@ -444,52 +444,52 @@
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "1.1",
+        "time": "1.2",
         "kind": "シリーズ",
         "kind_en": "Story",
         "kind_zh": "故事",
-        "title": "10秒で帰ってきた初期のルンバと、約18万円のMax",
-        "title_en": "The early Roomba that came home in 10 seconds, and the $1,104 Max",
-        "title_zh": "10秒就回来的早期Roomba，和7,399元人民币（1,104美元）左右的Max"
+        "title": "元日の年賀状2.9億通、減るほど上がる価値",
+        "title_en": "288 million cards on New Year's Day: the value that rises as they fade",
+        "title_zh": "元旦的贺年卡2.9亿张，越减少越升高的价值"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "1.1",
+        "time": "1.2",
         "kind": "日記",
         "kind_en": "Diary",
         "kind_zh": "日记",
-        "title": "父と母といとこが来た、2026年最後の営業",
-        "title_en": "My father, mother and cousin came for the last service of 2026",
-        "title_zh": "父亲、母亲和表亲来了，2026年最后的营业"
+        "title": "餅を断った雑煮と、8時間弱の眠り",
+        "title_en": "New Year's soup without the rice cake, and a little under 8 hours of sleep",
+        "title_zh": "没有放年糕的杂煮，和将近8小时的睡眠"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "1.1",
+        "time": "1.2",
         "kind": "長文",
         "kind_en": "Essay",
         "kind_zh": "长文",
-        "title": "大晦日のまかないで聞いた「新年会をしたい」",
-        "title_en": "\"We want a New Year party.\" What I heard over the staff meal on New Year's Eve",
-        "title_zh": "除夕吃员工餐时听到的“想办新年会”"
+        "title": "新年会を休んだ日、店で先に伝えた3つのこと",
+        "title_en": "The day I missed the New Year party, and three things I told the restaurant first",
+        "title_zh": "缺席新年会的那天，在店里先说的3件事"
       },
       {
         "url": "https://x.com/capitallogs",
         "url_en": "https://x.com/YUKICAPITALen",
         "url_zh": "https://x.com/YUKICAPITALchin",
         "impressions": null,
-        "time": "1.1",
+        "time": "1.2",
         "kind": "資本枠",
         "kind_en": "Capital",
         "kind_zh": "资本",
-        "title": "ポートフォリオ現状整理｜1月1日(金・祝)",
-        "title_en": "Where the portfolio stands | Fri, Jan 1",
-        "title_zh": "投资组合现状整理｜1月1日(周五，元旦)"
+        "title": "386,375,808円、墓前で最初に伝えたのは健康",
+        "title_en": "$2,370,840: what I reported first at the family grave was health",
+        "title_zh": "15,881,784元人民币（2,370,840美元）：在墓前最先报告的是健康"
       }
     ]
   },
@@ -748,10 +748,10 @@
     }
   ],
   "diary": {
-    "date": "2026-12-31（木）",
+    "date": "2027-01-01（金・祝）",
     "place": "東京",
-    "title": "父と母といとこが来た、2026年最後の営業",
-    "text": "朝8時から店でおせちを詰めた。昼は父と母といとこと4人で食べ、西麻布のサウナで体を整えて、夜は実家で宴会。年越しそばまで食べて、お腹いっぱいになった。",
+    "title": "餅を断った雑煮と、8時間弱の眠り",
+    "text": "祖父のお墓参りのあと、家族と鉄板焼き。母の抹茶と、急に作った磯辺焼き。プールで800mほど泳いで、夜は母のお雑煮。8時間弱眠れた。",
     "image": "",
     "url": "https://x.com/capitallogs"
   },
@@ -1012,6 +1012,17 @@
     ]
   },
   "archive": [
+    {
+      "date": "2027-01-02",
+      "label": "1.2（土）",
+      "total": null,
+      "diff_pct": null,
+      "memo": "休場 ｜ 18本×3言語 ｜ 売買なし ｜ note 2本 ｜ 記事 2本",
+      "memo_en": "Market closed ｜ 18 posts x 3 languages ｜ No trades ｜ 2 notes ｜ 2 articles",
+      "memo_zh": "休市 ｜ 18条×3种语言 ｜ 无交易 ｜ note 2篇 ｜ 文章 2篇",
+      "label_en": "Jan 2 Sat",
+      "label_zh": "1.2 周六"
+    },
     {
       "date": "2027-01-01",
       "label": "1.1（金・祝）",
